@@ -65,17 +65,129 @@ Table of information about the different options:
 |}
 
 === Flash WMode ===
+Flash WMode is how the flash version of the YouTube player has to be drawn in your browser.
+
+This table explains the difference in the different options for Flash WMode.
+{|
+|+
+|<nowiki>Wmode</nowiki>
+|<nowiki>Benefits</nowiki>
+|<nowiki>IE 6, 7 and 8 Win</nowiki>
+|<nowiki>IE 9 Win</nowiki>
+|<nowiki>Firefox Win</nowiki>
+|<nowiki>Chrome Win</nowiki>
+|<nowiki>Firefox 3 Mac (OSX 10.5 and later)</nowiki>
+|<nowiki>Firefox 4 Mac (OSX 10.6 and later)</nowiki>
+|<nowiki>Safari 3 (OSX 10.5)</nowiki>
+|<nowiki>Safari 4 (OSX 10.6 and later)</nowiki>
+|<nowiki>Chrome Mac (OSX 10.5)</nowiki>
+|<nowiki>Chrome Mac (OSX 10.6 and later)</nowiki>
+|-
+|<nowiki>window</nowiki>
+|<nowiki>Broadest accessibility support</nowiki>
+|<nowiki>-/-/A</nowiki>
+|<nowiki>-/-/A</nowiki>
+|<nowiki>-/-/A</nowiki>
+|<nowiki>-/-/A</nowiki>
+|<nowiki>-/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>-/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>-/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|-
+|<nowiki>transparent</nowiki>
+|<nowiki>Transparency and alpha blending over HTML elements supported. HTML elements can overlap SWF content. Explicit layering control (all browsers)</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|-
+|<nowiki>opaque</nowiki>
+|<nowiki>HTML elements can overlap SWF content. Explicit layering control (all browsers).</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|<nowiki>L/-/-</nowiki>
+|-
+|<nowiki>direct</nowiki>
+|<nowiki>Best performance. Hardware accelerated presentation, including Stage Video and Stage 3D (all browsers).</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|-
+|<nowiki>direct</nowiki>
+|<nowiki>Best performance. Hardware accelerated presentation, including Stage Video and Stage 3D (all browsers).</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|-
+|<nowiki>gpu</nowiki>
+|<nowiki>Additional hardware acceleration on some Internet connected TVs and mobile devices.</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/A</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|<nowiki>-/H/-</nowiki>
+|<nowiki>L/H/-</nowiki>
+|}
+''This table has been taken from [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html].''
 
 === Remove Branding Banner/Background/Watermark ===
+Remove Branding Banner/Background/Watermark are options to remove all the crap on VEVO videos.
 
 === Prevent Auto Play ===
+Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[#Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
 
 === Prevent Auto Buffering ===
+Prevents the video from buffering the video until you click on the player.
 
 === Prevent Playlist Auto Play ===
+Prevents playlist videos from auto playing.
+
+[[#Prevent Auto Play|See also Prevent Auto Play.]]
 
 === Prevent Playlist Auto Buffering ===
+Prevents playlist videos from auto buffering.
+
+[[#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
 
 === Volume Control ===
+Overrides the default volume of the YouTube player. Can be disabled if desired so.
 
 === Lights Off ===
+Will add an overlay to the page which fills the whole page. All content on the page will be behind the overlay except the player. This will make it easier to focus on the player.
+
+There's an option to change the opacity of the overlay so that the content on the page can slightly be seen through it.
+
+A color picker is included in the options to change the color of the overlay to a different color.
