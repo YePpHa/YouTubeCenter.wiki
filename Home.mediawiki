@@ -1,7 +1,7 @@
 == What is YouTube Center? ==
 YouTube Center is an userscript designed to expand the functionality of YouTube. It includes the ability to download the video you're watching, auto selecting your preferred video quality and much more.
 
-[[List:Features|List of all the features]]
+[[Features|List of all the features]]
 
 == Download ==
 YouTube Center is hosted on http://userscripts.org, but can also be found on my Dropbox. YouTube Center has also been compiled to extensions for Firefox, Chrome, Opera, Safari and Maxthon.
