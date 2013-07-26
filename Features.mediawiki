@@ -1,0 +1,80 @@
+== General ==
+=== Multiple Languages ===
+YouTube Center supports multiple languages. Your default language is automatically selected at default if it's available otherwise it will default to English. You can also choose to set YouTube Center to another language.
+
+[[List:Translator|List of the YouTube Center translators]]
+
+=== Centering Page ===
+This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
+
+This YouTube Center feature is not needed in the new experimental YouTube layout. [[YouTubeExperiments:TopbarLayout|Read more about it here]]
+
+=== Remove Advertisements ===
+YouTube is filled with ads and this feature will rid all of the ads on the page even those in the YouTube player.
+
+=== Flex Width on Page ===
+Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
+
+== Player ==
+=== Auto Resolution ===
+Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred.
+
+=== Annotations ===
+Annotations are those interactive boxes that popup in a video, which have been added by the uploader afterwards the video have been uploaded. The option will make it possible for the user to make the annotations be turned off by default.
+
+=== Scroll to Player ===
+Scroll to Player will scroll the page to the player so that the player will be at the top of the screen (there's a very little white space at the very top to make it feel more natural).
+
+It's advised to turn this feature off when [[YouTubeExperiments:TopbarLayout|YouTube's new experimental layout]] is used as the top bar will still stay at the top.
+
+=== Player Theme ===
+Player Theme has two options either dark or light (default: dark). The light option will change the player to use light colors instead of the default dark colors. The dark option will make the player use dark colors as is default on YouTube.
+
+=== Player Color ===
+Player Color will change the progress bar's color between red or white.
+
+=== Dash Playback ===
+Dash Playback is a method on how a video should be buffered. If Dash Playback is enabled it will buffer the video in blocks. That means that every time you seek in the video it will have to rebuffer that block and it will not buffer the next block if you're not at the very end of the current block. If Dash Playback is turned off YouTube will load normally where you can pause the video and it will buffer to the end of the video and you can jump around in the video as much as you like.
+
+YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center has the Dash option turned off as default.
+
+[http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP | Read more about Dash on Wikipedia]
+
+=== Auto Hide Bar ===
+Auto Hide Bar feature gives you the ability to choose if you want to hide or not hide the controlbar or progressbar.
+
+It will hide the controlbar and/or progressbar if the video is playing and you don't move you mouse over the player.
+
+Table of information about the different options:
+{|
+|+Name
+|+Explanation
+|-
+|None
+|Will not hide the controlbar or progressbar.
+|-
+|Both Progressbar & Controlbar
+|Will hide both the progressbar and controlbar (as seen in embed videos).
+|-
+|Only Progressbar
+|Only hides the progressbar as is default on YouTube.
+|-
+|Only Controlbar
+|Will hide the controlbar.
+|}
+
+=== Flash WMode ===
+
+=== Remove Branding Banner/Background/Watermark ===
+
+=== Prevent Auto Play ===
+
+=== Prevent Auto Buffering ===
+
+=== Prevent Playlist Auto Play ===
+
+=== Prevent Playlist Auto Buffering ===
+
+=== Volume Control ===
+
+=== Lights Off ===
