@@ -167,7 +167,7 @@ This table explains the difference in the different options for Flash WMode.
 Remove Branding Banner/Background/Watermark are options to remove all the crap on VEVO videos.
 
 === Prevent Auto Play ===
-Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[Features#Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
+Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[Features#Dash Playback|Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
 
 === Prevent Auto Buffering ===
 Prevents the video from buffering the video until you click on the player.
