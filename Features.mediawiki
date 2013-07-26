@@ -47,8 +47,9 @@ It will hide the controlbar and/or progressbar if the video is playing and you d
 
 Table of information about the different options:
 {|
-|+Name
-|+Explanation
+|+
+|Name
+|Explanation
 |-
 |None
 |Will not hide the controlbar or progressbar.
