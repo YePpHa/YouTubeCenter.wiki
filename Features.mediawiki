@@ -38,7 +38,7 @@ Dash Playback is a method on how a video should be buffered. If Dash Playback is
 
 YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center has the Dash option turned off as default.
 
-[http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP | Read more about Dash on Wikipedia]
+[http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about Dash on Wikipedia]
 
 === Auto Hide Bar ===
 Auto Hide Bar feature gives you the ability to choose if you want to hide or not hide the controlbar or progressbar.
