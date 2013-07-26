@@ -175,12 +175,12 @@ Prevents the video from buffering the video until you click on the player.
 === Prevent Playlist Auto Play ===
 Prevents playlist videos from auto playing.
 
-[[#Prevent Auto Play|See also Prevent Auto Play.]]
+[[Features#Prevent Auto Play|See also Prevent Auto Play.]]
 
 === Prevent Playlist Auto Buffering ===
 Prevents playlist videos from auto buffering.
 
-[[#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
+[[Features#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
 
 === Volume Control ===
 Overrides the default volume of the YouTube player. Can be disabled if desired so.
