@@ -85,24 +85,3 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Traditional Chinese
 |泰熊
 |}
-
-* العربيه (Arabic (Bahrain)) - alihill381
-* Català (Catalan) - Joan Alemany & Raül Cambeiro
-* Deutsch (German) - Simon Artmann & Sven "Hidden" W
-* Español (Spanish) - Roxz
-* Français (French) - [http://www.twitter.com/ThePoivron ThePoivron]
-* עברית (Hebrew) - baryoni
-* Magyar (Hungarian) - Eugenox & Mateus
-* Italiano (Italian) - Pietro De Nicolao
-* 日本語 (Japanese) - Lightning-Natto
-* Polski (Polish) - Piotr
-* Português (Brasil) (Portuguese (Brazil)) - Thiago R. M. Pereira & José Junior
-* Português (Portuguese) - [http://userscripts.org/users/264457 Rafael Damasceno]
-* Română (Romanian) - [http://www.itinerary.ro/ BlueMe]
-* Русский (Russian) - [http://kdasoft.narod.ru/ KDASOFT]
-* Slovensky (Slovak) - ja1som
-* Svenska (Swedish) - Christian Eriksson
-* Türkçe (Turkish) - Ismail Aksu
-* Українська (Ukrainian) - SPIDER-T1
-* 简体中文 (Chinese (S)) - 小酷 & MatrixGT
-* 正體中文 (Traditional Chinese) - 泰熊
