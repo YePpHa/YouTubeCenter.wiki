@@ -195,3 +195,32 @@ If the filename of the video contains characters that makes it unable to downloa
 
 === MP3 Services ===
 MP3 Services are shortcuts to external services that will be added to your download menu for quick access. Currently YouTube Center can't natively download the audio of a video and therefore support these services.
+
+== Repeat ==
+The repeat feature in YouTube Center allows you to repeat a video you're watching. It will add a resize button below the player, which you can toggle to enable the repeat function.
+
+=== Auto Activate Repeat ===
+This option makes the repeat function be activated every time you visit a video. So if you want every video to be repeated and you're too lazy to just click on the repeat button this option will do it for you.
+
+=== Show Icon ===
+This option allows you to hide the icon in the resize button.
+
+== Update ==
+YouTube Center has an update system, which will check if any new updates for YouTube Center are available.
+
+=== Enable Update Checker ===
+This option will enable or disable YouTube Center's update checker. It is recommended to have this option enabled if there are no other update checker.
+
+=== Update Interval ===
+This option allows you to customize how often YouTube Center should check for updates. By default the options is on always, which will check for updates every time you go to YouTube.
+
+=== Check For New Updates ===
+This feature is mostly used if you don't have the update checker activated. It will check when you click on the "Check For New Updates" button for new updates.
+
+== Debug ==
+This page contains the debug log. The debug log contains information about your current settings, which page you're on, logs and etc.
+
+The debug log is mostly always needed when you're reporting bugs as it contains a lot of useful data in it. A good tip on obtaining the debug log successfully with the right information is to get it as soon as the bug has happened. If you found a bug and you go to another page and then fetch the debug log. The debug log will most likely contain no information about the bug that just happened. So always get the debug log right after the bug have appeared.
+
+== About ==
+This page contains information about YouTube Center, the translators and useful sites.
