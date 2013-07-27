@@ -7,7 +7,7 @@ YouTube Center supports multiple languages. Your default language is automatical
 === Centering Page ===
 This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
 
-This YouTube Center feature is not needed in the new experimental YouTube layout. [[YouTubeExperiments:TopbarLayout|Read more about it here]]
+This YouTube Center feature is not needed in the [[YouTubeExperiments:TopbarLayout|new YouTube experimental layout]].
 
 === Remove Advertisements ===
 YouTube is filled with ads and this feature will rid all of the ads on the page even those in the YouTube player.
