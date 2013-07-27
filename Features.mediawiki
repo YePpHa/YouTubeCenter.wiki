@@ -2,7 +2,7 @@
 === Multiple Languages ===
 YouTube Center supports multiple languages. Your default language is automatically selected at default if it's available otherwise it will default to English. You can also choose to set YouTube Center to another language.
 
-[[List:Translator|List of the YouTube Center translators]]
+[[Translator|List of the YouTube Center translators]]
 
 === Centering Page ===
 This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
