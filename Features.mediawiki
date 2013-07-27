@@ -165,3 +165,33 @@ The align option is used to align the player with the content (this is the defau
 The "Scroll To Player" option will every time you choose the player size it will scroll to the player.
 
 The "Scroll To Player Button" option will add a button above the player and when clicked on it. It will scroll to the player (with no white space as in [[Features#Scroll To Player|Scroll To Player]]).
+
+== Download ==
+YouTube Center offers the ability to download YouTube videos. A download button is added below the player and the download button is split up into two parts: downloading of preferred format and a menu of the available formats.
+
+The first part of the download button will select your preferred video format and download it without you needing to find it in the download menu.
+
+The download menu contains all the available formats for the YouTube video you're watching.
+
+=== Quality ===
+This option will help YouTube Center decide which quality you prefer for downloading. The quality is the resolution of the video (1080p+, 1080p, 720p, 480p, 360p and 240p).
+
+=== Format ===
+This option will help YouTube Center decide which format you prefer for downloading videos. The format can either be MP4, WebM, FLV and 3GP.
+
+=== Download as links ===
+When you're downloading a YouTube video. YouTube Center downloads as default your video through a hidden window, which will prevent the creation of a new window. If you choose to enable the option: "Download as links" it will not use the hidden window and just open a new window, which will then start the downloading.
+
+=== Show 3D in Download Menu ===
+This option allows you to specify if you want 3D video formats in your download menu. This is useful if you don't care about 3D videos and therefore don't want them to be visible in your download menu.
+
+=== Filename ===
+This option allows you to change the filename of the video you're downloading.
+
+[[Filename|Read more about how to create your own custom filename.]]
+
+=== Remove Non-Alphanumeric Characters ===
+If the filename of the video contains characters that makes it unable to download it, this option will remove all characters except for alphabetic and numeric characters.
+
+=== MP3 Services ===
+MP3 Services are shortcuts to external services that will be added to your download menu for quick access. Currently YouTube Center can't natively download the audio of a video and therefore support these services.
