@@ -191,3 +191,28 @@ Will add an overlay to the page which fills the whole page. All content on the p
 There's an option to change the opacity of the overlay so that the content on the page can slightly be seen through it.
 
 A color picker is included in the options to change the color of the overlay to a different color.
+
+== Placement ==
+Placement contains the options to enable and disable the buttons added below the YouTube player. If you're on a YouTube video an option to move these buttons is also available.
+
+To move the buttons added by YouTube Center and the one that are natively added by YouTube you first have to be on a video. Thereafter you have to toggle the "Move Elements" button by just clicking on it. This will then allow you to rearrange (drag and drop) the buttons below the player.
+
+== Resize ==
+The resize feature of YouTube Center allows you to resize the player to what you desire. You can choose to make the width of the player to be relative your screen width or just set it to a single value.
+
+On the YouTube player there are the two button, which will change the player size of the player by clicking on one of them. These two buttons are labeled (by YouTube Center) as "Small Resize Button" and "Large Resize Button". You can by changing the options [[Features#Small Resize Button|Small Resize Button]] and [[Features#Large Resize Button|Large Resize Button]] change what player size the player should be resized to by clicking on these buttons on the player.
+
+=== Default Player Size ===
+The Default Player Size option is by default on "default". This means that when you load a video it will choose the player size on what you have option you have selected on [[Features#Small Resize Button|Small Resize Button]] option and [[Features#Large Resize Button|Large Resize Button]] option. If you don't want to depend on the two other options to choose your player size for you. You can choose to change it to a player size instead of "default". This will then resize the player to the size you chose every time you visit a YouTube video.
+
+=== Small Resize Button ===
+The "Small Resize Button" option is by default on the player size "Small" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
+
+=== Large Resize Button ===
+The "Large Resize Button" option is by default on the player size "Large" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
+
+=== Player Size Editor ===
+The Player Size Editor is the editor where you can create, delete and edit player sizes. In the header of the editor to the left is there a button: "Add Player Size". This will create a new empty player size, which you can then save or choose to discard which will remove it.
+
+Below the "Add Player Size" button is there a list with all the current player sizes. If you hover over a item in the list it will be highlighted and to the very left an icon will appear. If you move your mouse to that icon you can then drag the player size up and down the list.
+You can click on the player size and options for that player size will appear. You will be able to change the width and height., lock the aspect ratio (if you want perfect 16:9 aspect. Be sure to first write 1920x1080 and then lock the aspect ratio and change the width or height).
