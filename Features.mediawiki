@@ -74,10 +74,10 @@ This table explains the difference in the different options for Flash WMode.
 |<nowiki>Benefits</nowiki>
 |-
 |<nowiki>window</nowiki>
-|<nowiki>Broadest accessibility support</nowiki>
+|<nowiki>Broadest accessibility support.</nowiki>
 |-
 |<nowiki>transparent</nowiki>
-|<nowiki>Transparency and alpha blending over HTML elements supported. HTML elements can overlap SWF content. Explicit layering control (all browsers)</nowiki>
+|<nowiki>Transparency and alpha blending over HTML elements supported. HTML elements can overlap SWF content. Explicit layering control (all browsers).</nowiki>
 |-
 |<nowiki>opaque</nowiki>
 |<nowiki>HTML elements can overlap SWF content. Explicit layering control (all browsers).</nowiki>
