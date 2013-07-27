@@ -1,0 +1,65 @@
+The filename can be customized by going to YouTube Center Settings -> Download -> Filename. By editing this text field the filename can be customized. You could eg write: "This is my awesome custom filename text", but you probably want something a little more dynamic. This is here the special tags are used. You can combine these tags and normal text to create your own unique filename for every YouTube video you have downloaded. You can combine them like this: "{pubdays}-{pubmonth}-{pubyear} - The video {filename} I have downloaded", which will result in something like this: "27-3-2012 - The video RANDOM TITLE I have downloaded".
+
+List of all the current available tags.
+{|
+|-
+! Name !! Description !! Usage
+|-
+| title || The title of the video. || {title} => This is my video title
+|-
+| videoid || The video id of the video found in the url (?v=*****). || {videoid} => vWrN0XZmF2s
+|-
+| author || The uploader name of the video. || {author} => YePpHa
+|-
+| channelname || The channel name of the uploaded video. || {channelname} => My awesome channel
+|-
+| resolution || The resolution of the format your downloading. || {resolution} => 1080p
+|-
+| itag || A unique id system created by YouTube to identify different formats. || {itag} => 18
+|-
+| dimension || The dimension of the format your downloading (eg 1280x720). || {dimension} => 1920x1080
+|-
+| width || The width of the format your downloading (eg 1280). || {width} => 1280
+|-
+| height || The height of the format your downloading (eg 720). || {height} => 720
+|-
+| format || The format of the video your downloading (eg WebM, MP4, FLV, 3GP). || {format} => MP4
+|-
+| quality || The quality of the format your downloading. Known quality values: small, medium, large, hd720, hd1080, original. || {quality} => original
+|-
+| type || The video codec of the format your downloading. || {type} => video-webm; codecs="vp8.0, vorbis"
+|-
+| dur || The duration of the video in seconds. || {dur} => 133
+|-
+| durmins || The duration of the video where it's formatted by minutes:seconds and the minutes is returned. || {durmins} => 2
+|-
+| dursecs || The duration of the video where it's formatted by minutes:seconds and the seconds is returned. || {dursecs} => 13
+|-
+| nowtimestamp || The seconds from January 1, 1970 to now. || {nowtimestamp} => 1371070331
+|-
+| nowsecs || Gives the seconds from now (hours(0-24):minutes(0-60):seconds(0-60)). || {nowsecs} => 27
+|-
+| nowmins || Gives the minutes from the time (hours:minutes:seconds). || {nowmins} => 52
+|-
+| nowhours || Gives the hours from the time (hours:minutes:seconds). || {nowhours} => 16
+|-
+| nowdays || The current day of the month (1-31). || {nowdays} => 12
+|-
+| nowmonth || The current month (January is 1, February is 2, March is 3, ... December is 12). || {nowmonth} => 5
+|-
+| nowyear || The current year (eg 2013). || {nowyear} => 2013
+|-
+| pubtimestamp || The seconds from January 1, 1970 to when the video was published. || {pubtimestamp} => 1368478331
+|-
+| pubsecs || Gives the seconds from the published date (hours(0-24):minutes(0-60):seconds(0-60)). || {pubsecs} => 56
+|-
+| pubmins || Gives the minutes from the published date (hours(0-24):minutes(0-60):seconds(0-60)). || {pubmins} => 11
+|-
+| pubhours || Gives the hours from the published date (hours(0-24):minutes(0-60):seconds(0-60)). || {pubhours} => 23
+|-
+| pubdays || The day of the month the video was published (1-31). || {pubdays} => 2
+|-
+| pubmonth || The month when the video was published (January is 1, February is 2, March is 3, ... December is 12). || {pubmonth} => 4
+|-
+| pubyear || The year the video was published (eg 2007). || {pubyear} => 2012
+|}
