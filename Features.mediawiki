@@ -15,6 +15,19 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
+=== Import/Export Settings ===
+Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
+
+The first part of the Import/Export Settings feature is the import part. You can choose to drag and drop a valid YouTube Center Settings file and it will be imported. To finish the import all you have to do is click on the "Save & Reload" button. You can also choose to select your file by clicking on "Choose File" (the name of the button is different from browser to browser).
+
+The text field below the import part is the raw data of your settings. It will by default contain your current settings, but will change if you are in the process of importing settings (where the last step to completely import them is to click on the button: "Save & Reload").
+You can choose to edit the part yourself or copy paste the content of a "YouTube Center Settings File" to the field if the import part didn't work (older browsers do not support the import part).
+
+The "Export As File" button will save your YouTube Center Settings as a file (the content of the file will be the text field). This will only work if your browser supports HTML5 (older browser will not support this).
+
+=== Reset Settings ===
+This feature will reset all your settings in YouTube Center for you. When you click on the "Reset Settings" button a confirmation dialog will appear to make sure you want to erase all your YouTube Center settings data.
+
 == Player ==
 === Auto Resolution ===
 Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred.
