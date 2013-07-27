@@ -61,8 +61,8 @@ It will hide the controlbar and/or progressbar if the video is playing and you d
 Table of information about the different options:
 {|
 |+
-|Name
-|Explanation
+!Name
+!Explanation
 |-
 |None
 |Will not hide the controlbar or progressbar.
@@ -83,8 +83,8 @@ Flash WMode is how the flash version of the YouTube player has to be drawn in yo
 This table explains the difference in the different options for Flash WMode.
 {|
 |+
-|<nowiki>Wmode</nowiki>
-|<nowiki>Benefits</nowiki>
+!<nowiki>Wmode</nowiki>
+!<nowiki>Benefits</nowiki>
 |-
 |<nowiki>window</nowiki>
 |<nowiki>Broadest accessibility support.</nowiki>
