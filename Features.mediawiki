@@ -88,7 +88,7 @@ This table explains the difference in the different options for Flash WMode.
 |<nowiki>gpu</nowiki>
 |<nowiki>Additional hardware acceleration on some Internet connected TVs and mobile devices.</nowiki>
 |}
-''This table has been taken from [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html].''
+''Read more on [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html].''
 
 === Remove Branding Banner/Background/Watermark ===
 Remove Branding Banner/Background/Watermark are options to remove all the crap on VEVO videos.
