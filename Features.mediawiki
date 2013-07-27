@@ -72,94 +72,21 @@ This table explains the difference in the different options for Flash WMode.
 |+
 |<nowiki>Wmode</nowiki>
 |<nowiki>Benefits</nowiki>
-|<nowiki>IE 6, 7 and 8 Win</nowiki>
-|<nowiki>IE 9 Win</nowiki>
-|<nowiki>Firefox Win</nowiki>
-|<nowiki>Chrome Win</nowiki>
-|<nowiki>Firefox 3 Mac (OSX 10.5 and later)</nowiki>
-|<nowiki>Firefox 4 Mac (OSX 10.6 and later)</nowiki>
-|<nowiki>Safari 3 (OSX 10.5)</nowiki>
-|<nowiki>Safari 4 (OSX 10.6 and later)</nowiki>
-|<nowiki>Chrome Mac (OSX 10.5)</nowiki>
-|<nowiki>Chrome Mac (OSX 10.6 and later)</nowiki>
 |-
 |<nowiki>window</nowiki>
 |<nowiki>Broadest accessibility support</nowiki>
-|<nowiki>-/-/A</nowiki>
-|<nowiki>-/-/A</nowiki>
-|<nowiki>-/-/A</nowiki>
-|<nowiki>-/-/A</nowiki>
-|<nowiki>-/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>-/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>-/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
 |-
 |<nowiki>transparent</nowiki>
 |<nowiki>Transparency and alpha blending over HTML elements supported. HTML elements can overlap SWF content. Explicit layering control (all browsers)</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
 |-
 |<nowiki>opaque</nowiki>
 |<nowiki>HTML elements can overlap SWF content. Explicit layering control (all browsers).</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
-|<nowiki>L/-/-</nowiki>
 |-
 |<nowiki>direct</nowiki>
 |<nowiki>Best performance. Hardware accelerated presentation, including Stage Video and Stage 3D (all browsers).</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|-
-|<nowiki>direct</nowiki>
-|<nowiki>Best performance. Hardware accelerated presentation, including Stage Video and Stage 3D (all browsers).</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
 |-
 |<nowiki>gpu</nowiki>
 |<nowiki>Additional hardware acceleration on some Internet connected TVs and mobile devices.</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/A</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
-|<nowiki>-/H/-</nowiki>
-|<nowiki>L/H/-</nowiki>
 |}
 ''This table has been taken from [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html].''
 
