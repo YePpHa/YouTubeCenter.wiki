@@ -32,8 +32,8 @@ Then there's these special positions for only the "Rating Bar":
 * Right
 
 You can also choose when the data about ratings and quality should be downloaded. Though it is only possible to choose between two options:
-* Download at page loading.
-* Download at mouse over the thumbnail.
+* Download at page loading ("Load *** on Mouseover" disabled).
+* Download at mouse over the thumbnail ("Load *** on Mouseover" enabled).
 These two options can be chosen between by enabling or disabling: "Load *** on Mouseover"
 
 Then there you can choose if you want them to be hidden while the mouse is over the video thumbnail or choose if you want it to be hidden when it's not. You can also choose to have it always visible. This can be done by enabling or disabling "Show *** on Mouseover" and "Hide *** on Mouseover". It's recommended to not have both options enabled at the same time.
