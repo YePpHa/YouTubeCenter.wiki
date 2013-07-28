@@ -132,7 +132,7 @@ There's an option to change the opacity of the overlay so that the content on th
 
 A color picker is included in the options to change the color of the overlay to a different color.
 
-=== Video Thumbnail ===
+== Video Thumbnail ==
 This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
 
 Each element which can be added to the thumbnail can be customized to be positioned differently. The "Quality" and "Rating Count" has the placement options:
@@ -152,13 +152,13 @@ You can also choose when the rating and quality data should be downloaded. Curre
 
 It is also possible to choose when the elements should be visible. You can choose to always have the elements to be visible, but it's also possible to choose if you want them to be visible only when you're hovering your mouse over the thumbnail or when it's not hovering over it.
 
-==== Quality ====
+=== Quality ===
 The "Quality" will tell you what the max quality of the video is.
 
-==== Rating Bar ====
+=== Rating Bar ===
 The "Rating Bar" is an almost replica of the rating bar under the player. Though the dislikes are red instead of grey.
 
-==== Rating Count ====
+=== Rating Count ===
 The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
 
 == Placement ==
