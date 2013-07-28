@@ -15,6 +15,38 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
+=== Video Thumbnail ===
+This feature will add extra stuff to the video thumbnails on the page. There are different options you can choose.
+
+You can enable and disable each feature, by enabling or disabling the "Enable Quality", "Enable Rating Bar" or "Enable Rating Count" options.
+
+You can choose where they should be placed on the video thumbnail. Though this is limited to an extent. Te placement positions for "Quality" and "Rating Count" are:
+* Top Left
+* Top Right
+* Bottom Left
+* Bottom Right
+Then there's these special positions for only the "Rating Bar":
+* Top
+* Bottom
+* Left
+* Right
+
+You can also choose when the data about ratings and quality should be downloaded. Though it is only possible to choose between two options:
+* Download at page loading.
+* Download at mouse over the thumbnail.
+These two options can be chosen between by enabling or disabling: "Load *** on Mouseover"
+
+Then there you can choose if you want them to be hidden while the mouse is over the video thumbnail or choose if you want it to be hidden when it's not. You can also choose to have it always visible. This can be done by enabling or disabling "Show *** on Mouseover" and "Hide *** on Mouseover". It's recommended to not have both options enabled at the same time.
+
+==== Quality ====
+The "Quality" will tell you what the max quality of the video is.
+
+==== Rating Bar ====
+The "Rating Bar" is a replica of the rating bar under the player. Though the dislikes are red instead of grey.
+
+==== Rating Count ====
+The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
+
 === Import/Export Settings ===
 Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
 
