@@ -16,6 +16,8 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
 === Video Thumbnail ===
+<nowiki>[Video Thumbnail should be moved to its own tab.]</nowiki>
+
 This feature will add extra stuff to the video thumbnails on the page. There are different options you can choose.
 
 You can enable and disable each feature, by enabling or disabling the "Enable Quality", "Enable Rating Bar" or "Enable Rating Count" options.
