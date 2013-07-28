@@ -15,40 +15,6 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
-=== Video Thumbnail ===
-''<nowiki>[Video Thumbnail should be moved to its own tab.]</nowiki>''
-
-This feature will add extra stuff to the video thumbnails on the page. There are different options you can choose.
-
-You can enable and disable each feature, by enabling or disabling the "Enable Quality", "Enable Rating Bar" or "Enable Rating Count" options.
-
-You can choose where they should be placed on the video thumbnail. Though this is limited to an extent. Te placement positions for "Quality" and "Rating Count" are:
-* Top Left
-* Top Right
-* Bottom Left
-* Bottom Right
-Then there's these special positions for only the "Rating Bar":
-* Top
-* Bottom
-* Left
-* Right
-
-You can also choose when the data about ratings and quality should be downloaded. Though it is only possible to choose between two options:
-* Download at page loading ("Load *** on Mouseover" disabled).
-* Download at mouse over the thumbnail ("Load *** on Mouseover" enabled).
-These two options can be chosen between by enabling or disabling: "Load *** on Mouseover"
-
-Then there you can choose if you want them to be hidden while the mouse is over the video thumbnail or choose if you want it to be hidden when it's not. You can also choose to have it always visible. This can be done by enabling or disabling "Show *** on Mouseover" and "Hide *** on Mouseover". It's recommended to not have both options enabled at the same time.
-
-==== Quality ====
-The "Quality" will tell you what the max quality of the video is.
-
-==== Rating Bar ====
-The "Rating Bar" is a replica of the rating bar under the player. Though the dislikes are red instead of grey.
-
-==== Rating Count ====
-The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
-
 === Import/Export Settings ===
 Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
 
@@ -165,6 +131,35 @@ Will add an overlay to the page which fills the whole page. All content on the p
 There's an option to change the opacity of the overlay so that the content on the page can slightly be seen through it.
 
 A color picker is included in the options to change the color of the overlay to a different color.
+
+=== Video Thumbnail ===
+This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
+
+Each element which can be added to the thumbnail can be customized to be positioned differently. The "Quality" and "Rating Count" has the placement options:
+* Top Left
+* Top Right
+* Bottom Left
+* Bottom Right
+The "Rating Bar" has these placement options:
+* Top
+* Bottom
+* Left
+* Right
+
+You can also choose when the rating and quality data should be downloaded. Currently there are only two options:
+* At Start of Page
+* When Mouse is Over Thumbnail
+
+It is also possible to choose when the elements should be visible. You can choose to always have the elements to be visible, but it's also possible to choose if you want them to be visible only when you're hovering your mouse over the thumbnail or when it's not hovering over it.
+
+==== Quality ====
+The "Quality" will tell you what the max quality of the video is.
+
+==== Rating Bar ====
+The "Rating Bar" is an almost replica of the rating bar under the player. Though the dislikes are red instead of grey.
+
+==== Rating Count ====
+The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
 
 == Placement ==
 Placement contains the options to enable and disable the buttons added below the YouTube player. If you're on a YouTube video an option to move these buttons is also available.
