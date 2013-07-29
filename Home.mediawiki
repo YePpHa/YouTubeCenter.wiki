@@ -37,4 +37,4 @@ Mirror: [https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCe
 * Fixed playlist visual bug.
 * Fixed bug with switching to new YouTube experimental design where it doesn't refresh to apply different styles.
 
-[Changelog|Previous Changelogs]
+[[Changelog|Previous Changelogs]]
