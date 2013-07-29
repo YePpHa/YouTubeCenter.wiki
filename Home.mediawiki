@@ -31,3 +31,10 @@ Mirror: [https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCe
 Extension Page (Maintained by KDASOFT): [http://extension.maxthon.com/detail/index.php?view_id=1201]
 
 Mirror: [https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon Dropbox]
+
+== Latest Changelog ==
+* Added option to use the old buffering (enabled on default). The buffering YouTube are using as default is named "Dash Playback" in YouTube Center.
+* Fixed playlist visual bug.
+* Fixed bug with switching to new YouTube experimental design where it doesn't refresh to apply different styles.
+
+[Changelog|Previous Changelogs]
