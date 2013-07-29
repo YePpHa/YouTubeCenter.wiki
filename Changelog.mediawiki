@@ -1,0 +1,257 @@
+==v1.32.4==
+* Added option to use the old buffering (enabled on default). The buffering YouTube are using as default is named "Dash Playback" in YouTube Center.
+* Fixed playlist visual bug.
+* Fixed bug with switching to new YouTube experimental design where it doesn't refresh to apply different styles.
+
+==v1.32.3==
+* Fixed bug with the sidebar.
+* Fixed a bug where the player doesn't get centered.
+* YouTube Center now works with the new experimental YouTube layout (http://userscripts.org/topics/128333)
+* Fixed download for some videos.
+* Some other fixes.
+
+==v1.32.2==
+* Fixed the SPF (YouTube's new feature which adds a red loading bar at the top when going to a new video).
+* Fixed bug where some videos couldn't be downloaded (YouTube Center now detects the decrypting key to decrypt the signature).
+* Guide on channels now completely fixed.
+* Added option to add the flex width to search, front page and feed pages.
+* Fixed dropdown menu graphical issue.
+* Hopefully fixes the video staying frozen at the first frame while the sound continues playing for a few users.
+
+==v1.32.1 Hotfix==
+* Fixes the guide on some channel pages.
+
+==v1.32.0==
+* Added fixes from community patch (http://userscripts.org/topics/127489).
+* Added compatibility to the new YouTube loading (SPF) feature (probably only temporary).
+* Tweaked embed injection, which will probably make it work better.
+* Added option to disable embed.
+* Fixed "lights off" coverings the player.
+* Fixed can't download VEVO videos (it's probably only a temporary fix).
+* Added a colorpicker. So now normal users can choose a background color for the "lights off" feature.
+* Set the subtext font size to 11px for the resize dropdown menu button.
+* Fixed a graphical bug with centering the player.
+* Fixed YouTube Center not taking control of player when flash is disabled and YouTube switches to HTML5.
+* Fixed saving settings not working for some.
+
+==v1.31.6==
+* Added Catalan translation by Joan Alemany & Raül Cambeiro.
+* Fixed playlist bug for Chrome.
+
+==v1.31.5==
+* Added the default player size option, again.
+* Added the scroll to player button, again.
+* Fixed old channel background width.
+* Fixed sidebar being under the player when it's a playlist for Firefox.
+* Fixed YouTube Center not remembering the last player size you were on (small resize button and large resize button).
+* Fixed placement system.
+* Fixed resize button not being able to disable.
+* Detecting of crypted signature and then decrypting it for downloading of YouTube videos.
+* A few other bugs fixed, but there are still a few bugs which are not fixed yet.
+
+==v1.31.4==
+* Revamped the player resize system.
+** Set the small resize button to a custom size.
+** Set the large resize button to a custom size.
+** Create custom player sizes.
+** If width and height are empty it will result in either small size or large size.
+** If only width is empty it will be automatically calculated with a 16:9 ratio from height.
+** If only height is empty it will be automatically calculated with a 16:9 ratio from width.
+** The align option is to set the player aligned to the description, comment and etc. If it's off it will just center the player depending on the Center Player option under the Player tab.
+** The large option will move the video list under the player if enabled.
+* Fixed bug caused by Chrome v27 dev.
+* Fixed Player centering.
+* Fixed embed videos and featured channel videos.
+* Fixed Prevent (Playlist) Automatic Play/Buffer.
+* Added Rafael Damasceno to the credits for the Portuguese translation.
+* Improved Page Centering Speed
+
+==v1.31.3==
+* Update language database.
+* Added Japanese
+* Fixed bug caused by YouTube update.
+* Added Default option in the aspect menu.
+* Added new filename tags: dur (duration of video in total seconds), durmins (length of video in minutes), dursecs (length of video in seconds), nowtimestamp (current seconds from 01/01-1970), nowsecs, nowmins, nowhours, nowdays, nowmonth, nowyear, pubtimestamp (video published date in seconds from 01/01-1970), pubsecs, pubmins, pubhours. pubdays, pubmonth, pubyear.
+* Added prevent playlist auto buffer/play.
+* Fixed Center Page
+* Fixed encoding for displaying title in player.
+
+==v1.31.2==
+* Update language database.
+* Added Slovak translation thanks to ja1som.
+* Added Traditional Chinese translation thanks to 泰熊.
+* When "Hide Guide When Resizing" is disabled, it will move the guide below the player (not: small, large and content).
+* Fixed layout issue (buttons, guide, center).
+
+==v1.31.1==
+* Update language database.
+* Added option to automatically turn lights off.
+* Added option to always hide the guide.
+* Added option to remove branding banner, background and watermark.
+* Changed the settings panel design to better fit the new YouTube layout.
+* Fixed embed videos.
+* Fixed featured videos on channels (Except for HTML5).
+* Fixed playlist being misplaced.
+* Fixed the "Center Page".
+* Fixed the auto updater (The new YouTube layout broke it).
+* More fixes...
+
+==v1.31.0==
+* Update language database.
+* Added Polish thanks to Piotr.
+* Fixed bug in download menu.
+* [New YouTube Interface] Fixed black borders for buttons.
+* [New YouTube Interface] Added the option to center the layout in Settings->General.
+* [DEV] Added classnames to the different formats in the download menu (ytcenter-downloadmenu-{FORMAT}).
+* Few other bugs I can't remember.
+
+==v1.30.24==
+* Update language database.
+* [New YouTube Interface] Fixed graphical bug for the repeat button.
+* [New YouTube Interface] Fixed resize bug when you resize to large or small.
+* [New YouTube Interface] Fixed settings not appearing sometimes.
+* [New YouTube Interface] Fixed the left-side panel not being shown correctly.
+* [New YouTube Interface] Fixed playlist list automatically disabling and enabling when going to and from the player size: small.
+* Fixed other bugs.
+
+==v1.30.23==
+* Update language database.
+* Added option to be able to choose between having the player centered or not (not available for Small, Large and Fill) for those with the new interface. Default is to have the player centered.
+* More fixes to the new interface (resize should now work correctly).
+* Optimized the listener implementation.
+
+==v1.30.22==
+* Update language database.
+* Added option to hide the repeat icon (Settings->Repeat->Show Icon).
+* Made the resize function compatible with the new YouTube interface.
+* Made the "turn lights off" function compatible with the new YouTube interface.
+* Fixed the dropdown menu (Aspect, Resize and Download).
+* Fixed the player update function (annotations, player color, player theme and etc. should now work).
+
+==v1.30.21==
+* Added Romanian language thanks to BlueMe.
+* Updated language database.
+* Added option to change the default player size in settings.
+* Settings button UI fix for Firefox when logged in without YouTube using the Google+ account.
+* Should work partial with the new YouTube layout.
+* Fixed bugs (Should now work with old versions of Firefox with Greasemonkey again).
+
+==v1.30.20==
+* Updated language database.
+* Fixed settings button UI for Firefox when logged in.
+* Fixed YouTube player bug.
+* Fixed "Auto Detection" of languages.
+
+==v1.30.19==
+* Added Simplified Chinese thanks to 小酷 and MatrixGT.
+* Updated language database.
+* Settings button UI fix (Was a little uneven with the other elements).
+* Fixed HTML5 player bug.
+* Enhanced the "Auto Detection" of languages. It should now be more efficient.
+* Small bug fixes.
+
+==v1.30.18==
+* Updated language database.
+* Added more useful console information to the debug log (Settings->Debug).
+* Bug fixes.
+
+==v1.30.17==
+* Updated language database.
+* Added new option in Download: Change downloads to links.
+* Added two new buttons: resize and aspect.
+* Moved Video tab into Player and Channel.
+* Separated settings for channel and watch player settings.
+* Cleaned debug log (removed useless information).
+* Major bug fixes.
+Known bugs:
+* Featured videos on channels with the HTML5 player doesn't work properly.
+
+==v1.30.16==
+* Should now work with Firefox Nightly again.
+* YouTube Center embed videos autoplay bug fix.
+
+==v1.30.15==
+* Fixed a bug which most modern and up to date just ignored. Should now work in Google Chrome with Tampermonkey and other old browsers.
+
+==v1.30.14==
+* Fixed a major bug which caused YouTube Center not to work properly (YouTube updated something).
+
+==v1.30.13==
+* Added Hungarian translation by Eugenox
+* Added Portuguese (Brazil) translation by Thiago R. M. Pereira
+* Added more MP3 Services (YouTubeInAudio.com, HDDownloader.com and YoutubeMP3pro.com)
+* Channel videos now have these working (will properly seperate channel videos and videos settings in the future):
+** Auto resolution
+** Remove advertisements
+** Enable annotations
+** Auto hide bar
+** (Prevent auto buffer)
+** (Prevent auto play)
+** Player Theme
+** Player Color
+** Keyboard shortcuts in document
+** Volume Control
+** Auto mute
+
+==v1.30.12==
+* Updated language database (Added Turkish).
+* Fixed enable annotations.
+
+==v1.30.11==
+* Updated language database.
+* Added filename tags: format, quality, type.
+* Added experimental flash mode: NRAB and Refresh HTML.
+* Fixed bug with filename not being present for some users on some videos (mostly Firefox users).
+* Fixed bug with double audio with experimental flash mode: Clone (This was properly caused by a memory leak in the browser but got it fixed).
+* Fixed save settings for some users.
+* Fixed a few other bugs.
+
+==v1.30.10==
+* Fixed an issue with Maxthon 3 not saving your settings.
+* YouTube Center should now semi-work with the new YouTube video interface (some of YouTube Center's features doesn't work, like the download button, repeat button and turn off light button).
+
+==v1.30.9==
+* Fixed issue with saving settings in Firefox.
+
+==v1.30.8==
+* Fixed issue with Tampermonkey.
+* Fixed some other bugs.
+
+==v1.30.7==
+* Updated language database.
+* Switched to strict javascript and hopefully this will help preventing bugs for some people.
+* Fixed some bugs.
+
+==v1.30.6==
+* Excluded YouTube Center from http://apiblog.youtube.com/.
+* Added translators in the about tab in settings.
+* Added placement system (still in beta. Still some style issues).
+* Added Player Color, which enables you to choose between the white or red progressbar.
+* Added Display in Experiment Flash Mode. This uses another method to apply changes from YouTube Center to the YouTube player.
+* Added support for the new homepage for YouTube.
+* Fixed some bugs and should now be functional on the following browsers: Google chrome, Firefox, Maxthon 3, Safari and Opera. On some the update function doesn't work.
+* Updated language database.
+
+==v1.30.5==
+* Added Settings Reset Button
+* Update language database
+* Fixed some minor bugs
+
+==v1.30.4==
+* Added German
+* Added update tab in settings (as in the old version)
+** Enable Update Checker
+** Update Interval
+** Check For New Updates button
+* Added 3GP to filetype database (found in http://www.youtube.com/watch?v=Fr75PxkFOq4)
+* Made Volume Control at Settings->Volume to be optional, can toggles here: Settings->Enable Volume Control.
+* Added detection of non downloadable formats in download menu (example: http://www.youtube.com/watch?v=8wxOVn99FTE).
+* Fixed some minor bugs (should not be noticeable)
+
+==v1.30.3==
+* Added Spanish translation
+* Added option to select WMode (more info at http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html)
+* Added option to hide Turn Light On/Off button
+* Added option to change the player theme from dark to light
+* Added more player sizes (content, 1x, 1.5x, 2x, 2.5x, 3x, 360p, 480p, 720p and 1080p.)
+* Some fixes
