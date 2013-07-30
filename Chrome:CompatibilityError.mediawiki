@@ -2,4 +2,4 @@ When you're using the userscript version of YouTube Center in Chrome natively (w
 
 The signature decoder in YouTube Center sends a request to one of YouTube's other domains to load a javascript file, which YouTube Center then decodes and finds the signature algorithm used to scramble the signature.
 
-You can find links to the Chrome extension of YouTube Center [[Home#Chrome & Opera 15+ Extension|here]].
+You can find download links to the Chrome extension of YouTube Center [[Home#Chrome & Opera 15+ Extension|here]].
