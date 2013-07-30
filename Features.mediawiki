@@ -15,6 +15,9 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
+=== Set Experimental Topbar to Static ===
+This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
+
 === Import/Export Settings ===
 Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
 
