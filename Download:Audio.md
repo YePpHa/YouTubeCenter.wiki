@@ -1,5 +1,7 @@
 YouTube now provides audio formats, but they are using an uncommon codec. The custom filename is not supported for the audio format as therefore it will only download the audio file as "videoplayback" (YouTube Center is not able to at the moment to change this).
 
+The audio file has the mime-type: "audio/mp4" and therefore should have the file extension: "m4a" or "mp4". You will therefore have to rename the files yourself after download.
+
 The audio formats can have the following bitrates (quality of the audio): 49 Kbps, 128 Kbps and 256 Kbps.
 
 The uncommon codec is Dash and some media players can't play this. For example VLC Player and Windows Media Player (probably needs the correct codec) can't play them. The audio codec is AAC and should be playable by most audio libraries.
