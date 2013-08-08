@@ -18,7 +18,7 @@ Flex width will make most pages on YouTube wider. It will make the pages have a 
 === Set Experimental Topbar to Static ===
 This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
 
-=== Country on Comments ===
+=== Country For Comments ===
 This feature will add the country the author of the comment is from. Currently it's only possible to view the country in the [http://www.iso.org/iso/country_codes/iso-3166-1_decoding_table.htm ISO-3166 Country Codes].
 
 The country will be added after the username and before the date the comment was written.
