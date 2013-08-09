@@ -25,6 +25,8 @@ YouTube Center displays [http://www.iso.org/iso/country_codes/iso-3166-1_decodin
 
 The flags YouTube Center uses are from [http://www.famfamfam.com/lab/icons/flags/].
 
+''Note: Not every users' location is available!''
+
 === Import/Export Settings ===
 Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
 
