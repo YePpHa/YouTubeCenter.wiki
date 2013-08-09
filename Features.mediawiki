@@ -47,6 +47,9 @@ This will remove the endscreen from the player. The endscreen appears when a vid
 === Switch to Share Tab at End of Video ===
 By disabling this option it will prevent YouTube from switching to the share tab when the video ends.
 
+=== Guide Mode ===
+The guide mode feature gives you the option to have the guide to be opened or closed every time you go to a video (or any other page where the guide is available).
+
 === Auto Resolution ===
 Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred.
 
