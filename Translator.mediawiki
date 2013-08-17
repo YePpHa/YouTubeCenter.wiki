@@ -43,7 +43,7 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |-
 |Polski
 |Polish
-|Piotr
+|Piotr & kasper93
 |-
 |Português (Brasil)
 |Portuguese (Brazil)
@@ -76,6 +76,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Українська
 |Ukrainian
 |SPIDER-T1
+|-
+| -
+|Vietnamese
+|Tuấn Phạm
 |-
 |简体中文
 |Simplified Chinese
