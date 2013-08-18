@@ -33,8 +33,11 @@ Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/inde
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)
 
 ## Latest Changelog
-* Added option to use the old buffering (enabled on default). The buffering YouTube are using as default is named "Dash Playback" in YouTube Center.
-* Fixed playlist visual bug.
-* Fixed bug with switching to new YouTube experimental design where it doesn't refresh to apply different styles.
+* Watched videos feature will now only work in feeds (and nowhere else).
+* Added option to add/remove videos from/to watched videos (only possible in subscriptions page using YouTube Center's grid atm).
+* Fixed comment flags not showing in older versions of Opera (why do you not support MutationObservers?!).
+* Fixed YouTube Center buttons not appearing when you visit a video for the first time.
+* Fixed storage bug. It will now save the settings correctly again.
+* Fixed bugs...
 
 [[Previous Changelogs|Changelog]]
