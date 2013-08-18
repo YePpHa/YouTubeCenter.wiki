@@ -1,3 +1,49 @@
+==v1.33.3==
+* Watched videos feature will now only work in feeds (and nowhere else).
+* Added option to add/remove videos from/to watched videos (only possible in subscriptions page using YouTube Center's grid atm).
+* Fixed comment flags not showing in older versions of Opera (why do you not support MutationObservers?!).
+* Fixed YouTube Center buttons not appearing when you visit a video for the first time.
+* Fixed storage bug. It will now save the settings correctly again.
+* Fixed bugs...
+
+==v1.33.2==
+* Changes!!!!
+Note: ! means the that a feature has been added, like watched videos and grid subscription page.
+
+==v1.33.1==
+* Fixed bug with YouTube's new changes.
+* Added option to move and set visibility of watch later button and the timecode.
+* Added option to move the comment flag before and after the username, or add it after the date.
+* Fixed bugs.
+
+==v1.33.0==
+* Added Import/Export Settings.
+* Added Video Thumbnail.
+* Added flags to comments.
+* Added a link to the Wiki, Github and AMO (addons.mozilla.org) in the about tab. It will be listed as sites.
+* YouTube Center will warn the user if they are using the userscript version of YouTube Center natively in Chrome.
+* Added feature to disable YouTube's new annoying share tab feature.
+* Added warning when using the userscript version of YouTube Center natively in Chrome.
+* Added update links to be targeted to the version of YouTube Center you've installed.
+* Added option to set the experimental topbar to be static instead of fixed.
+* Added Dash audio format in the download menu (In browsers other than Chrome you need to right click and click on save as to save the audio).
+* Reworked the resize feature. It will now work as it did before the recent YouTube changes.
+* Resize feature will now set the content width to 985px instead of 945px. This means that you will have to set the width of the player size "Fit to Content" to 985px instead of 945px.
+* YouTube Center will now wait 500 ms before saving your settings whenever a change has occured. This is to lower the amount of times it will save your settings.
+* Changed some of the default settings.
+* Fixed the "Show Icon" in the repeat tab always showing the repeat icon.
+* Fixed bug if you clear your browsers cookies and HTML5 storage.
+* Fixed SPF.
+* Fixed prevent auto play/buffering.
+* Fixed the scroll to player for the experimental topbar.
+* Fixed channels and embeds. They should now work again. Bugs might still be present.
+* [YouTube Experimental Layout] Added option in the General tab to set the top bar to be static.
+* [Opera <15] YouTube Center will now use the Opera API to store its settings.
+* [Firefox Extension] YouTube Center will now store its settings in your profile.
+* [Firefox Extension] Works now in private window.
+* [Firefox Extension] Will only execute YouTube Center on the youtube.com domain.
+* [YouTube Experimental Layout] Fixed playlist still being clickable when it's not visible.
+
 ==v1.32.4==
 * Added option to use the old buffering (enabled on default). The buffering YouTube are using as default is named "Dash Playback" in YouTube Center.
 * Fixed playlist visual bug.
