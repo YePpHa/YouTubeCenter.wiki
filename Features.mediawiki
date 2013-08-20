@@ -70,7 +70,7 @@ Player Color will change the progress bar's color between red or white.
 === Dash Playback ===
 Dash Playback is a method on how a video should be buffered. If Dash Playback is enabled it will buffer the video in blocks. That means that every time you seek in the video it will have to rebuffer that block and it will not buffer the next block if you're not at the very end of the current block. If Dash Playback is turned off YouTube will load normally where you can pause the video and it will buffer to the end of the video and you can jump around in the video as much as you like.
 
-YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center has the Dash option turned off as default.
+YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center also have Dash Playback enabled by default.
 
 [http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about Dash on Wikipedia]
 
