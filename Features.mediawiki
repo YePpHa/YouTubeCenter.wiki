@@ -7,9 +7,9 @@ YouTube Center supports multiple languages. Your default language is automatical
 === Settings Dialog Mode ===
 This option will make the settings appear in a dialog instead of a panel on the page.
 
-Note: A refresh of the page is required for this option to take effect.
-
 This is still an experimental feature (it might replace the default settings) and therefore feedback would help a great deal in improving this.
+
+Note: A refresh of the page is required for this option to take effect.
 
 === Centering Page ===
 This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
