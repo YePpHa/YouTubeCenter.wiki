@@ -4,6 +4,11 @@ YouTube Center supports multiple languages. Your default language is automatical
 
 [[Translator|List of the YouTube Center translators]]
 
+=== Settings Dialog Mode ===
+This option will make the settings appear in a dialog instead of a panel on the page.
+
+This is still an experimental feature (it might replace the default settings) and therefore feedback would help a great deal in improving this.
+
 === Centering Page ===
 This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
 
@@ -16,7 +21,9 @@ YouTube is filled with ads and this feature will rid all of the ads on the page 
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
 === SPF ===
-...
+SPF simply minimizes the bandwidth and the time it takes to load the next page when you click on a link on YouTube. SPF is an experimental YouTube feature, which YouTube Center can force to be enabled.
+
+Note: Currently only working for YouTube videos. Does not work on feeds, search, channels and etc.
 
 === Set Experimental Topbar to Static ===
 This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
