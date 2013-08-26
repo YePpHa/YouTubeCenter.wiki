@@ -16,7 +16,7 @@ I decided to write a tutorial on how to get IEPro working with Internet Explorer
 
 7. Open IEPro's prefences again and click on the User Scripts section. If you've done everything correctly up until now, you should see YouTube Center listed. Check YouTube Center, then close IE again and reopen it.
 
-That's it, IE should have access to the YouTube Center userscript now through IEPro. However like I said, IE support of the script is currently broken so you can test an older version like 1.33.1 and it'll work fine!
+That's it, IE should have access to the YouTube Center userscript now through IEPro.
 
 Enjoy!
 
