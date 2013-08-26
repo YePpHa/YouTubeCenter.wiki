@@ -30,6 +30,14 @@ Note: Currently only working for YouTube videos. Does not work on feeds, search,
 === Set Experimental Topbar to Static ===
 This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
 
+=== Watched Videos ===
+This feature will mark the videos you've watched as watched. Normally YouTube had this feature, but they broke it themselves somehow (it seems like YouTube have fixed this).
+
+It is possible to clear the watched videos from your cache by clicking on the button: "Clean Video History". Also on the subscriptions page if you've the option "Grid Subscriptions" enabled. It will be possible to add or remove videos from the watched video cache. This is done by simply clicking on the button at the top, right corner of the video thumbnail and a menu will appear with the option to remove or add videos.
+
+==== Hide Watched Videos ====
+This option will hide the videos you've watched.
+
 === Country For Comments ===
 This feature will add the country the author of the comment is from with text or a flag.
 
