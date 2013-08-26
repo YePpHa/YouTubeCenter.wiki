@@ -1,3 +1,12 @@
+==v1.34.0==
+* Added welcome dialog when you first install YouTube Center.
+* Added option to use an experimental settings dialog (enabled by default).
+* Fixed SPF.
+* Fixed prevent auto play bug when advertisements are shown in the video.
+* Fixed YouTube Center not working in IE.
+* Fixed more bugs...
+* Began working on a new Firefox addon, which should work on the beta version of Firefox (24+).
+
 ==v1.33.3==
 * Watched videos feature will now only work in feeds (and nowhere else).
 * Added option to add/remove videos from/to watched videos (only possible in subscriptions page using YouTube Center's grid atm).
