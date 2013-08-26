@@ -8,15 +8,19 @@ YouTube Center is hosted on http://userscripts.org, but can also be found on my 
 
 ### Userscript
 Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)
+
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)
 
 ### Firefox Extension
 AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/
+
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)
+
 Firefox Beta (for Firefox 24+): [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-beta.xpi)
 
 ### Chrome & Opera 15+ Extension
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/
+
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)
 
 ### Opera 14 or older Extension
@@ -27,6 +31,7 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201
+
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)
 
 ## Latest Changelog
