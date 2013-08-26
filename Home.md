@@ -33,11 +33,12 @@ Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/inde
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)
 
 ## Latest Changelog
-* Watched videos feature will now only work in feeds (and nowhere else).
-* Added option to add/remove videos from/to watched videos (only possible in subscriptions page using YouTube Center's grid atm).
-* Fixed comment flags not showing in older versions of Opera (why do you not support MutationObservers?!).
-* Fixed YouTube Center buttons not appearing when you visit a video for the first time.
-* Fixed storage bug. It will now save the settings correctly again.
-* Fixed bugs...
+* Added welcome dialog when you first install YouTube Center.
+* Added option to use an experimental settings dialog (enabled by default).
+* Fixed SPF.
+* Fixed prevent auto play bug when advertisements are shown in the video.
+* Fixed YouTube Center not working in IE.
+* Fixed more bugs...
+* Began working on a new Firefox addon, which should work on the beta version of Firefox (24+).
 
 [[Previous Changelogs|Changelog]]
