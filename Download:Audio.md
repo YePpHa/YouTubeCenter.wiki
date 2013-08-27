@@ -5,7 +5,7 @@ You're able to convert the Dash audio format to any format by using [ffmpeg](htt
 
 To convert the downloaded audio you will first have to take note about what bitrate (i.e. 128 kbps) audio you're downloading as this is important when you're converting the audio (if you don't want to loose audio quality).
 
-#### With VBR
+##### With VBR
 Converting the downloaded audio with [VBR](http://en.wikipedia.org/wiki/Variable_bitrate) is done by command line (you might be able to download a GUI though).
 
 To be able to convert it you need to find the quality id for your audio bitrate. You can use the table to find the quality id.
@@ -31,7 +31,7 @@ ffmpeg -i INPUT_FILE -q:a QUALITY_ID -vn OUTPUT_FILE
 
 After this ffmpeg will begin converting the audio.
 
-#### Without VBR
+##### Without VBR
 Converting the downloaded audio is done by command line (you might be able to download a GUI though).
 
 To be able to convert it you need to know your audio's bitrate, which was shown in the download menu. You then need to convert the bitrate from kbit/s to bit/s. This is done by adding three zeroes after the bitrate. So if you had a 192 kbit/s audio it would become 192000 bit/s.
