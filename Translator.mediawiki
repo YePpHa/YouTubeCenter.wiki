@@ -47,7 +47,7 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |-
 |Português (Brasil)
 |Portuguese (Brazil)
-|Thiago R. M. Pereira & José Junior
+|Thiago R. M. Pereira & José Junior & Igor Rückert
 |-
 |Português
 |Portuguese
