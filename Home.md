@@ -63,6 +63,9 @@ Mirror: [Mega](https://mega.co.nz/#!1otkDTxC!Fqz8ZDsgkGugCzA00NWIXDXkBjZuigRmgFx
 
 Mirror: [Box](https://app.box.com/s/cjg7dth6nqnmyzy8h94e)
 
+### Internet Explorer
+[How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
+
 ## Latest Changelog
 * Added welcome dialog when you first install YouTube Center.
 * Added option to use an experimental settings dialog (enabled by default).
