@@ -176,6 +176,8 @@ A color picker is included in the options to change the color of the overlay to 
 ==== Click Through ====
 Makes it possible to comment, share, click on stuff while the lights are off.
 
+''[Supported Browsers](http://caniuse.com/#feat=pointer-events)''
+
 ''Note: You will have to click on the light bulb again to turn the lights on again.''
 
 == Video Thumbnail ==
