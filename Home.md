@@ -52,7 +52,7 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 Mirror: [Mega](https://mega.co.nz/#!5ksmyZLC!Lm6P-hlmaEw-TK7pJQ3Dcn_U7w0MNTgDJvVsx1s-x-A)
 
-Mirror: [Box(https://app.box.com/s/u1igduhnf1em9l02laph)
+Mirror: [Box](https://app.box.com/s/u1igduhnf1em9l02laph)
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201
