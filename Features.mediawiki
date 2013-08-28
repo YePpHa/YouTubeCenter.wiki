@@ -173,6 +173,11 @@ There's an option to change the opacity of the overlay so that the content on th
 
 A color picker is included in the options to change the color of the overlay to a different color.
 
+==== Click Through ====
+Makes it possible to comment, share, click on stuff while the lights are off.
+
+''Note: You will have to click on the light bulb again to turn the lights on again.''
+
 == Video Thumbnail ==
 This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
 
