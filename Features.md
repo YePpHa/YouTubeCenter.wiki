@@ -17,7 +17,7 @@ This feature will center the YouTube layout to fix YouTube's dumb mistake by ali
 This YouTube Center feature is not needed in the [[YouTubeExperiments:TopbarLayout|new YouTube experimental layout]].
 
 === Remove Advertisements ===
-YouTube is filled with ads and this feature will rid all of the ads on the page even those in the YouTube player.
+YouTube is filled with ads and this feature will get rid of all the ads on the page even those in the YouTube player.
 
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
