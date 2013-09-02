@@ -41,6 +41,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Japanese
 |Lightning-Natto
 |-
+|한국말
+|Korean
+|[https://www.facebook.com/MxAiNM Hyeongi Min]
+|-
 |Polski
 |Polish
 |Piotr & kasper93
