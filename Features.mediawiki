@@ -297,7 +297,7 @@ This feature is mostly used if you don't have the update checker activated. It w
 == Debug ==
 This page contains the debug log. The debug log contains information about your current settings, which page you're on, logs and etc.
 
-The debug log is mostly always needed when you're reporting bugs as it contains a lot of useful data in it. A good tip on obtaining the debug log successfully with the right information is to get it as soon as the bug has happened. If you found a bug and you go to another page and then fetch the debug log. The debug log will most likely contain no information about the bug that just happened. So always get the debug log right after the bug have appeared.
+The debug log is mostly always needed when you're reporting bugs as it contains a lot of useful data in it. A good tip on obtaining the debug log successfully with the right information is to get it as soon as the bug has happened. If you found a bug and you go to another page and then fetch the debug log. The debug log will most likely contain no information about the bug that just happened. So always get the debug log right after the bug has appeared.
 
 == About ==
 This page contains information about YouTube Center, the translators and useful sites.
