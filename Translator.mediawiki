@@ -43,7 +43,7 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |-
 |한국말
 |Korean
-|[https://www.facebook.com/MxAiNM Hyeongi Min]
+|[https://www.facebook.com/MxAiNM Hyeongi Min] & [http://userscripts.org/users/ubless U Bless]
 |-
 |Nederlands
 |Dutch
