@@ -25,7 +25,9 @@ Personally, I like using YouTube Center through Adguard. This allows me to cover
 
 The obvious downside to this is, Adguard is a paid solution that requires a subscription since it's an adblocker. Plus, getting userscripts to work through Adguard can be a bit tricky for most people and requires a single adblocking rule...
 
-```youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject```
+```
+youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject
+```
 
 This rule when added to Adguard injects YouTube Center into YouTube and pages with embedded YouTube videos.
 
