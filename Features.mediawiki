@@ -177,6 +177,26 @@ Prevents playlist videos from auto buffering.
 
 [[Features#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
 
+=== Prevent Tab Auto Play ===
+Prevents the video from playing if it's in a non-focused tab (background tabs) until you start the video yourself.
+
+[[Features#Prevent Auto Play|See also Prevent Auto Play.]]
+
+=== Prevent Tab Auto Buffering ===
+Prevents the video from buffering if it's in a non-focused tab (background tabs) until you click on the player.
+
+[[Features#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
+
+=== Prevent Tab Playlist Auto Play ===
+Prevents the video from playing if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
+
+[[Features#Prevent Tab Auto Play|See also Prevent Tab Auto Play.]]
+
+=== Prevent Tab Playlist Auto Buffering ===
+Prevents the video from buffering if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
+
+[[Features#Prevent Tab Auto Buffering|See also Prevent Tab Auto Buffering.]]
+
 === Volume Control ===
 Overrides the default volume of the YouTube player. Can be disabled if desired so.
 
