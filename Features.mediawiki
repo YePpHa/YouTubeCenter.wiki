@@ -30,6 +30,9 @@ Note: Currently only working for YouTube videos. Does not work on feeds, search,
 === Set Experimental Topbar to Static ===
 This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
 
+=== Remove YouTube Title Suffix ===
+This removes the YouTube title from the tab name when you are on YouTube.com
+
 === Show Player Playing Icon In Title ===
 This option is currently only found in the dev version of YouTube Center here on GitHub. It let's you configure if you want to show the play icon in the title while you are playing a video. If you don't want this feature turned on, you can turn it off in the YouTube Center Settings.
 
