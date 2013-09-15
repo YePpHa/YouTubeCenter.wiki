@@ -56,6 +56,11 @@ The flags YouTube Center uses are from [http://www.famfamfam.com/lab/icons/flags
 
 ''Note: Not every user's location is available!''
 
+=== Hide Ticker ===
+The Ticker is the blue bar, which appears at the top of the screen sometimes. It will normally remind you that you have multiple accounts/channels and you can switch between them.
+
+This option will make it possible to always hide it.
+
 === Import/Export Settings ===
 Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
 
