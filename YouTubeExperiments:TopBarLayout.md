@@ -14,7 +14,7 @@ document.cookie="VISITOR_INFO1_LIVE=Gapj9bz_H8M; path=/; domain=.youtube.com";wi
 
 Then the page will refresh and you will have the new experimental layout.
 
-To switch back to the standard layout you do the same as before. You go to your developer console and instead of the code before you just have to enter:
+To switch back to the standard layout you do the same as before. You go to your developer console and instead of the code before you just have to enter this instead:
 ```JavaScript
 document.cookie="VISITOR_INFO1_LIVE=; path=/; domain=.youtube.com";window.location.reload();
 ```
