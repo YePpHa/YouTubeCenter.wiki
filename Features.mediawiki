@@ -34,10 +34,10 @@ This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]
 This removes the YouTube title from the tab name when you are on YouTube.com.
 
 === Show Player Playing Icon In Title ===
-This option is currently only found in the dev version of YouTube Center here on GitHub. It let's you configure if you want to show the play icon in the title while you are playing a video. If you don't want this feature turned on, you can turn it off in the YouTube Center Settings.
+This option let's you configure if you want to show the play icon in the title while you are playing a video. If you don't want this feature turned on, you can turn it off in the YouTube Center Settings.
 
 === Only One Player Instance Playing ===
-This is another option currently only found in the dev version of YouTube Center. This feature automatically pauses the video you're playing when you are playing another video, so that way you don't hear two videos playing at the same time, so it's very useful. You can turn it on or off in the YouTube Center settings.
+This feature automatically pauses the video you're playing when you are playing another video, so that way you don't hear two videos playing at the same time, so it's very useful. You can turn it on or off in the YouTube Center settings.
 
 === Watched Videos ===
 This feature will mark the videos you've watched as watched. Normally YouTube had this feature, but they broke it themselves somehow (it seems like YouTube have fixed this).
