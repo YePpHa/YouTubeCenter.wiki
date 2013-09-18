@@ -13,6 +13,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Catalan
 |Joan Alemany & Raül Cambeiro
 |-
+|Česky
+|Czech
+|[http://petr.vostrel.cz/ Petr Vostřel]
+|-
 |Deutsch
 |German
 |Simon Artmann & Sven "Hidden" W
