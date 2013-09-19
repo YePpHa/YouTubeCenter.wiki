@@ -7,62 +7,44 @@ YouTube Center is an userscript designed to expand the functionality of YouTube.
 YouTube Center is hosted on http://userscripts.org, but mirrors are also available. YouTube Center has also been compiled to extensions for Firefox, Chrome, Opera, Safari and Maxthon.
 
 ### Userscript
-Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)
-
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)
-
-Mirror: [Mega](https://mega.co.nz/#!p8tTnTjI!A4MF6HQt1Dt5oAeTlKycnUIXQWI1vmzbe3B-bceWnGk)
-
+Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)<br />
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)<br />
+Mirror: [Mega](https://mega.co.nz/#!p8tTnTjI!A4MF6HQt1Dt5oAeTlKycnUIXQWI1vmzbe3B-bceWnGk)<br />
 Mirror: [Box](https://app.box.com/s/fo6kb8xxivmph65arzmp)
 
 ### Firefox Extension
-AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/
-
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)
-
-Mirror: [Mega](https://mega.co.nz/#!A4U1jDrR!C93mfUYxwhhR-51D3S_S42SYF-852BBlVSGyNvMhb7k)
-
+AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)<br />
+Mirror: [Mega](https://mega.co.nz/#!A4U1jDrR!C93mfUYxwhhR-51D3S_S42SYF-852BBlVSGyNvMhb7k)<br />
 Mirror: [Box](https://app.box.com/s/zs0joahxvfkgmaupl1s0)
 
 ### Firefox Legacy (Not recommended)
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-legacy.xpi)
-
-Mirror: [Mega](https://mega.co.nz/#!5tsEiDTL!Hlw_DBBthO3ye88ReNVgsUHZS_RLphPRkBEQvB8UUgw)
-
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-legacy.xpi)<br />
+Mirror: [Mega](https://mega.co.nz/#!5tsEiDTL!Hlw_DBBthO3ye88ReNVgsUHZS_RLphPRkBEQvB8UUgw)<br />
 Mirror: [Box](https://app.box.com/s/pykz2t4e72rk0na7nj52)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
-Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/
-
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)
-
-Mirror: [Mega](https://mega.co.nz/#!AgUSyKTQ!N4kK50BcQTsLH7AdgcpA1iyvv91fUlECJ3vnA-9hxmA)
-
+Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)<br />
+Mirror: [Mega](https://mega.co.nz/#!AgUSyKTQ!N4kK50BcQTsLH7AdgcpA1iyvv91fUlECJ3vnA-9hxmA)<br />
 Mirror: [Box](https://app.box.com/s/rt7n1oi6liiy64vcxcjf)
 
 ### Opera 14 or older Extension
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)
-
-Mirror: [Mega](https://mega.co.nz/#!Nt1i0R5T!d7gLgkVsFvH-zGTHK0sDdxTLvO9u0ri-0h-_tSSEPQY)
-
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)<br />
+Mirror: [Mega](https://mega.co.nz/#!Nt1i0R5T!d7gLgkVsFvH-zGTHK0sDdxTLvO9u0ri-0h-_tSSEPQY)<br />
 Mirror: [Box](https://app.box.com/s/ymcfm503uztohe485smt)
 
 ### Safari Extension
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)
-
-Mirror: [Mega](https://mega.co.nz/#!g111kJSA!fuWco3iWt_m8Pf769kf_-0Hm-Q8xOmpp4-Lp0-XEAfc)
-
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)<br />
+Mirror: [Mega](https://mega.co.nz/#!g111kJSA!fuWco3iWt_m8Pf769kf_-0Hm-Q8xOmpp4-Lp0-XEAfc)<br />
 Mirror: [Box](https://app.box.com/s/exbh5orug1106o6gkgvn)
 
 ### Maxthon Extension
-Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201
-
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)
-
-Mirror: [Mega](https://mega.co.nz/#!oxFgySaT!efPzHxXn-pWOVpHu14zJ-WDWGhlDfjmIt915p8C6M1c)
-
+Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201<br />
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)<br />
+Mirror: [Mega](https://mega.co.nz/#!oxFgySaT!efPzHxXn-pWOVpHu14zJ-WDWGhlDfjmIt915p8C6M1c)<br />
 Mirror: [Box](https://app.box.com/s/b2ofzk8pf6c4ra5hdzjn)
 
 ### Internet Explorer
