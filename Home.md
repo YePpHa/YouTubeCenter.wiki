@@ -6,6 +6,8 @@ YouTube Center is an userscript designed to expand the functionality of YouTube.
 ## Download
 YouTube Center is hosted on http://userscripts.org, but mirrors are also available. YouTube Center has also been compiled to extensions for Firefox, Chrome, Opera, Safari and Maxthon.
 
+It's also possible to download from [Bitbucket](https://bitbucket.org/YePpHa/youtube-center/downloads).
+
 ### Userscript
 Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)<br />
