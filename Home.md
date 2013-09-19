@@ -67,12 +67,33 @@ Mirror: [Box](https://app.box.com/s/cjg7dth6nqnmyzy8h94e)
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
 
 ## Latest Changelog
-* Added welcome dialog when you first install YouTube Center.
-* Added option to use an experimental settings dialog (enabled by default).
-* Fixed SPF.
-* Fixed prevent auto play bug when advertisements are shown in the video.
-* Fixed YouTube Center not working in IE.
-* Fixed more bugs...
-* Began working on a new Firefox addon, which should work on the beta version of Firefox (24+).
+* All settings are reset. So that means that you have to reconfigure them.
+* New settings.
+* Settings are now synced between tabs.
+* Only one instance of the player playing, where it will pause the other videos.
+* Option to remove the play icon in the title.
+* Remove Endscreen option will now work for HTML5 player.
+* Enhanced the Placement: Move Elements option to display the border of the drop zone.
+* Added animated thumbnails, which can be configred in the Video Thumbnail tab in the Settings.
+* Added ability to force the player to be either the HTML5 player or Flash player.
+* Added Prevent Tab Auto-Play/Prevent Tab Auto-Buffer/Prevent Tab Playlist Auto-Play/Prevent Tab Playlist Auto-Buffering.
+* Added HTML5 feature, download, which will force the filename for the downloaded videos/audio to be what is specified in the settings.
+* Added option to remove the Ticker. It's the blue bar, which appears at the top of the page at times.
+* Added option to click through the lights off layer. Please note that this option may not work on all browser (http://caniuse.com/#feat=pointer-events).
+* Added image on welcome dialog for the experimental topbar layout.
+* Always Hide The Guide is now fixed and therefore will not hide the guide when not on the watch page (video page).
+* Added callback for saveSettings (used when resetting the settings).
+* Safari uses new method to store its settings.
+* New Firefox addon, which will work on future versions of Firefox (v24+). This will mean that the settings needs to be reconfigured.
+* The Chrome extension now stores its settings in a different way, which allows for the settings to be shared accross domains/protocols. This means that the settings needs to be reconfigured.
+* Corrected domain change for an external MP3 service.
+* Update Checker will not work if you're using an addon, which has been uploaded to addons.opera.com or addons.mozilla.org.
+* Fixed bug where the player was not aligned correctly when the center page option was disabled or/and the resize was disabled.
+* Fixed Like/Dislike button disappearing when moving buttons.
+* Fixed the player at rare times will just become not aligned.
+* Fixed SPF. It will now completely disable SPF.
+* Fixed bug where the welcome screen appears in the embed videos.
+* Fixed incompatibility issue with some scripts which removed the welcome screen and therefore watching videos became impossible.
+* More bugs fixed...
 
 [[Previous Changelogs|Changelog]]
