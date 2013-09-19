@@ -11,7 +11,7 @@ Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)
 
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)
 
-Mirror: [Mega](https://mega.co.nz/#!89UilZxa!cw_p-FZzCx2FwhAGJwMwYWyL0qUtN2cQ4yBZ3xH6AJg)
+Mirror: [Mega](https://mega.co.nz/#!p8tTnTjI!A4MF6HQt1Dt5oAeTlKycnUIXQWI1vmzbe3B-bceWnGk)
 
 Mirror: [Box](https://app.box.com/s/q86hjtmx1b14znpqq2bj)
 
@@ -20,37 +20,39 @@ AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-
 
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)
 
-Mirror: [Mega](https://mega.co.nz/#!poUHDbLb!O5KgPwB7W0Lq_Phy8c9KsV5aVu0cfx5ehr1U2dh_KeM)
+Mirror: [Mega](https://mega.co.nz/#!A4U1jDrR!C93mfUYxwhhR-51D3S_S42SYF-852BBlVSGyNvMhb7k)
 
 Mirror: [Box](https://app.box.com/s/sioqdhhz3gjnoort9imw)
 
-### Firefox Beta (for Firefox 24+)
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-beta.xpi)
+### Firefox Legacy (Not recommended)
+Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-legacy.xpi)
 
-Mirror: [Mega](https://mega.co.nz/#!J5ERDITb!UaFhAkat_yKgunkReEvIpUVVH-h7vftshjDR0kp2uOg)
+Mirror: [Mega](https://mega.co.nz/#!5tsEiDTL!Hlw_DBBthO3ye88ReNVgsUHZS_RLphPRkBEQvB8UUgw)
 
 Mirror: [Box](https://app.box.com/s/yal0hl11uog6s94uq9is)
 
 ### Chrome & Opera 15+ Extension
+This is for both Chrome and Opera.
+
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/
 
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)
 
-Mirror: [Mega](https://mega.co.nz/#!A9MRGDrI!SONbAX8ysplsxVxFGlvH5ziu3EsBCG45ZtxDiyKl2IA)
+Mirror: [Mega](https://mega.co.nz/#!AgUSyKTQ!N4kK50BcQTsLH7AdgcpA1iyvv91fUlECJ3vnA-9hxmA)
 
 Mirror: [Box](https://app.box.com/s/thjiv2smn497shc4c3ec)
 
 ### Opera 14 or older Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)
 
-Mirror: [Mega](https://mega.co.nz/#!A4dUiBxC!BsNriUtB2u1b4-009Gr2bESH_6EkyBMeaQFCSKvUyaA)
+Mirror: [Mega](https://mega.co.nz/#!Nt1i0R5T!d7gLgkVsFvH-zGTHK0sDdxTLvO9u0ri-0h-_tSSEPQY)
 
 Mirror: [Box](https://app.box.com/s/wq3boq5ij8b97j0uhhkr)
 
 ### Safari Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)
 
-Mirror: [Mega](https://mega.co.nz/#!5ksmyZLC!Lm6P-hlmaEw-TK7pJQ3Dcn_U7w0MNTgDJvVsx1s-x-A)
+Mirror: [Mega](https://mega.co.nz/#!g111kJSA!fuWco3iWt_m8Pf769kf_-0Hm-Q8xOmpp4-Lp0-XEAfc)
 
 Mirror: [Box](https://app.box.com/s/u1igduhnf1em9l02laph)
 
@@ -59,7 +61,7 @@ Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/inde
 
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)
 
-Mirror: [Mega](https://mega.co.nz/#!1otkDTxC!Fqz8ZDsgkGugCzA00NWIXDXkBjZuigRmgFxqCoxY6hE)
+Mirror: [Mega](https://mega.co.nz/#!oxFgySaT!efPzHxXn-pWOVpHu14zJ-WDWGhlDfjmIt915p8C6M1c)
 
 Mirror: [Box](https://app.box.com/s/cjg7dth6nqnmyzy8h94e)
 
