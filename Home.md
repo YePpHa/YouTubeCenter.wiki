@@ -13,7 +13,7 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 Mirror: [Mega](https://mega.co.nz/#!p8tTnTjI!A4MF6HQt1Dt5oAeTlKycnUIXQWI1vmzbe3B-bceWnGk)
 
-Mirror: [Box](https://app.box.com/s/q86hjtmx1b14znpqq2bj)
+Mirror: [Box](https://app.box.com/s/fo6kb8xxivmph65arzmp)
 
 ### Firefox Extension
 AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/
@@ -22,14 +22,14 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 Mirror: [Mega](https://mega.co.nz/#!A4U1jDrR!C93mfUYxwhhR-51D3S_S42SYF-852BBlVSGyNvMhb7k)
 
-Mirror: [Box](https://app.box.com/s/sioqdhhz3gjnoort9imw)
+Mirror: [Box](https://app.box.com/s/zs0joahxvfkgmaupl1s0)
 
 ### Firefox Legacy (Not recommended)
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-legacy.xpi)
 
 Mirror: [Mega](https://mega.co.nz/#!5tsEiDTL!Hlw_DBBthO3ye88ReNVgsUHZS_RLphPRkBEQvB8UUgw)
 
-Mirror: [Box](https://app.box.com/s/yal0hl11uog6s94uq9is)
+Mirror: [Box](https://app.box.com/s/pykz2t4e72rk0na7nj52)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
@@ -40,21 +40,21 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 Mirror: [Mega](https://mega.co.nz/#!AgUSyKTQ!N4kK50BcQTsLH7AdgcpA1iyvv91fUlECJ3vnA-9hxmA)
 
-Mirror: [Box](https://app.box.com/s/thjiv2smn497shc4c3ec)
+Mirror: [Box](https://app.box.com/s/rt7n1oi6liiy64vcxcjf)
 
 ### Opera 14 or older Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)
 
 Mirror: [Mega](https://mega.co.nz/#!Nt1i0R5T!d7gLgkVsFvH-zGTHK0sDdxTLvO9u0ri-0h-_tSSEPQY)
 
-Mirror: [Box](https://app.box.com/s/wq3boq5ij8b97j0uhhkr)
+Mirror: [Box](https://app.box.com/s/ymcfm503uztohe485smt)
 
 ### Safari Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)
 
 Mirror: [Mega](https://mega.co.nz/#!g111kJSA!fuWco3iWt_m8Pf769kf_-0Hm-Q8xOmpp4-Lp0-XEAfc)
 
-Mirror: [Box](https://app.box.com/s/u1igduhnf1em9l02laph)
+Mirror: [Box](https://app.box.com/s/exbh5orug1106o6gkgvn)
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201
@@ -63,7 +63,7 @@ Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/
 
 Mirror: [Mega](https://mega.co.nz/#!oxFgySaT!efPzHxXn-pWOVpHu14zJ-WDWGhlDfjmIt915p8C6M1c)
 
-Mirror: [Box](https://app.box.com/s/cjg7dth6nqnmyzy8h94e)
+Mirror: [Box](https://app.box.com/s/b2ofzk8pf6c4ra5hdzjn)
 
 ### Internet Explorer
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
