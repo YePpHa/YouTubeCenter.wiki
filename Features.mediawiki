@@ -214,6 +214,21 @@ Makes it possible to comment, share, click on stuff while the lights are off.
 
 ''Note: You will have to click on the light bulb again to turn the lights on again.''
 
+== Animated Thumbnails ==
+When the mouse is hovering over a video link it will go through every thumbnail available for that specific video.
+
+=== Shuffle ===
+The shuffle feature will shuffle the thumbnails so that they will be in a randomized order. So when you're hovering over a thumbnail it will instead of following a chronological it will just jump around all the available thumbnails for that video.
+
+=== Delay ===
+The Delay tells how long you have to hover over the image before the thumbnail animation begins. The Delay is in milliseconds (1/1000 seconds).
+
+=== Interval ===
+The Interval is the time that goes before the next thumbnail will change to the next one. The Interval is in milliseconds (1/1000 seconds).
+
+=== Fallback Interval ===
+The Fallback Interval is for when YouTube Center can't find the many thumbnails. So it will revert to use another method, which only has three different thumbnails for each video. So the Fallback Interval is used so that another interval time can be set. The Fallback Interval is in milliseconds (1/1000 seconds).
+
 == Video Thumbnail ==
 This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
 
