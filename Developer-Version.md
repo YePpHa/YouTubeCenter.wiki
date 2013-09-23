@@ -7,7 +7,7 @@ If you decide to use the developer version every bug you find should be reported
 Userscript: [YouTubeCenter.user.js](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js)<br />
 Chrome/Opera v15+: [YouTubeCenter.crx](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.crx)<br />
 Firefox: [YouTubeCenter.xpi](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.xpi)<br />
-Opera <15: [YouTubeCenter.oex](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.oex)<br />
+Opera &lt;15: [YouTubeCenter.oex](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.oex)<br />
 Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.mxaddon)<br />
 
 ###Safari
