@@ -3,6 +3,8 @@ YouTube Center is a userscript designed to expand the functionality of YouTube. 
 
 [[List of all the features|Features]]
 
+Information about the developer version of YouTube Center can be found [here](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version).
+
 ## Download
 YouTube Center is hosted on http://userscripts.org, but mirrors are also available. YouTube Center has also been compiled to extensions for Firefox, Chrome, Opera, Safari and Maxthon.
 
