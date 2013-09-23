@@ -1,4 +1,15 @@
-==v2.0==
+==v2.0.1==
+* Fixed embedded videos being black.
+* Fixed Chrome extension for older versions of Chrome.
+* Fixed live streams not working.
+* Fixed auto language detection of Japanese (jp->ja).
+* Fixed some options in the settings, which didn't update the rest of the page.
+* Fixed "Watched Videos". It will now only show videos as watched if it's enabled.
+* Fixed title modifications not working correctly sometimes.
+* Fixed infinite loop when watching a live stream with the player set to HTML5 (HTML5 is not supported for live streams).
+* Updated translations.
+
+==v2.0.0==
 * All settings are reset. So that means that you have to reconfigure them.
 * New settings.
 * Settings are now synced between tabs.
