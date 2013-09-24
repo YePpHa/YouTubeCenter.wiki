@@ -2,6 +2,8 @@
 
 If you're using Windows 7 and you want YouTube Center working now, you can try installing the release preview of Internet Explorer 11 for Windows 7 but it's recommended to wait until the final release of Internet Explorer 11 for Windows 7. If you're on Windows 8, you'll have to wait until October 18th for Microsoft to push out the Windows 8.1 update.
 
+There are currently two methods to get YouTube Center working with Internet Explorer...
+
 ### IEPro
 
 This tutorial should help users whom want YouTube Center working with Internet Explorer by using IEPro on Windows 7, 8 and 8.1. :)
@@ -53,7 +55,7 @@ However, there's a few downsides to using this method;
 
 * Adguard is a paid solution that requires a subscription purchase after the 30 day trial since it's a premium adblocker.
 * You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works
-* Some features of YouTube Center may not work, e.g. possible the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated
+* Some features of YouTube Center may not work, e.g. possibly the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated
 
 Still want to use YouTube Center through Adguard? It's simple...
 
