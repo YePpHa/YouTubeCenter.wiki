@@ -6,6 +6,10 @@ If you're using Windows 7 and you want YouTube Center working now, you can try i
 
 This tutorial should help users whom want YouTube Center working with Internet Explorer by using IEPro on Windows 7, 8 and 8.1. :)
 
+I'll start this out by pointing out the benefits of using this method...
+
+YouTube Center (and possibly other userscripts) in Internet Explorer
+
 * **Step 1:** Keep this in mind. IEPro will NOT work with 64-bit Internet Explorer AND you will need to make sure you have Enhanced Protected Mode DISABLED in Internet Options > Advanced in the Security section. Once you make sure of this, open Task Manager with IE open and verify that the running iexplore.exe process is 32-bit, and not 64-bit. There will be one 64-bit iexplore.exe process, but as long as there is one 32-bit process that one won't matter.
 
 **NOTE:** Internet Explorer 11 enables Enhanced Protected Mode by default, so it's imperative that you disable it.
@@ -29,15 +33,15 @@ That's it, IE should have access to the YouTube Center userscript now through IE
 ### Adguard (Paid Solution)
 It's possible to use YouTube Center by injecting the script using the paid adblocking solution, Adguard. The major benefits of using this method are the following;
 
-* A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.**
+* A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.
 * When using Adguard's WFP network driver, YouTube Center will work perfectly with Internet Explorer using Enhanced Protected Mode, 64-bit Internet Explorer, Modern UI (aka Metro) Internet Explorer, etc.
 * You get an adblocker. That's always a good thing, right?
 
 However, there's a few downsides to using this method;
 
 * Adguard is a paid solution that requires a subscription purchase after the 30 day trial since it's a premium adblocker.
-* You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works.
-* Some features of YouTube Center may not work, e.g. possible the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated.
+* You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works
+* Some features of YouTube Center may not work, e.g. possible the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated
 
 Still want to use YouTube Center through Adguard? It's simple...
 
