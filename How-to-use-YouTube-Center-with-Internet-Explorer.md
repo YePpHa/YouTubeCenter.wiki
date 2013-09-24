@@ -6,13 +6,22 @@ If you're using Windows 7 and you want YouTube Center working now, you can try i
 
 This tutorial should help users whom want YouTube Center working with Internet Explorer by using IEPro on Windows 7, 8 and 8.1. :)
 
-I'll start this out by pointing out the benefits of using this method...
+I'll start this out by pointing out the benefits of using this method;
 
-YouTube Center (and possibly other userscripts) in Internet Explorer
+* YouTube Center (and possibly other userscripts) in Internet Explorer
 
-* **Step 1:** Keep this in mind. IEPro will NOT work with 64-bit Internet Explorer AND you will need to make sure you have Enhanced Protected Mode DISABLED in Internet Options > Advanced in the Security section. Once you make sure of this, open Task Manager with IE open and verify that the running iexplore.exe process is 32-bit, and not 64-bit. There will be one 64-bit iexplore.exe process, but as long as there is one 32-bit process that one won't matter.
+Okay, one benefit but it's the only benefit that matters. That's not too bad. The downsides to using this method;
 
-**NOTE:** Internet Explorer 11 enables Enhanced Protected Mode by default, so it's imperative that you disable it.
+* Won't work with Internet Explorer with Enhanced Protected Mode enabled
+* Won't work with 64-bit Interner Explorer with or without Enhanced Protected Mode enabled
+* Won't work with the Modern UI (aka Metro) version of Internet Explorer on Windows 8 and above
+* Newer versions of YouTube Center will only work if you're using Internet Explorer 11 or above - If you're using Internet Explorer 10 or below, you'll need to use an older version of the YouTube Center script
+
+Still want to use YouTube Center with IEPro? It's simple...
+
+* **Step 1:** As mentioned above, IEPro will NOT work with 64-bit Internet Explorer AND Enhanced Protected Mode so you'll need to make sure you have both DISABLED. You can accomplish this by making sure Enable Enhanced Protect Mode is unchecked in Internet Options > Advanced in the Security section.
+
+**NOTE:** Internet Explorer 11 enables Enhanced Protected Mode by default, so it's imperative that you disable it if using this method.
 
 * **Step 2:** Download IEPro. While installing it, uncheck Enable Spell Checker but leave Enable Userscripts Plugins checked. Of course, when asked you don't want to install ProgSense. Then, let it install. In case you're having issues finding the correct download, I've mirrored the installer I use here: [mega.co.nz](https://mega.co.nz/#!qR4HhY4a!UvtYwQBoLWkzerIHl3Nff1Yv8J9HhgBvQWh5GYQUU8M)
 
@@ -34,7 +43,10 @@ That's it, IE should have access to the YouTube Center userscript now through IE
 It's possible to use YouTube Center by injecting the script using the paid adblocking solution, Adguard. The major benefits of using this method are the following;
 
 * A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.
-* When using Adguard's WFP network driver, YouTube Center will work perfectly with Internet Explorer using Enhanced Protected Mode, 64-bit Internet Explorer, Modern UI (aka Metro) Internet Explorer, etc.
+Will work with Internet Explorer with Enhanced Protected Mode enabled if using Adguard with the WFP network driver
+Will work with 64-bit Interner Explorer with or without Enhanced Protected Mode enabled if using Adguard with the WFP network driver
+Will work with the Modern UI (aka Metro) version of Internet Explorer on Windows 8 and above if using Adguard with the WFP network driver
+Newer versions of YouTube Center will only work if you're using Internet Explorer 11 or above - If you're using Internet Explorer 10 or below, you'll need to use an older version of the YouTube Center script
 * You get an adblocker. That's always a good thing, right?
 
 However, there's a few downsides to using this method;
