@@ -53,7 +53,7 @@ It's possible to use YouTube Center by injecting the script using the paid adblo
 
 However, there's a few downsides to using this method;
 
-* Adguard is a paid solution that requires a subscription purchase after the 30 day trial since it's a premium adblocker.
+* Adguard requires a paid subscription after the 30 day trial.
 * You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works
 * Some features of YouTube Center may not work, e.g. possibly the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated
 
