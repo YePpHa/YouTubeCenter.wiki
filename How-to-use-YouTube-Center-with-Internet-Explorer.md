@@ -27,9 +27,18 @@ This tutorial should help users whom want YouTube Center working with Internet E
 That's it, IE should have access to the YouTube Center userscript now through IEPro.
 
 ### Adguard (Paid Solution)
-It's possible to use YouTube Center by injecting the script using the paid solution adblocker, Adguard. This allows me to cover all browsers at once without installing Greasemonkey/Tampermonkey/IEPro/etc. As far as I can tell, all features work correctly through this method, even in IE when the script was still working for IE. Works perfect for all other browsers (embeds work, resizing, downloading, dash, etc. all work). For best results, it's recommended to use Adguard 5.7 or above!
+It's possible to use YouTube Center by injecting the script using the paid solution adblocker, Adguard. The major benefits of using this method are the following;
 
-The obvious downside to this is, Adguard is a paid solution that requires a subscription since it's a premium adblocker. Plus, getting userscripts to work through Adguard can be a bit tricky for most people and requires a single adblocking rule...
+* A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.**
+* When using Adguard's WFP network driver, YouTube Center will work perfectly with Internet Explorer using Enhanced Protected Mode, 64-bit Internet Explorer, Modern UI (aka Metro) Internet Explorer, etc.
+
+However, there's a few downsides to using this method;
+
+* Adguard is a paid solution that requires a subscription purchase after the 30 day trial since it's a premium adblocker.
+* You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works.
+* Some features of YouTube Center may not work, e.g. possible the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated.
+
+Still want to use YouTube Center through Adguard? It's simple...
 
 * If you're using Internet Explorer 10 and below, use the following rule;
 
