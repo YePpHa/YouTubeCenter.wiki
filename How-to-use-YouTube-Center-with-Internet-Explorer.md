@@ -6,13 +6,11 @@ There are currently two methods to get YouTube Center working with Internet Expl
 
 ### IEPro
 
-This tutorial should help users whom want YouTube Center working with Internet Explorer by using IEPro on Windows 7, 8 and 8.1. :)
+It's possible to get YouTube Center working with the Internet Explorer addon, IEPro.The major benefits of using this method are the following;
 
-I'll start this out by pointing out the benefits of using this method;
+* YouTube Center (and possibly other userscripts) working in Internet Explorer
 
-* YouTube Center (and possibly other userscripts) in Internet Explorer
-
-Okay, one benefit but it's the only benefit that matters. That's not too bad. The downsides to using this method;
+Okay, one benefit but it's the only benefit that matters. That's not too bad. Here's the downsides to using this method;
 
 * Won't work with Internet Explorer with Enhanced Protected Mode enabled
 * Won't work with 64-bit Interner Explorer with or without Enhanced Protected Mode enabled
