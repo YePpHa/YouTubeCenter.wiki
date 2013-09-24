@@ -4,6 +4,8 @@ I decided to write a tutorial on how to get IEPro working with Internet Explorer
 
 1. Keep this in mind. IEPro will NOT work with 64-bit Internet Explorer AND you will need to make sure you have Enhanced Protected Mode DISABLED in Internet Options > Advanced in the Security section. Once you make sure of this, open Task Manager with IE open and verify that the running iexplore.exe process is 32-bit, and not 64-bit. There will be one 64-bit iexplore.exe process, but as long as there is one 32-bit process that one won't matter.
 
+**NOTE:** Internet Explorer 11 enables Enhanced Protected Mode by default, so it's imperative that you disable it.
+
 2. Download IEPro. While installing it, uncheck Enable Spell Checker but leave Enable Userscripts Plugins checked. Of course, when asked you don't want to install ProgSense. Then, let it install. In case you're having issues finding the correct download, I've mirrored the installer I use here: [mega.co.nz](https://mega.co.nz/#!qR4HhY4a!UvtYwQBoLWkzerIHl3Nff1Yv8J9HhgBvQWh5GYQUU8M)
 
 3. This is very important. If IE opens after installing IEPro close it. Then go to where IEPro is installed (C:\Program Files\IEPro on 32-bit Windows or C:\Program Files (x86)\IEPro on 64-bit Windows) and open the userscripts folder. Once inside that folder, delete all userscripts inside.
