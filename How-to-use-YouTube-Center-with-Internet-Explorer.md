@@ -1,3 +1,7 @@
+**IMPORTANT NOTE:** YouTube Center 2.0 and above requires Internet Explorer 11 to function correctly. The reason for this is YouTube Center uses the __defineGetter__ and __defineSetter__ functions which are only available in Internet Explorer 11. Only the older YouTube Center 1.34.0 will function correctly in Internet Explorer 10 and below.
+
+If you're using Windows 7 and you want YouTube Center working now, you can try installing the release preview of Internet Explorer 11 for Windows 7. If you're on Windows 8, you'll have to wait until October 18th for Microsoft to push out the Windows 8.1 update.
+
 ### IEPro
 
 I decided to write a tutorial on how to get IEPro working with Internet Explorer on Windows 7 and 8. :)
