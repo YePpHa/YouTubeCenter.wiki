@@ -16,9 +16,9 @@ This tutorial should help users whom want YouTube Center working with Internet E
 
 4. Okay, there's two possible choices here, depending on the version of Internet Explorer you're using.
 
-a) If you're using Internet Explorer 10 and below, you need to download the [YouTube Center 1.32.4](http://userscripts.org/scripts/version/114002/622431.user.js) script by right clicking on the link, then saving it to your desktop. Then take the 622431.user.js file and rename it to YouTubeCenter.ieuser.js and drop it inside IEPro's userscripts folder. If UAC prompts you, allow it.
+**a)** If you're using Internet Explorer 10 and below, you need to download the [YouTube Center 1.32.4](http://userscripts.org/scripts/version/114002/622431.user.js) script by right clicking on the link, then saving it to your desktop. Then take the 622431.user.js file and rename it to YouTubeCenter.ieuser.js and drop it inside IEPro's userscripts folder. If UAC prompts you, allow it.
 
-b) If you're using Internet Explorer 11 or above, you need to download the [latest YouTube Center](http://userscripts.org/scripts/source/114002.user.js) script by right clicking on the link, then saving it to your desktop. Then take the 114002.user.js file and rename it to YouTubeCenter.ieuser.js and drop it inside IEPro's userscripts folder. If UAC prompts you, allow it.
+**b)** If you're using Internet Explorer 11 or above, you need to download the [latest YouTube Center](http://userscripts.org/scripts/source/114002.user.js) script by right clicking on the link, then saving it to your desktop. Then take the 114002.user.js file and rename it to YouTubeCenter.ieuser.js and drop it inside IEPro's userscripts folder. If UAC prompts you, allow it.
 
 5. Open Internet Explorer. Before we mess with IEPro, we need to disable the crappy Grab Pro addon. So, go to Internet Options > Programs and click the Manage add-ons button. Once there enable IE7Pro BHO, IE7Pro Preferences but disable Grab Pro and IE7Pro Grab and Drag. Yes, every time you disable/enable a plugin, it'll prompt you to enable/disable the rest. Look carefully when you do this so you'll end up with Grab Pro and IE7Pro Grab and Drag disabled but with IE7Pro BHO and IE7Pro Preferences enabled. Close IE then reopen it for safe measure.
 
