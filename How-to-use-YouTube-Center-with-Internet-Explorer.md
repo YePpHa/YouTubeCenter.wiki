@@ -27,25 +27,23 @@ This tutorial should help users whom want YouTube Center working with Internet E
 That's it, IE should have access to the YouTube Center userscript now through IEPro.
 
 ### Adguard (Paid Solution)
-Personally, I like using YouTube Center through Adguard. This allows me to cover all browsers at once without installing Greasemonkey/Tampermonkey/IEPro/etc. As far as I can tell, all features work correctly through this method, even in IE when the script was still working for IE. Works perfect for all other browsers (embeds work, resizing, downloading, dash, etc. all work).
+Personally, I like using YouTube Center through Adguard. This allows me to cover all browsers at once without installing Greasemonkey/Tampermonkey/IEPro/etc. As far as I can tell, all features work correctly through this method, even in IE when the script was still working for IE. Works perfect for all other browsers (embeds work, resizing, downloading, dash, etc. all work). For best results, it's recommended to use Adguard 5.7 or above!
 
 The obvious downside to this is, Adguard is a paid solution that requires a subscription since it's a premium adblocker. Plus, getting userscripts to work through Adguard can be a bit tricky for most people and requires a single adblocking rule...
 
-If you're using Internet Explorer 10 and below, use the following rule;
+* If you're using Internet Explorer 10 and below, use the following rule;
 
 ```
 youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/version/114002/622431.user.js"></script> <style type="text/css"> #adg_end_script_inject
 ```
 
-If you're using Internet Explorer 11 and above, using the following rule;
+* If you're using Internet Explorer 11 and above, using the following rule;
 
 ```
 youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject
 ```
 
-This rule when added to Adguard injects YouTube Center into YouTube and pages with embedded YouTube videos.
-
-Anyone wanting to try this method should wait until Adguard 5.7 is released to the public because Adguard 5.7 filters HTTPS connections and it can filter Metro/Modern apps/IE. I'm currently a beta tester of Adguard 5.7 and I will tell you YouTube Center injected via the method above works perfectly in all browsers, even on HTTPS YouTube. Yes, with Adguard I can even get YouTube Center working with 64-bit Internet Explorer (Enhanced Protected Mode) and Metro/Modern UI Internet Explorer... well, when the script was working. :P
+This rule when added to Adguard injects YouTube Center into YouTube and pages with embedded YouTube videos. That's it! YouTube Center should be working fine now!
 
 
 
