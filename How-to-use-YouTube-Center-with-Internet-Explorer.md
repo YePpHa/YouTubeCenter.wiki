@@ -43,10 +43,10 @@ That's it, IE should have access to the YouTube Center userscript now through IE
 It's possible to use YouTube Center by injecting the script using the paid adblocking solution, Adguard. The major benefits of using this method are the following;
 
 * A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.
-Will work with Internet Explorer with Enhanced Protected Mode enabled if using Adguard with the WFP network driver
-Will work with 64-bit Interner Explorer with or without Enhanced Protected Mode enabled if using Adguard with the WFP network driver
-Will work with the Modern UI (aka Metro) version of Internet Explorer on Windows 8 and above if using Adguard with the WFP network driver
-Newer versions of YouTube Center will only work if you're using Internet Explorer 11 or above - If you're using Internet Explorer 10 or below, you'll need to use an older version of the YouTube Center script
+* Will work with Internet Explorer with Enhanced Protected Mode enabled if using Adguard with the WFP network driver
+* Will work with 64-bit Interner Explorer with or without Enhanced Protected Mode enabled if using Adguard with the WFP network driver
+* Will work with the Modern UI (aka Metro) version of Internet Explorer on Windows 8 and above if using Adguard with the WFP network driver
+* Newer versions of YouTube Center will only work if you're using Internet Explorer 11 or above - If you're using Internet Explorer 10 or below, you'll need to use an older version of the YouTube Center script
 * You get an adblocker. That's always a good thing, right?
 
 However, there's a few downsides to using this method;
