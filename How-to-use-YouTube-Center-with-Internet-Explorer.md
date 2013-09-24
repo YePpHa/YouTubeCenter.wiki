@@ -4,7 +4,7 @@ If you're using Windows 7 and you want YouTube Center working now, you can try i
 
 ### IEPro
 
-I decided to write a tutorial on how to get IEPro working with Internet Explorer on Windows 7 and 8. :)
+This tutorial should help users whom want YouTube Center working with Internet Explorer by using IEPro on Windows 7, 8 and 8.1. :)
 
 1. Keep this in mind. IEPro will NOT work with 64-bit Internet Explorer AND you will need to make sure you have Enhanced Protected Mode DISABLED in Internet Options > Advanced in the Security section. Once you make sure of this, open Task Manager with IE open and verify that the running iexplore.exe process is 32-bit, and not 64-bit. There will be one 64-bit iexplore.exe process, but as long as there is one 32-bit process that one won't matter.
 
