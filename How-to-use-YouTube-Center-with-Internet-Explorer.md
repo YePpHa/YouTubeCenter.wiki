@@ -60,13 +60,13 @@ Still want to use YouTube Center through Adguard? It's simple...
 * If you're using Internet Explorer 10 and below, copy and paste the following rule into Adguard's user filter;
 
 ```
-youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/version/114002/622431.user.js"></script> <style type="text/css"> #adg_end_script_inject
+youtube.com####adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/version/114002/622431.user.js"></script> <style type="text/css"> #adg_end_script_inject
 ```
 
 * If you're using Internet Explorer 11 and above, copy and paste the following rule into Adguard's user filter;
 
 ```
-youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject
+youtube.com####adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject
 ```
 
 This rule when added to Adguard injects YouTube Center into YouTube and pages with embedded YouTube videos. That's it! YouTube Center should be working more-or-less perfectly!
