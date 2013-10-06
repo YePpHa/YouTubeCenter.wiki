@@ -1,7 +1,7 @@
-If you want to donate there is currently only one method to do this by and that's by PayPal.
+If you want to donate there are two methods. One is by PayPal and the other is by Bitcoin.
 
 ### PayPal
-Simply go to this [PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=WBCAMLGT5T9J6&lc=DK&item_name=YouTube%20Center&item_number=ytcenter&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_SM%2egif%3aNonHosted) page and follow the instructions on the PayPal page.
+To donate through PayPal go to this [page](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/support/PayPal.html) and follow the instructions on the page.
 
 ### Bitcoin
 It's possible to use Bitcoin to donate. Just send the Bitcoins to this address: [185TU5uqfYjXNkXTSBuTrmt5xnxJCnuMKw](bitcoin:185TU5uqfYjXNkXTSBuTrmt5xnxJCnuMKw)<br />
