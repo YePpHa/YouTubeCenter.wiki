@@ -20,12 +20,8 @@ Mirror: [Box](https://app.box.com/s/ximen74imrxzvqqiaaze)
 AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)<br />
 Mirror: [Mega](https://mega.co.nz/#!5pMQBY7Q!UVxkj3UnYCAK5odoP3IHFkMBkX4n9Pf0S_GRAj2NFW8)<br />
-Mirror: [Box](https://app.box.com/s/x739qbqwb0flkjtrzqnf)
-
-### Firefox Legacy (Not recommended)
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter-legacy.xpi)<br />
-Mirror: [Mega](https://mega.co.nz/#!Ytk2GaCL!M9OwiAt1V8UFVbN111IGMXF-TP1-ztE0TMRVUcuEudE)<br />
-Mirror: [Box](https://app.box.com/s/n1mmaddoqcvh0zln6v4o)
+Mirror: [Box](https://app.box.com/s/x739qbqwb0flkjtrzqnf)<br />
+[![cb-firefox](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
@@ -33,7 +29,8 @@ This is for both Chrome and Opera.
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)<br />
 Mirror: [Mega](https://mega.co.nz/#!h1VxjLKQ!TBw0QWaoeAlJBhzYFkjKzi-JxtN16VEZF8rLEXWGA1E)<br />
-Mirror: [Box](https://app.box.com/s/fmh1qvg1adlplcy8kdig)
+Mirror: [Box](https://app.box.com/s/fmh1qvg1adlplcy8kdig)<br />
+[![cb-chrome](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
 
 ### Opera 14 or older Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)<br />
