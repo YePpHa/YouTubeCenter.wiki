@@ -9,7 +9,7 @@ If you're using another browser try searching for how to open your developer con
 
 Thereafter you just have to enter the following code into the console and press enter to run the code:
 ```JavaScript
-document.cookie="VISITOR_INFO1_LIVE=Gapj9bz_H8M; path=/; domain=.youtube.com";window.location.reload();
+document.cookie="VISITOR_INFO1_LIVE=lnq3tYnrDNU; path=/; domain=.youtube.com";window.location.reload();
 ```
 
 Then the page will refresh and you will have the new experimental layout.
