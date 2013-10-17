@@ -231,7 +231,7 @@ If this option is enabled it will activate the mode every time you visit a video
 ==== Enable Animations ====
 This option will enable the animations for when entering and exiting the "Scroll Top Player" mode.
 
-==== Hide Scrollbar ====
+==== Hide Scrollbar (Option Disabled) ====
 This will hide the scrollbar on the page. This might cause the inability to exit the "Scroll Top Player" mode.
 
 ==== Increase Counter by Scrolling To The Top of The Page ====
