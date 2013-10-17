@@ -81,7 +81,7 @@ This will remove the endscreen from the player. The endscreen appears when a vid
 === Switch to Share Tab at End of Video ===
 By disabling this option it will prevent YouTube from switching to the share tab when the video ends.
 
-* This option will be removed in the next version of YouTube Center
+This option will be removed in the next version of YouTube Center
 
 === Switch To Tab At Like of Video ===
 This option will switch the tabs when the video has been liked. It can either be set to none, which will not switch the tabs or it can be set to any of the other tabs.
