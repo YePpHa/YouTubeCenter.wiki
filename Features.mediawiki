@@ -228,6 +228,12 @@ The Scroll Top Player is a mode, which can be entered by scrolling to the top of
 ==== Activated by Default ====
 If this option is enabled it will activate the mode every time you visit a video.
 
+==== Only when Video is Playing ====
+Only when the video is playing will it be possible to enter the "Scroll Top Player" mode.
+
+==== Scroll Up To Exit Mode ====
+This option will force you to scroll up instead to exit the "Scroll Top Player" mode.
+
 ==== Enable Animations ====
 This option will enable the animations for when entering and exiting the "Scroll Top Player" mode.
 
