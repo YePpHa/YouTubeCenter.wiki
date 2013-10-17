@@ -247,7 +247,7 @@ This will count as scrolling up when you've already scrolled to the top. It incr
 This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Fullscreen Top Player" mode.
 
 ==== Amount To Exit ====
-This is the amount of times you have to scroll down when you're in the "Fullscreen Top Player" mode to exit the mode.
+This is the amount of times you have to scroll down (might be up instead depending on the "Scroll Up To Exit Mode" option) when you're in the "Fullscreen Top Player" mode to exit the mode.
 
 ==== Counter Reset After ====
 This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
