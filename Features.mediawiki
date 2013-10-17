@@ -222,32 +222,32 @@ Makes it possible to comment, share, click on stuff while the lights are off.
 
 ''Note: You will have to click on the light bulb again to turn the lights on again.''
 
-=== Scroll Top Player ===
-The Scroll Top Player is a mode, which can be entered by scrolling to the top of the page. It will make the player fill the whole window. To exit the mode can be done by scrolling down.
+=== Fullscreen Top Player ===
+The "Fullscreen Top Player" is a mode, which can be entered by scrolling to the top of the page. It will make the player fill the whole window. To exit the mode can be done by scrolling down.
 
 ==== Activated by Default ====
 If this option is enabled it will activate the mode every time you visit a video.
 
 ==== Only when Video is Playing ====
-Only when the video is playing will it be possible to enter the "Scroll Top Player" mode.
+Only when the video is playing will it be possible to enter the "Fullscreen Top Player" mode.
 
 ==== Scroll Up To Exit Mode ====
-This option will force you to scroll up instead to exit the "Scroll Top Player" mode.
+This option will force you to scroll up instead to exit the "Fullscreen Top Player" mode.
 
 ==== Enable Animations ====
-This option will enable the animations for when entering and exiting the "Scroll Top Player" mode.
+This option will enable the animations for when entering and exiting the "Fullscreen Top Player" mode.
 
 ==== Hide Scrollbar (Option Disabled) ====
-This will hide the scrollbar on the page. This might cause the inability to exit the "Scroll Top Player" mode.
+This will hide the scrollbar on the page. This might cause the inability to exit the "Fullscreen Top Player" mode.
 
 ==== Increase Counter by Scrolling To The Top of The Page ====
 This will count as scrolling up when you've already scrolled to the top. It increases it when you scroll to the border of the top of the page (it will not increase the counter if it's scrolled more than the top border).
 
 ==== Amount To Enter ====
-This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Scroll Top Player" mode.
+This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Fullscreen Top Player" mode.
 
 ==== Amount To Exit ====
-This is the amount of times you have to scroll down when you're in the "Scroll Top Player" mode to exit the mode.
+This is the amount of times you have to scroll down when you're in the "Fullscreen Top Player" mode to exit the mode.
 
 ==== Counter Reset After ====
 This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
