@@ -78,8 +78,14 @@ This feature will reset all your settings in YouTube Center for you. When you cl
 === Remove Endscreen ===
 This will remove the endscreen from the player. The endscreen appears when a video has ended and it contains related videos.
 
-=== Switch to Share Tab at End of Video ===
+=== Switch to Share Tab at End of Video (deprecated) ===
 By disabling this option it will prevent YouTube from switching to the share tab when the video ends.
+
+=== Switch To Tab At Like of Video ===
+This option will switch the tabs when the video has been liked. It can either be set to none, which will not switch the tabs or it can be set to any of the other tabs.
+
+=== Switch To Tab At End of Video ===
+This option will switch the tabs when the video has been ended. It can either be set to none, which will not switch the tabs or it can be set to any of the other tabs.
 
 === Guide Mode ===
 The guide mode feature gives you the option to have the guide to be opened or closed every time you go to a video (or any other page where the guide is available).
@@ -213,6 +219,27 @@ Makes it possible to comment, share, click on stuff while the lights are off.
 ''[http://caniuse.com/#feat=pointer-events Supported Browsers]''
 
 ''Note: You will have to click on the light bulb again to turn the lights on again.''
+
+=== Scroll Top Player ===
+The Scroll Top Player is a mode, which can be entered by scrolling to the top of the page. It will make the player fill the whole window. To exit the mode can be done by scrolling down.
+
+==== Activated by Default ====
+If this option is enabled it will activate the mode every time you visit a video.
+
+==== Hide Scrollbar ====
+This will hide the scrollbar on the page. This might cause the inability to exit the "Scroll Top Player" mode.
+
+==== Increase Counter by Scrolling To The Top of The Page ====
+This will count as scrolling up when you've already scrolled to the top. It increases it when you scroll to the border of the top of the page (it will not increase the counter if it's scrolled more than the top border).
+
+==== Amount To Enter ====
+This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Scroll Top Player" mode.
+
+==== Amount To Exit ====
+This is the amount of times you have to scroll down when you're in the "Scroll Top Player" mode to exit the mode.
+
+==== Counter Reset After ====
+This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
 
 == Animated Thumbnails ==
 When the mouse is hovering over a video link it will go through every thumbnail available for that specific video.
