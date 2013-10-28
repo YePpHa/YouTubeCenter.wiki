@@ -339,6 +339,8 @@ The first part of the download button will select your preferred video format an
 
 The download menu contains all the available formats for the YouTube video you're watching.
 
+''The qualities 480p and 1080p is not available anymore for download due to a recent YouTube change.
+
 === Quality ===
 This option will help YouTube Center decide which quality you prefer for downloading. The quality is the resolution of the video (1080p+, 1080p, 720p, 480p, 360p and 240p).
 
