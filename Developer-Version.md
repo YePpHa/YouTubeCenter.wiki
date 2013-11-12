@@ -36,7 +36,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
         * Remove the blocked comment instead of replacing the content with a default text.
             * Option to remove replies too.
     * Duplication Blocking
-        * Will removes duplicates of the same user.
+        * Removes comment duplicates of the same user. This is that the content of the other comment matches it completely.
 
 ###Completed
 
