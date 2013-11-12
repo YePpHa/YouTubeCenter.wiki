@@ -12,6 +12,48 @@ Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/mas
 
 ###Safari
 
-Safari isn't always up-to-date with the latest developer version (it rarely is), because it requires me to open Safari to actually compile the Safari extension. But at rare times it will be up-to-date.
+Safari isn't always up-to-date with the latest developer version (it rarely is), because it requires me to open Safari to actually compile the Safari extension. But at rare times I will do this.
 
 Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
+
+###What might be added
+* Shortcuts manager. Set each key on the keyboard to execute different actions or macros.
+* Display changelog when YouTube Center has been updated.
+
+###What is planned for the next version
+* Option to set a default for the comments to be order by top comments or newest.
+
+###What is currently being worked on
+
+* Fixing the embedded videos to work for everyone.
+* Implementing comment filtering including adding it into the settings.
+    * The filtering is mostly done by regular expression, which is native in JavaScript.
+    * The default options will automatically block certain comments like ASCII art.
+    * Comment Blocking
+        * Whitelist - Comments that always will be shown.
+        * Blacklist - Comments that will be blocked (wont be blocked if it's in the whitelist).
+        * Adding more conditions/filters to the blocking to make it possible to customize it more.
+        * Remove the blocked comment instead of replacing the content with a default text.
+            * Option to remove replies too.
+    * Duplication Blocking
+        * Will removes duplicates of the same user.
+
+###Completed
+
+* Core functionality for subtitle download.
+* Core functionality for comment filtering.
+* The thumbnail data can be downloaded when the thumbnail only is in view (scrolled into view).
+* Added option to disable auto-play manipulation for embedded videos (don't know why I didn't add it earlier).
+* Added warning when the option "Click Through" for "Lights Off" has been enabled and the opacity is over 90%.
+* Added the ability to scroll upwards and the player will enter a somewhat fullscreen mode.
+* Expanded the feature to prevent the player from switching to the "Share" tab.
+    * Option to choose the tab the like button will go to.
+    * Available Tabs
+        * None - Will stay at the current tab.
+        * About
+        * Share
+        * Add to
+        * Stats
+* Fixed bug when Firefox addon didn't work when cookies were disabled.
+* Fixed layout issues.
+* Did some few tweaks to the gui.
