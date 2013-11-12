@@ -46,6 +46,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Added option to disable auto-play manipulation for embedded videos (don't know why I didn't add it earlier).
 * Added warning when the option "Click Through" for "Lights Off" has been enabled and the opacity is over 90%.
 * Added the ability to scroll upwards and the player will enter a somewhat fullscreen mode.
+* The player size can now have a specific aspect ratio depending on the video's aspect ratio or by setting an option.
 * Expanded the feature to prevent the player from switching to the "Share" tab.
     * Option to choose the tab the like button will go to.
     * Available Tabs
