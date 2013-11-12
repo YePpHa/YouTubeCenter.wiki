@@ -16,7 +16,7 @@ Safari isn't always up-to-date with the latest developer version (it rarely is),
 
 Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
 
-###What might be added
+###What might be added in the next version
 * Shortcuts manager. Set each key on the keyboard to execute different actions or macros.
 * Display changelog when YouTube Center has been updated.
 
