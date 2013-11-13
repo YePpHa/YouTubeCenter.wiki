@@ -25,6 +25,9 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###What is currently being worked on
 
+* Implementing a new data downloading system to make it easier to implement new features using this function.
+* Implementing a new cache system to make it easier to implement new features using this function.
+* Redoing the flags and everything else that uses caches and the downloads data.
 * Fixing the embedded videos to work for everyone.
 * Implementing comment filtering including adding it into the settings.
     * The filtering is mostly done by regular expression, which is native in JavaScript.
