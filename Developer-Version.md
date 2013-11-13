@@ -29,6 +29,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Implementing comment filtering including adding it into the settings.
     * The filtering is mostly done by regular expression, which is native in JavaScript.
     * The default options will automatically block certain comments like ASCII art.
+    * Strip URLs with optional regex (this means that you can strip all URLs or just a few selected ones).
+    * Strip words or characters with optional regex.
     * Comment Blocking
         * Whitelist - Comments that always will be shown.
         * Blacklist - Comments that will be blocked (wont be blocked if it's in the whitelist).
