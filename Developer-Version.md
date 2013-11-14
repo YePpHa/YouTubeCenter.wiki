@@ -43,9 +43,9 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
         * Removes comment duplicates of the same user. This is that the content of the other comment matches it completely.
 
 ###Needs testing
-* Embedded videos handling by YouTube Center has been remade a little bit and needs testing.
-    * Needs to test for if the black embedded videos has been fixed completely.
-    * Needs to test for if YouTube Center sometimes fails at taking over the embedded videos.
+* Embedded videos handled by YouTube Center has been remade a little bit and need to be tested.
+    * Need to be tested for if the black embedded videos has been fixed completely.
+    * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
 
 ###Completed
 
