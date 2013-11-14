@@ -28,7 +28,6 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Implementing a new data downloading system to make it easier to implement new features using this function.
 * Implementing a new cache system to make it easier to implement new features using this function.
 * Redoing the flags and everything else that uses caches and the downloads data.
-* Fixing the embedded videos to work for everyone.
 * Implementing comment filtering including adding it into the settings.
     * The filtering is mostly done by regular expression, which is native in JavaScript.
     * The default options will automatically block certain comments like ASCII art.
@@ -42,6 +41,11 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
             * Option to remove replies too.
     * Duplication Blocking
         * Removes comment duplicates of the same user. This is that the content of the other comment matches it completely.
+
+###Needs testing
+* Embedded videos handling by YouTube Center has been remade a little bit and needs testing.
+    * Needs to test for if the black embedded videos has been fixed completely.
+    * Needs to test for if YouTube Center sometimes fails at taking over the embedded videos.
 
 ###Completed
 
