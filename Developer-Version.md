@@ -71,3 +71,5 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Fixed bug when Firefox addon didn't work when cookies were disabled.
 * Fixed layout issues.
 * Did some few tweaks to the gui.
+
+If you would like to request a feature. Please take a look at the [todo list](https://github.com/YePpHa/YouTubeCenter/wiki/TODO). If you don't find the feature in the todo list you can create an issue with a description of the feature you want to request (I might close a feature request before it's implemented to make sure the issue tracker is clean).
