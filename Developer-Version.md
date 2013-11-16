@@ -49,6 +49,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Added color presets to  the color picker.
+* Added option to change the color of the rating bars (both the rating bar on the thumbnail and the one under the video).
 * Core functionality for subtitle download.
 * Core functionality for comment filtering.
 * The thumbnail data can be downloaded when the thumbnail only is in view (scrolled into view).
