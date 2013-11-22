@@ -15,6 +15,12 @@
 
 ### Features to be added
 
+* Multiple options regarding watched videos. So that the user can specify how they want their watched videos to be shown on the page.
+    * Add a red cross.
+    * Add custom CSS.
+    * ...
+* Load watched videos from a online/local file/website.
+    * Maybe make a kind of subscription like Adblock.
 * Make the player be opened by a button in a new window.
 * [HTML5 exclusive] Expand or hide the volume bar when certain conditions are met.
     * [Expand] On mouse over (enabled by default)
