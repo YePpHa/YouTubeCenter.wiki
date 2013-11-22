@@ -6,6 +6,7 @@
 * HTML5 player loaded by default causes the "Prevent Auto-Play" to not work.
 * "Auto Hide Bar" has been reported to be broken, but I haven't been able to confirm it.
 * Restricted video in a playlist stops the whole autoplay + the width of the topbar of the playlist isn't correct.
+* Ads are conflicting with the "Prevent Auto-Play" option. Reported to only occur sometimes.
 
 ### Confirmed Bugs
 
