@@ -22,6 +22,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###What is planned for the next version
 * Option to set a default for the comments to be order by top comments or newest.
+* Fix "Fullscreen Top Player" for Firefox (might be because of the smooth scroll feature in Firefox).
 
 ###What is currently being worked on
 
