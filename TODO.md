@@ -12,7 +12,7 @@
 
 * #t=SECONDS doesn't work.
 * [Might get fixed by YouTube] If player type is set to Flash and the current player type is HTML5 causes it to first rewrite the player when the video is playing (~1 second delay).
-* [Firefox Only] Two persons have reported that the YouTube Center addon crashes the browser when they're trying to watch a video (one reported it for embedded videos and the other for videos on YouTube).
+* There seems to be a bug where YouTube Center crashes the browser. It seems to be related to SPF and the recent changes YouTube have made to it.
 
 ### Features to be added
 
