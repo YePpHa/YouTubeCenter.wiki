@@ -50,6 +50,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* YouTube have added a new ad parameter to the player. This has now been added to the list of player parameters to block.
 * Fixed a bug where the thumbnail quality was displaying error (this was due to a change in YouTube).
 * Added color presets to  the color picker.
 * Added option to change the color of the rating bars (both the rating bar on the thumbnail and the one under the video).
