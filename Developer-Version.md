@@ -46,6 +46,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Embedded videos handled by YouTube Center has been remade a little bit and need to be tested.
     * Need to be tested for if the black embedded videos has been fixed completely.
     * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
+* Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
 
 ###Completed
 
