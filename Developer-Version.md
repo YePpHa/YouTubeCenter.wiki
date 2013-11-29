@@ -51,6 +51,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Fixed removal of endscreen.
+* Fixed a bug where the HTML5 player's video will be incorrectly sized (some are calling it black borders).
 * YouTube have added a new ad parameter to the player. This has now been added to the list of player parameters to block.
 * Fixed a bug where the thumbnail quality was displaying error (this was due to a change in YouTube).
 * Added color presets to  the color picker.
