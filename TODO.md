@@ -13,6 +13,7 @@
 * #t=SECONDS doesn't work.
 * [Might get fixed by YouTube] If player type is set to Flash and the current player type is HTML5 causes it to first rewrite the player when the video is playing (~1 second delay).
 * There seems to be a bug where YouTube Center crashes the browser. It seems to be related to SPF and the recent changes YouTube have made to it.
+* When you go to the next video in a playlist YouTube Center doesn't correctly modify the data.
 
 ### Features to be added
 
