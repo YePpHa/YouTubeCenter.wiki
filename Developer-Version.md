@@ -54,6 +54,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 * Fixed country flags not being visible in comments.
     * Added lazy loading of the country data to prevent the whole page from lagging.
+    * Added Antarctica flag. Note that Antarctica don't have an official flag. So the flag that is used is The Graham Bartram design.
 * Fixed removal of endscreen.
 * Fixed a bug where the HTML5 player's video will be incorrectly sized (some are calling it black borders).
 * YouTube have added a new ad parameter to the player. This has now been added to the list of player parameters to block.
