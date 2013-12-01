@@ -48,13 +48,15 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
     * Need to be tested for if the black embedded videos has been fixed completely.
     * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
+* Fixed a bug where the thumbnail quality was displaying error (this was due to a change in YouTube).
 
 ###Completed
 
+* Fixed country flags not being visible in comments.
+    * Added lazy loading of the country data to prevent the whole page from lagging.
 * Fixed removal of endscreen.
 * Fixed a bug where the HTML5 player's video will be incorrectly sized (some are calling it black borders).
 * YouTube have added a new ad parameter to the player. This has now been added to the list of player parameters to block.
-* Fixed a bug where the thumbnail quality was displaying error (this was due to a change in YouTube).
 * Added color presets to  the color picker.
 * Added option to change the color of the rating bars (both the rating bar on the thumbnail and the one under the video).
 * Core functionality for subtitle download.
