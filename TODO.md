@@ -10,7 +10,7 @@
 
 ### Confirmed Bugs
 
-* Annotations are misplaced in the HTML5 player when the player size is different from small and large.
+* Annotations are misplaced in the HTML5 player when the player size is different from the small and large player size (YouTube's default).
 * #t=SECONDS doesn't work.
 * [Might get fixed by YouTube] If player type is set to Flash and the current player type is HTML5 causes it to first rewrite the player when the video is playing (~1 second delay).
 * There seems to be a bug where YouTube Center crashes the browser. It seems to be related to SPF and the recent changes YouTube have made to it.
