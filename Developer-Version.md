@@ -52,6 +52,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Fixed YouTube embedded videos in Google+ Photo.
 * Fixed country flags not being visible in comments.
     * Added lazy loading of the country data to prevent the whole page from lagging.
     * Added Antarctica flag. Note that Antarctica don't have an official flag. So the flag that is used is [The Graham Bartram design](http://en.wikipedia.org/wiki/Flags_of_Antarctica#Graham_Bartram).
