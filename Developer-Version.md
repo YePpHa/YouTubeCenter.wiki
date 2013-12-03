@@ -44,6 +44,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
         * Removes comment duplicates of the same user. This is that the content of the other comment matches it completely.
 
 ###Needs testing
+* Added catching of thrown errors for the embedding part of YouTube Center. This is to make sure if any error occur the player will still be written. Needs to be tested to make sure it works as intended.
 * Embedded videos handled by YouTube Center has been remade a little bit and need to be tested.
     * Need to be tested for if the black embedded videos has been fixed completely.
     * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
@@ -52,6 +53,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Disabled Comment filtering (this will be enabled again at another time).
 * Fixed YouTube embedded videos in Google+ Photo.
 * Fixed country flags not being visible in comments.
     * Added lazy loading of the country data to prevent the whole page from lagging.
