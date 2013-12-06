@@ -53,6 +53,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Added an option to change the height of the rating bar (for both the video thumbnail and the rating bar under the video).
 * Disabled Comment filtering (this will be enabled again at another time).
 * Fixed YouTube embedded videos in Google+ Photo.
 * Fixed country flags not being visible in comments.
