@@ -52,6 +52,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Selected filename tags for the download feature will now have the prefix "0" if the output only has one character.
 * Fixed the error message appearing on thumbnails.
 * Added an option to change the height of the rating bar (for both the video thumbnail and the rating bar under the video).
 * Disabled Comment filtering (this will be enabled again at another time).
