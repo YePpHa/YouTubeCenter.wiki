@@ -24,7 +24,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Option to set a default for the comments to be order by top comments or newest.
 * Fix "Fullscreen Top Player" for Firefox (might be because of the smooth scroll feature in Firefox).
 
-###What is currently being worked on
+###What is currently being worked on (These features will be pushed to the next version instead)
 
 * Implementing a new data downloading system to make it easier to implement new features using this function.
 * Implementing a new cache system to make it easier to implement new features using this function.
@@ -49,10 +49,10 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
     * Need to be tested for if the black embedded videos has been fixed completely.
     * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
-* Fixed a bug where the thumbnail quality was displaying error (this was due to a change in YouTube).
 
 ###Completed
 
+* Fixed the error message appearing on thumbnails.
 * Added an option to change the height of the rating bar (for both the video thumbnail and the rating bar under the video).
 * Disabled Comment filtering (this will be enabled again at another time).
 * Fixed YouTube embedded videos in Google+ Photo.
