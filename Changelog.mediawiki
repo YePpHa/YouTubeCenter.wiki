@@ -1,3 +1,5 @@
+This page lists every changelog starting from 1.30.3.
+
 ==v2.0.1 Hotfix==
 * Fixed embedded videos being black.
 * Fixed Chrome extension for older versions of Chrome.
