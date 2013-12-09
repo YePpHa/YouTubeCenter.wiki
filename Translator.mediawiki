@@ -49,6 +49,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Korean
 |[https://www.facebook.com/MxAiNM Hyeongi Min] & [http://userscripts.org/users/ubless U Bless]
 |-
+|Norsk
+|Norwegian
+|master3395 & [http://mathias.ocdevelopment.net/ Mathias Solheim]
+|-
 |Nederlands
 |Dutch
 |Marijn Roes
