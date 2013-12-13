@@ -52,6 +52,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Fixed an issue with the new layout. It was caused by YouTube Center not detecting the new layout.
 * Added option to have the old background for the player.
 * Selected filename tags for the download feature will now have the prefix "0" if the output only has one character.
 * Fixed the error message appearing on thumbnails.
