@@ -52,6 +52,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* [Firefox Addon] Added translators to the install.rdf file.
+* [Firefox Addon] Added a way to go directly to the options from the addon manager.
 * Fixed an issue with the new layout. It was caused by YouTube Center not detecting the new layout.
 * Added option to have the old background for the player.
 * Selected filename tags for the download feature will now have the prefix "0" if the output only has one character.
