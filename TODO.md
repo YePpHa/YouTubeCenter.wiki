@@ -19,6 +19,7 @@
 
 ### Features to be added
 
+* Add an option to control the caption (subtitles) load policy (cc_load_policy).
 * Multiple options regarding watched videos. So that the user can specify how they want their watched videos to be shown on the page.
     * Add a red cross.
     * Add custom CSS.
