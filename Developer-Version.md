@@ -52,6 +52,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* YouTube Center will now notify you whenever your settings are saved in the settings dialog. The save message will appear in the bottom right corner.
 * [Firefox Addon] Added translators to the install.rdf file.
 * [Firefox Addon] Added a way to go directly to the options from the addon manager.
 * Fixed an issue with the new layout. It was caused by YouTube Center not detecting the new layout.
