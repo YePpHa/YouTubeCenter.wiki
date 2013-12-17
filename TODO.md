@@ -16,6 +16,7 @@
 * There seems to be a bug where YouTube Center crashes the browser. It seems to be related to SPF and the recent changes YouTube have made to it.
 * When you go to the next video in a playlist YouTube Center doesn't correctly modify the data.
 * YouTube Center breaks the player if it's a saved live stream.
+* If the comment flags are enabled it will lags a lot when it's loading the data.
 
 ### Features to be added
 
