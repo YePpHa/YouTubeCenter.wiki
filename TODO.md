@@ -20,6 +20,8 @@
 
 ### Features to be added
 
+* Option to only have the top player enabled and the normal player disabled.
+    * Make an option to enable/disable the scrolling feature in the top player feature (only when the normal player is disabled).
 * Add an option to control the caption (subtitles) load policy (cc_load_policy).
 * Multiple options regarding watched videos. So that the user can specify how they want their watched videos to be shown on the page.
     * Add a red cross.
