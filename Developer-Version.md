@@ -52,6 +52,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* YouTube Center will now be able to convert a video's dimensions to a quality (tiny, small, medium, large...) better than before. This will most likely fix some issues with the Auto Resolution feature.
+* Video thumbnails will now show the highest quality for only the DASH formats or the non-DASH formats and not both as it did before.
 * YouTube Center will now notify you whenever your settings are saved in the settings dialog. The save message will appear in the bottom right corner.
 * [Firefox Addon] Added translators to the install.rdf file.
 * [Firefox Addon] Added a way to go directly to the options from the addon manager.
