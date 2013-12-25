@@ -49,12 +49,15 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
     * Need to be tested for if the black embedded videos has been fixed completely.
     * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
+* The annotation fix for the HTML5 player needs to be tested.
+    * It seems like it can go into an infinite loop and crash your browser.
 
 ###Completed
 
 * YouTube Center will now be able to convert a video's dimensions to a quality (tiny, small, medium, large...) better than before. This will most likely fix some issues with the Auto Resolution feature.
 * Video thumbnails will now show the highest quality for only the DASH formats or the non-DASH formats and not both as it did before.
 * YouTube Center will now notify you whenever your settings are saved in the settings dialog. The save message will appear in the bottom right corner.
+* [HTML5 Player] The annotations have now somewhat been fixed.
 * [Firefox Addon] Added translators to the install.rdf file.
 * [Firefox Addon] Added a way to go directly to the options from the addon manager.
 * Fixed an issue with the new layout. It was caused by YouTube Center not detecting the new layout.
