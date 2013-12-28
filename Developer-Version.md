@@ -55,6 +55,9 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 
 ###Completed
 
+* Added different writing methods for embedded videos to test what works the best and to check if any of these would fix the issues with embedded videos.
+    * Default is Standard + Reload. This will use the standard method and then after a certain amount of time it will check if the player has been written and if it hasn't it will reload the page.
+* Added prefix and suffix to range elements in the settings.
 * Fixed comments. It is now possible to reply and do stuff again.
 * YouTube Center will now be able to convert a video's dimensions to a quality (tiny, small, medium, large...) better than before. This will most likely fix some issues with the Auto Resolution feature.
 * Video thumbnails will now show the highest quality for only the DASH formats or the non-DASH formats and not both as it did before.
