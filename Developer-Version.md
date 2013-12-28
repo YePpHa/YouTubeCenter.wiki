@@ -51,7 +51,8 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
 * The annotation fix for the HTML5 player needs to be tested.
     * It seems like it can go into an infinite loop and crash your browser.
-* Test if the comment section is completely fixed.
+* Test if the comment section is completely fixed (seems to be fixed so far).
+* Test the different writing methods for embedded videos.
 
 ###Completed
 
