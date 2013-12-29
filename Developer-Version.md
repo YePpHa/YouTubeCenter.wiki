@@ -53,6 +53,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
     * It seems like it can go into an infinite loop and crash your browser.
 * Test if the comment section is completely fixed (seems to be fixed so far).
 * Test the different writing methods for embedded videos.
+    * Test 5 might fix "all" issues with embedded videos.
 
 ###Completed
 
