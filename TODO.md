@@ -20,6 +20,9 @@
 
 ### Features to be added
 
+* Enable/Disable comments.
+    * Separate the option for live and normal videos.
+    * Make a button to quickly hide or show the comments.
 * Option to only have the top player enabled and the normal player disabled.
     * Make an option to enable/disable the scrolling feature in the top player feature (only when the normal player is disabled).
 * Add an option to control the caption (subtitles) load policy (cc_load_policy).
