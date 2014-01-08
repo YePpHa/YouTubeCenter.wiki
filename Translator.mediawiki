@@ -9,6 +9,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Arabic (Bahrain)
 |alihill381
 |-
+|Български
+|Bulgarian
+|Mani Farone
+|-
 |Català
 |Catalan
 |Joan Alemany & Raül Cambeiro
