@@ -44,19 +44,15 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
         * Removes comment duplicates of the same user. This is that the content of the other comment matches it completely.
 
 ###Needs testing
-* Added catching of thrown errors for the embedding part of YouTube Center. This is to make sure if any error occur the player will still be written. Needs to be tested to make sure it works as intended.
-* Embedded videos handled by YouTube Center has been remade a little bit and need to be tested.
-    * Need to be tested for if the black embedded videos has been fixed completely.
-    * Need to be tested for if YouTube Center sometimes fails at taking over the embedded videos.
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
-* The annotation fix for the HTML5 player needs to be tested.
-    * It seems like it can go into an infinite loop and crash your browser.
-* Test if the comment section is completely fixed (seems to be fixed so far).
-* Test the different writing methods for embedded videos.
-    * Test 5 might fix "all" issues with embedded videos.
 
 ###Completed
-
+* Username/Channel name will be shown again in the subscription grid again.
+* Fixed some issues with YouTube Center on Scriptish.
+* Added option to change the URL of the YouTube logo.
+* Added option to hide the text of the repeat button.
+* Added option to hide the recommended channels.
+* Added YouTube experimental selector where you can choose what layout you want to use.
 * Added different writing methods for embedded videos to test what works the best and to check if any of these would fix the issues with embedded videos.
     * Default is Standard + Reload. This will use the standard method and then after a certain amount of time it will check if the player has been written and if it hasn't it will reload the page.
 * Added prefix and suffix to range elements in the settings.
