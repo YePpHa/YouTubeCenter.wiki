@@ -5,7 +5,7 @@ You should try to clear your cookies first as that will fix the issue 99% of the
 This is caused by YouTube limiting the availability of qualities for when Dash Playback is disabled. I'm currently looking into a way to solve this issue.
 
 ### Why are the videos and thumbnails not showing in Firefox?
-You're using an outdated version of YouTube Center. Just install YouTube Center from ones of its mirrors.
+You're using an outdated version of YouTube Center. Just install YouTube Center from one of its mirrors.
 
 ### Why is YouTube Center eating a lot of RAM?
 It seems like there is an issue with Tampermonkey on Chrome where it will eat a lot of RAM. This is not happening with the Chrome extension. Therefore if this is an issue I would recommend you to use the Chrome extension instead.
