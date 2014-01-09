@@ -11,4 +11,4 @@ You're using an outdated version of YouTube Center. Just install YouTube Center 
 It seems like there is an issue with Tampermonkey on Chrome where it will eat a lot of RAM. This is not happening with the Chrome extension. Therefore if this is an issue I would recommend you to use the Chrome extension instead.
 
 ### When is the next version?
-I will release the next version when I feel it's ready. If you're really impatient or want to help test the next version go to the [developer version](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version).
+I will release the next version when I think it's ready. If you're really impatient or want to help test the next version go to the [developer version](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version).
