@@ -47,6 +47,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 * Remade how YouTube Center handles SPF, which will hopefully fix the infinite loop issue (a rare issue). Also the remake should also fix the crashing of the browser, but all this needs to be confirmed.
 
 ###Completed
+* Added option to have a gridview on collections too.
 * Username/Channel name will be shown again in the subscription grid again.
 * Fixed some issues with YouTube Center on Scriptish.
 * Added option to change the URL of the YouTube logo.
