@@ -161,7 +161,7 @@ Remove Branding Watermark will remove the watermark in the video.
 
 == Auto Play ==
 === Prevent Auto-Play ===
-Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[#Dash Playback|Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
+Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[Features#Dash Playback|Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
 
 === Prevent Auto-Buffering ===
 Prevents the video from buffering the video until you click on the player.
@@ -169,32 +169,32 @@ Prevents the video from buffering the video until you click on the player.
 === Prevent Playlist Auto-Play ===
 Prevents playlist videos from auto playing.
 
-[[#Prevent Auto-Play|See also Prevent Auto-Play.]]
+[[Features#Prevent Auto-Play|See also Prevent Auto-Play.]]
 
 === Prevent Playlist Auto-Buffering ===
 Prevents playlist videos from auto buffering.
 
-[[#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
+[[Features#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
 
 === Prevent Tab Auto-Play ===
 Prevents the video from playing if it's in a non-focused tab (background tabs) until you start the video yourself.
 
-[[#Prevent Auto-Play|See also Prevent Auto-Play.]]
+[[Features#Prevent Auto-Play|See also Prevent Auto-Play.]]
 
 === Prevent Tab Auto-Buffering ===
 Prevents the video from buffering if it's in a non-focused tab (background tabs) until you click on the player.
 
-[[#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
+[[Features#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
 
 === Prevent Tab Playlist Auto-Play ===
 Prevents the video from playing if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
 
-[[#Prevent Tab Auto-Play|See also Prevent Tab Auto-Play.]]
+[[Features#Prevent Tab Auto-Play|See also Prevent Tab Auto-Play.]]
 
 === Prevent Tab Playlist Auto-Buffering ===
 Prevents the video from buffering if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
 
-[[#Prevent Tab Auto-Buffering|See also Prevent Tab Auto-Buffering.]]
+[[Features#Prevent Tab Auto-Buffering|See also Prevent Tab Auto-Buffering.]]
 
 == Resolution ==
 Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred quality.
@@ -208,16 +208,16 @@ This option makes it possible to choose your preferred video quality.
 == Player Size ==
 The resize feature of YouTube Center allows you to resize the player to what you desire. You can choose to make the width of the player to be relative your screen width or just set it to a single value.
 
-On the YouTube player there are the two button, which will change the player size of the player by clicking on one of them. These two buttons are labeled (by YouTube Center) as "Small Resize Button" and "Large Resize Button". You can by changing the options [[#Small Resize Button|Small Resize Button]] and [[#Large Resize Button|Large Resize Button]] change what player size the player should be resized to by clicking on these buttons on the player.
+On the YouTube player there are the two button, which will change the player size of the player by clicking on one of them. These two buttons are labeled (by YouTube Center) as "Small Resize Button" and "Large Resize Button". You can by changing the options [[Features#Small Resize Button|Small Resize Button]] and [[Features#Large Resize Button|Large Resize Button]] change what player size the player should be resized to by clicking on these buttons on the player.
 
 === Default Player Size ===
-The Default Player Size option is by default on "default". This means that when you load a video it will choose the player size on what you have option you have selected on [[#Small Resize Button|Small Resize Button]] option and [[#Large Resize Button|Large Resize Button]] option. If you don't want to depend on the two other options to choose your player size for you. You can choose to change it to a player size instead of "default". This will then resize the player to the size you chose every time you visit a YouTube video.
+The Default Player Size option is by default on "default". This means that when you load a video it will choose the player size on what you have option you have selected on [[Features#Small Resize Button|Small Resize Button]] option and [[Features#Large Resize Button|Large Resize Button]] option. If you don't want to depend on the two other options to choose your player size for you. You can choose to change it to a player size instead of "default". This will then resize the player to the size you chose every time you visit a YouTube video.
 
 === Small Resize Button ===
-The "Small Resize Button" option is by default on the player size "Small" (YouTube's default). You can choose to change it to the other player sizes created in the [[#Player Size Editor|Player Size Editor]].
+The "Small Resize Button" option is by default on the player size "Small" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
 
 === Large Resize Button ===
-The "Large Resize Button" option is by default on the player size "Large" (YouTube's default). You can choose to change it to the other player sizes created in the [[#Player Size Editor|Player Size Editor]].
+The "Large Resize Button" option is by default on the player size "Large" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
 
 === Player Aspect ===
 This option makes it possible to set the player size apsect ratio to be equal the video aspect ratio. It's also possible to set it to a predefined aspect ratio.
@@ -235,7 +235,7 @@ The align option is used to align the player with the content (this is the defau
 
 The "Scroll To Player" option will every time you choose the player size it will scroll to the player.
 
-The "Scroll To Player Button" option will add a button above the player and when clicked on it. It will scroll to the player (with no white space as in [[#Scroll To Player|Scroll To Player]]).
+The "Scroll To Player Button" option will add a button above the player and when clicked on it. It will scroll to the player (with no white space as in [[Features#Scroll To Player|Scroll To Player]]).
 
 == Volume ==
 === Enable Volume Control ===
@@ -279,7 +279,7 @@ This will count as scrolling up when you've already scrolled to the top. It incr
 This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Fullscreen Top Player" mode.
 
 === Amount To Exit ===
-This is the amount of times you have to scroll down (might be up instead depending on the [[#scroll-up-to-exit-mode|Scroll Up To Exit Mode]] option) when you're in the "Fullscreen Top Player" mode to exit the mode.
+This is the amount of times you have to scroll down (might be up instead depending on the [[Features#scroll-up-to-exit-mode|Scroll Up To Exit Mode]] option) when you're in the "Fullscreen Top Player" mode to exit the mode.
 
 === Counter Reset After ===
 This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
@@ -290,92 +290,92 @@ This is the amount of time in milliseconds the counter has not been increased. W
 If this option is disabled YouTube Center will not do anything on embedded videos except for the initialization.
 
 === DASH Playback ===
-[[#DASH Playback|See Player->General->DASH Playback.]]
+[[Features#DASH Playback|See Player->General->DASH Playback.]]
 
 === Player Type ===
-[[#Player Type|See Player->General->Player Type.]]
+[[Features#Player Type|See Player->General->Player Type.]]
 
 === Auto Hide Bar ===
-[[#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
+[[Features#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
 
 === Player Theme ===
-[[#Player Theme|See Player->General->Player Theme.]]
+[[Features#Player Theme|See Player->General->Player Theme.]]
 
 === Player Color ===
-[[#Player Color|See Player->General->Player Color.]]
+[[Features#Player Color|See Player->General->Player Color.]]
 
 === Flash WMode ===
-[[#Flash WMode|See Player->General->Flash WMode.]]
+[[Features#Flash WMode|See Player->General->Flash WMode.]]
 
 === Enable Annotations ===
-[[#Enable Annotations|See Player->General->Enable Annotations.]]
+[[Features#Enable Annotations|See Player->General->Enable Annotations.]]
 
 === Enable Auto Resolution ===
-[[#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
+[[Features#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
 
 === Auto Resolution ===
-[[#Auto Resolution|See Player->Resolution->Auto Resolution.]]
+[[Features#Auto Resolution|See Player->Resolution->Auto Resolution.]]
 
 === Use Default AutoPlay ===
 This option will make YouTube Center use the default Auto-Play and Auto-Buffering options by YouTube.
 
 === Prevent Auto-Play ===
-[[#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
+[[Features#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
 
 === Prevent Auto-Buffering ===
-[[#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
+[[Features#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
 
 === Enable Volume Control ===
-[[#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
+[[Features#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
 
 === Volume ===
-[[#Volume|See Player->Volume->Volume.]]
+[[Features#Volume|See Player->Volume->Volume.]]
 
 === Mute ===
-[[#Mute|See Player->Volume->Mute.]]
+[[Features#Mute|See Player->Volume->Mute.]]
 
 == Embed ==
 === DASH Playback ===
-[[#DASH Playback|See Player->General->DASH Playback.]]
+[[Features#DASH Playback|See Player->General->DASH Playback.]]
 
 === Player Type ===
-[[#Player Type|See Player->General->Player Type.]]
+[[Features#Player Type|See Player->General->Player Type.]]
 
 === Auto Hide Bar ===
-[[#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
+[[Features#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
 
 === Player Theme ===
-[[#Player Theme|See Player->General->Player Theme.]]
+[[Features#Player Theme|See Player->General->Player Theme.]]
 
 === Player Color ===
-[[#Player Color|See Player->General->Player Color.]]
+[[Features#Player Color|See Player->General->Player Color.]]
 
 === Flash WMode ===
-[[#Flash WMode|See Player->General->Flash WMode.]]
+[[Features#Flash WMode|See Player->General->Flash WMode.]]
 
 === Enable Annotations ===
-[[#Enable Annotations|See Player->General->Enable Annotations.]]
+[[Features#Enable Annotations|See Player->General->Enable Annotations.]]
 
 === Enable Auto Resolution ===
-[[#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
+[[Features#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
 
 === Auto Resolution ===
-[[#Auto Resolution|See Player->Resolution->Auto Resolution.]]
+[[Features#Auto Resolution|See Player->Resolution->Auto Resolution.]]
 
 === Prevent Auto-Play ===
-[[#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
+[[Features#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
 
 === Prevent Auto-Buffering ===
-[[#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
+[[Features#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
 
 === Enable Volume Control ===
-[[#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
+[[Features#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
 
 === Volume ===
-[[#Volume|See Player->Volume->Volume.]]
+[[Features#Volume|See Player->Volume->Volume.]]
 
 === Mute ===
-[[#Mute|See Player->Volume->Mute.]]
+[[Features#Mute|See Player->Volume->Mute.]]
 
 = Download =
 YouTube Center offers the ability to download YouTube videos. A download button is added below the player and the download button is split up into two parts: downloading of preferred format and a menu of the available formats.
