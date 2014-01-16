@@ -40,6 +40,9 @@ It is possible to clear the watched videos from your cache by clicking on the bu
 This option will hide the videos you've watched.
 
 == Layout ==
+=== Centering Page ===
+This will center the page.
+
 === Flex Width on Page ===
 Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
