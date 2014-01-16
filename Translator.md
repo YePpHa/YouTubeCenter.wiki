@@ -1,0 +1,1 @@
+This page has been moved to [https://github.com/YePpHa/YouTubeCenter/wiki/Translators](https://github.com/YePpHa/YouTubeCenter/wiki/Translators).
