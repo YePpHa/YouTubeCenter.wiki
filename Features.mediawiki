@@ -1,3 +1,4 @@
+= General =
 == General ==
 === Multiple Languages ===
 YouTube Center supports multiple languages. Your default language is automatically selected at default if it's available otherwise it will default to English. You can also choose to set YouTube Center to another language.
@@ -7,31 +8,19 @@ YouTube Center supports multiple languages. Your default language is automatical
 === Use Secure Protocol ===
 This feature will make you use the secure protocol (https) instead of the unsecure protocol (http). So when you go to http://www.youtube.com/ it will automatically redirect you to https://www.youtube.com/ instead.
 
-=== Settings Dialog Mode ===
-This option will make the settings appear in a dialog instead of a panel on the page.
-
-This is still an experimental feature (it might replace the default settings) and therefore feedback would help a great deal in improving this.
-
-Note: A refresh of the page is required for this option to take effect. Also if you're in an YouTube experiment, which makes the topbar fixed on your screen. This option will enabled.
-
-=== Centering Page ===
-This feature will center the YouTube layout to fix YouTube's dumb mistake by aligning everything to the left.
-
-This YouTube Center feature is not needed in the [[YouTubeExperiments:TopbarLayout|new YouTube experimental layout]].
-
 === Remove Advertisements ===
 YouTube is filled with ads and this feature will get rid of all the ads on the page even those that are in the YouTube player.
-
-=== Flex Width on Page ===
-Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
 === SPF ===
 SPF simply minimizes the bandwidth and the time it takes to load the next page when you click on a link on YouTube. SPF is an experimental YouTube feature, which YouTube Center can force to be enabled.
 
-Note: Currently only working for YouTube videos. Does not work on feeds, search, channels and etc.
+Note: This might cause problems.
 
-=== Set Experimental Topbar to Static ===
-This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
+=== Auto Expand Description ===
+This will expand the description automatically.
+
+=== Auto Expand Title ===
+This will expand the title automatically.
 
 === Remove YouTube Title Suffix ===
 This removes the YouTube title from the tab name when you are on YouTube.com.
@@ -42,77 +31,50 @@ This option let's you configure if you want to show the play icon in the title w
 === Only One Player Instance Playing ===
 This feature automatically pauses the video you're playing when you are playing another video, so that way you don't hear two videos playing at the same time, so it's very useful. You can turn it on or off in the YouTube Center settings.
 
-=== Watched Videos ===
+== Watched Videos ==
 This feature will mark the videos you've watched as watched. Normally YouTube had this feature, but they broke it themselves somehow (it seems like YouTube have fixed this).
 
 It is possible to clear the watched videos from your cache by clicking on the button: "Clean Video History". Also on the subscriptions page if you've the option "Grid Subscriptions" enabled. It will be possible to add or remove videos from the watched video cache. This is done by simply clicking on the button at the top, right corner of the video thumbnail and a menu will appear with the option to remove or add videos.
 
-==== Hide Watched Videos ====
+=== Hide Watched Videos ===
 This option will hide the videos you've watched.
 
-=== Country For Comments ===
-This feature will add the country the author of the comment is from with text or a flag.
+== Layout ==
+=== Flex Width on Page ===
+Flex width will make most pages on YouTube wider. It will make the pages have a width in a range of 1003 pixels to 1422 pixels.
 
-YouTube Center displays [http://www.iso.org/iso/country_codes/iso-3166-1_decoding_table.htm ISO-3166 Country Codes] if the flags have been disabled.
+=== Flex Width on Channel ===
+The same as Flex Width on Page but for the channel page instead.
 
-The flags YouTube Center uses are from [http://www.famfamfam.com/lab/icons/flags/].
+=== Set Experimental Topbar to Static ===
+This is an option for the [[YouTubeExperiments:TopBarLayout|experimental layout]]. It will make the topbar static. This means that it wont stay at the top when you're scrolling.
 
-''Note: Not every user's location is available!''
+=== Grid Subscriptions ===
+This feature will change the layout of the subscription page to a grid layout.
+
+=== Grid Collections ===
+This feature will change the layout of the collection page to a grid layout.
 
 === Hide Ticker ===
 The Ticker is the blue bar, which appears at the top of the screen sometimes. It will normally remind you that you have multiple accounts/channels and you can switch between them.
 
 This option will make it possible to always hide it.
 
-=== Import/Export Settings ===
-Import/Export Settings is a feature used to import or export your YouTube Center settings. This feature can be accessed by clicking on the "Import/Export Settings" button.
-
-The first part of the Import/Export Settings feature is the import part. You can choose to drag and drop a valid YouTube Center Settings file and it will be imported. To finish the import all you have to do is click on the "Save & Reload" button. You can also choose to select your file by clicking on "Choose File" (the name of the button is different from browser to browser).
-
-The text field below the import part is the raw data of your settings. It will by default contain your current settings, but will change if you are in the process of importing settings (where the last step to completely import them is to click on the button: "Save & Reload").
-You can choose to edit the part yourself or copy paste the content of a "YouTube Center Settings File" to the field if the import part didn't work (older browsers do not support the import part).
-
-The "Export As File" button will save your YouTube Center Settings as a file (the content of the file will be the text field). This will only work if your browser supports HTML5 (older browser will not support this).
-
-=== Reset Settings ===
-This feature will reset all your settings in YouTube Center for you. When you click on the "Reset Settings" button a confirmation dialog will appear to make sure you want to erase all your YouTube Center settings data.
-
-== Player ==
+= Player =
+== General ==
 === Remove Endscreen ===
 This will remove the endscreen from the player. The endscreen appears when a video has ended and it contains related videos.
 
-=== Switch to Share Tab at End of Video ===
-By disabling this option it will prevent YouTube from switching to the share tab when the video ends.
-
-''This option will be replaced by "Switch To Tab At Like of Video" and "Switch To Tab At End of Video" in the next version of YouTube Center.
+=== Auto Play First Video in Endscreen ===
+This will auto play the first recommended video when the current video has ended.
 
 === Switch To Tab At Like of Video ===
-This option will switch the tabs when the video has been liked. It can either be set to none, which will not switch the tabs or it can be set to any of the other tabs.
+This option makes it possible to choose which tab you want to go to when you've liked a video.
 
 === Switch To Tab At End of Video ===
-This option will switch the tabs when the video has been ended. It can either be set to none, which will not switch the tabs or it can be set to any of the other tabs.
+This option makes it possible to choose which tab you want to go to when the video has ended.
 
-=== Guide Mode ===
-The guide mode feature gives you the option to have the guide to be opened or closed every time you go to a video (or any other page where the guide is available).
-
-=== Auto Resolution ===
-Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred.
-
-=== Annotations ===
-Annotations are those interactive boxes that popup in a video, which have been added by the uploader afterwards the video have been uploaded. The option will make it possible for the user to make the annotations be turned off by default.
-
-=== Scroll to Player ===
-Scroll to Player will scroll the page to the player so that the player will be at the top of the screen (there's a very little white space at the very top to make it feel more natural).
-
-It's advised to turn this feature off when [[YouTubeExperiments:TopbarLayout|YouTube's new experimental layout]] is used as the top bar will still stay at the top.
-
-=== Player Theme ===
-Player Theme has two options either dark or light (default: dark). The light option will change the player to use light colors instead of the default dark colors. The dark option will make the player use dark colors as is default on YouTube.
-
-=== Player Color ===
-Player Color will change the progress bar's color between red or white.
-
-=== Dash Playback ===
+=== DASH Playback ===
 Dash Playback is a method on how a video should be buffered. If Dash Playback is enabled it will buffer the video in blocks. That means that every time you seek in the video it will have to rebuffer that block and it will not buffer the next block if you're not at the very end of the current block. If Dash Playback is turned off YouTube will load normally where you can pause the video and it will buffer to the end of the video and you can jump around in the video as much as you like.
 
 YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center also have Dash Playback enabled by default.
@@ -120,6 +82,9 @@ YouTube's default option has Dash enabled, because it's buffering faster for peo
 [http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about Dash on Wikipedia]
 
 ''Please note that by disabling Dash Playback will result in 480p and 1080p not being available. This is because of a recent YouTube change.
+
+=== Player Type ===
+This option makes it possible to change the player type to either Flash or HTML5.
 
 === Auto Hide Bar ===
 Auto Hide Bar feature gives you the ability to choose if you want to hide or not hide the controlbar or progressbar.
@@ -144,6 +109,12 @@ Table of information about the different options:
 |Only Controlbar
 |Will hide the controlbar.
 |}
+
+=== Player Theme ===
+Player Theme has two options either dark or light (default: dark). The light option will change the player to use light colors instead of the default dark colors. The dark option will make the player use dark colors as is default on YouTube.
+
+=== Player Color ===
+Player Color will change the progress bar's color between red or white.
 
 === Flash WMode ===
 Flash WMode is how the flash version of the YouTube player has to be drawn in your browser.
@@ -171,154 +142,85 @@ This table explains the difference in the different options for Flash WMode.
 |}
 Read more on [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html].
 
-=== Remove Branding Banner/Background/Watermark ===
-Remove Branding Banner/Background/Watermark are options to remove all the crap on VEVO videos.
+=== Enable Annotations ===
+Annotations are those interactive boxes that popup in a video, which have been added by the uploader afterwards the video have been uploaded. The option will make it possible for the user to make the annotations be turned off by default.
 
-=== Prevent Auto Play ===
-Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[Features#Dash Playback|Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
+=== Scroll To Player ===
+Scroll to Player will scroll the page to the player so that the player will be at the top of the screen (there's a very little white space at the very top to make it feel more natural).
 
-=== Prevent Auto Buffering ===
+It's advised to turn this feature off when [[YouTubeExperiments:TopbarLayout|YouTube's new experimental layout]] is used as the top bar will still stay at the top.
+
+=== Remove Branding Banner ===
+Remove Branding Banner will remove the banner below the video.
+
+=== Remove Branding Background ===
+Remove Branding Background will remove the background behind the video.
+
+=== Remove Branding Watermark ===
+Remove Branding Watermark will remove the watermark in the video.
+
+== Auto Play ==
+=== Prevent Auto-Play ===
+Prevents the video from auto playing. It pauses the video at the start before it plays so that the video can buffer. Useful with [[#Dash Playback|Dash Playback]] turned off so that people with a slow internet connection can let it buffer.
+
+=== Prevent Auto-Buffering ===
 Prevents the video from buffering the video until you click on the player.
 
-=== Prevent Playlist Auto Play ===
+=== Prevent Playlist Auto-Play ===
 Prevents playlist videos from auto playing.
 
-[[Features#Prevent Auto Play|See also Prevent Auto Play.]]
+[[#Prevent Auto-Play|See also Prevent Auto-Play.]]
 
-=== Prevent Playlist Auto Buffering ===
+=== Prevent Playlist Auto-Buffering ===
 Prevents playlist videos from auto buffering.
 
-[[Features#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
+[[#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
 
-=== Prevent Tab Auto Play ===
+=== Prevent Tab Auto-Play ===
 Prevents the video from playing if it's in a non-focused tab (background tabs) until you start the video yourself.
 
-[[Features#Prevent Auto Play|See also Prevent Auto Play.]]
+[[#Prevent Auto-Play|See also Prevent Auto-Play.]]
 
-=== Prevent Tab Auto Buffering ===
+=== Prevent Tab Auto-Buffering ===
 Prevents the video from buffering if it's in a non-focused tab (background tabs) until you click on the player.
 
-[[Features#Prevent Auto Buffering|See also Prevent Auto Buffering.]]
+[[#Prevent Auto-Buffering|See also Prevent Auto-Buffering.]]
 
-=== Prevent Tab Playlist Auto Play ===
+=== Prevent Tab Playlist Auto-Play ===
 Prevents the video from playing if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
 
-[[Features#Prevent Tab Auto Play|See also Prevent Tab Auto Play.]]
+[[#Prevent Tab Auto-Play|See also Prevent Tab Auto-Play.]]
 
-=== Prevent Tab Playlist Auto Buffering ===
+=== Prevent Tab Playlist Auto-Buffering ===
 Prevents the video from buffering if it's in a non-focused tab (background tabs) and if it's a playlist until you start the video yourself.
 
-[[Features#Prevent Tab Auto Buffering|See also Prevent Tab Auto Buffering.]]
+[[#Prevent Tab Auto-Buffering|See also Prevent Tab Auto-Buffering.]]
 
-=== Volume Control ===
-Overrides the default volume of the YouTube player. Can be disabled if desired so.
+== Resolution ==
+Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred quality.
 
-=== Lights Off ===
-Will add an overlay to the page which fills the whole page. All content on the page will be behind the overlay except the player. This will make it easier to focus on the player.
+=== Enable Auto Resolution ===
+This will enable the Auto Resolution feature.
 
-There's an option to change the opacity of the overlay so that the content on the page can slightly be seen through it.
+=== Auto Resolution ===
+This option makes it possible to choose your preferred video quality.
 
-A color picker is included in the options to change the color of the overlay to a different color.
-
-==== Click Through ====
-Makes it possible to comment, share, click on stuff while the lights are off.
-
-''[http://caniuse.com/#feat=pointer-events Supported Browsers]''
-
-''Note: You will have to click on the light bulb again to turn the lights on again.''
-
-=== Fullscreen Top Player ===
-The "Fullscreen Top Player" is a mode, which can be entered by scrolling to the top of the page. It will make the player fill the whole window. To exit the mode can be done by scrolling down.
-
-==== Activated by Default ====
-If this option is enabled it will activate the mode every time you visit a video.
-
-==== Only when Video is Playing ====
-Only when the video is playing will it be possible to enter the "Fullscreen Top Player" mode.
-
-==== Scroll Up To Exit Mode ====
-This option will force you to scroll up instead to exit the "Fullscreen Top Player" mode.
-
-==== Enable Animations ====
-This option will enable the animations for when entering and exiting the "Fullscreen Top Player" mode.
-
-==== Hide Scrollbar (Option Disabled) ====
-This will hide the scrollbar on the page. This might cause the inability to exit the "Fullscreen Top Player" mode.
-
-==== Increase Counter by Scrolling To The Top of The Page ====
-This will count as scrolling up when you've already scrolled to the top. It increases it when you scroll to the border of the top of the page (it will not increase the counter if it's scrolled more than the top border).
-
-==== Amount To Enter ====
-This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Fullscreen Top Player" mode.
-
-==== Amount To Exit ====
-This is the amount of times you have to scroll down (might be up instead depending on the [[Features#scroll-up-to-exit-mode|Scroll Up To Exit Mode]] option) when you're in the "Fullscreen Top Player" mode to exit the mode.
-
-==== Counter Reset After ====
-This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
-
-== Animated Thumbnails ==
-When the mouse is hovering over a video link it will go through every thumbnail available for that specific video.
-
-=== Shuffle ===
-The shuffle feature will shuffle the thumbnails so that they will be in a randomized order. So when you're hovering over a thumbnail it will instead of following a chronological it will just jump around all the available thumbnails for that video.
-
-=== Delay ===
-The Delay tells how long you have to hover over the image before the thumbnail animation begins. The Delay is in milliseconds (1/1000 seconds).
-
-=== Interval ===
-The Interval is the time that goes before the next thumbnail will change to the next one. The Interval is in milliseconds (1/1000 seconds).
-
-=== Fallback Interval ===
-The Fallback Interval is for when YouTube Center can't find the many thumbnails. So it will revert to use another method, which only has three different thumbnails for each video. So the Fallback Interval is used so that another interval time can be set. The Fallback Interval is in milliseconds (1/1000 seconds).
-
-== Video Thumbnail ==
-This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
-
-Each element which can be added to the thumbnail can be customized to be positioned differently. The "Quality" and "Rating Count" has the placement options:
-* Top Left
-* Top Right
-* Bottom Left
-* Bottom Right
-The "Rating Bar" has these placement options:
-* Top
-* Bottom
-* Left
-* Right
-
-You can also choose when the rating and quality data should be downloaded. Currently there are only two options:
-* At Start of Page
-* When Mouse is Over Thumbnail
-
-It is also possible to choose when the elements should be visible. You can choose to always have the elements to be visible, but it's also possible to choose if you want them to be visible only when you're hovering your mouse over the thumbnail or when it's not hovering over it.
-
-=== Quality ===
-The "Quality" will tell you what the max quality of the video is.
-
-=== Rating Bar ===
-The "Rating Bar" is an almost replica of the rating bar under the player. Though the dislikes are red instead of grey.
-
-=== Rating Count ===
-The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
-
-== Placement ==
-Placement contains the options to enable and disable the buttons added below the YouTube player. If you're on a YouTube video an option to move these buttons is also available.
-
-To move the buttons added by YouTube Center and the one that are natively added by YouTube you first have to be on a video. Thereafter you have to toggle the "Move Elements" button by just clicking on it. This will then allow you to rearrange (drag and drop) the buttons below the player.
-
-== Resize ==
+== Player Size ==
 The resize feature of YouTube Center allows you to resize the player to what you desire. You can choose to make the width of the player to be relative your screen width or just set it to a single value.
 
-On the YouTube player there are the two button, which will change the player size of the player by clicking on one of them. These two buttons are labeled (by YouTube Center) as "Small Resize Button" and "Large Resize Button". You can by changing the options [[Features#Small Resize Button|Small Resize Button]] and [[Features#Large Resize Button|Large Resize Button]] change what player size the player should be resized to by clicking on these buttons on the player.
+On the YouTube player there are the two button, which will change the player size of the player by clicking on one of them. These two buttons are labeled (by YouTube Center) as "Small Resize Button" and "Large Resize Button". You can by changing the options [[#Small Resize Button|Small Resize Button]] and [[#Large Resize Button|Large Resize Button]] change what player size the player should be resized to by clicking on these buttons on the player.
 
 === Default Player Size ===
-The Default Player Size option is by default on "default". This means that when you load a video it will choose the player size on what you have option you have selected on [[Features#Small Resize Button|Small Resize Button]] option and [[Features#Large Resize Button|Large Resize Button]] option. If you don't want to depend on the two other options to choose your player size for you. You can choose to change it to a player size instead of "default". This will then resize the player to the size you chose every time you visit a YouTube video.
+The Default Player Size option is by default on "default". This means that when you load a video it will choose the player size on what you have option you have selected on [[#Small Resize Button|Small Resize Button]] option and [[#Large Resize Button|Large Resize Button]] option. If you don't want to depend on the two other options to choose your player size for you. You can choose to change it to a player size instead of "default". This will then resize the player to the size you chose every time you visit a YouTube video.
 
 === Small Resize Button ===
-The "Small Resize Button" option is by default on the player size "Small" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
+The "Small Resize Button" option is by default on the player size "Small" (YouTube's default). You can choose to change it to the other player sizes created in the [[#Player Size Editor|Player Size Editor]].
 
 === Large Resize Button ===
-The "Large Resize Button" option is by default on the player size "Large" (YouTube's default). You can choose to change it to the other player sizes created in the [[Features#Player Size Editor|Player Size Editor]].
+The "Large Resize Button" option is by default on the player size "Large" (YouTube's default). You can choose to change it to the other player sizes created in the [[#Player Size Editor|Player Size Editor]].
+
+=== Player Aspect ===
+This option makes it possible to set the player size apsect ratio to be equal the video aspect ratio. It's also possible to set it to a predefined aspect ratio.
 
 === Player Size Editor ===
 The Player Size Editor is the editor where you can create, delete and edit player sizes. In the header of the editor to the left is there a button: "Add Player Size". This will create a new empty player size, which you can then save or choose to discard which will remove it.
@@ -333,9 +235,149 @@ The align option is used to align the player with the content (this is the defau
 
 The "Scroll To Player" option will every time you choose the player size it will scroll to the player.
 
-The "Scroll To Player Button" option will add a button above the player and when clicked on it. It will scroll to the player (with no white space as in [[Features#Scroll To Player|Scroll To Player]]).
+The "Scroll To Player Button" option will add a button above the player and when clicked on it. It will scroll to the player (with no white space as in [[#Scroll To Player|Scroll To Player]]).
 
-== Download ==
+== Volume ==
+=== Enable Volume Control ===
+Enable the Volume Control feature, which will override the YouTube volume system.
+
+=== Volume ===
+Set the desirred volume for the Volume Control feature.
+
+=== Mute ===
+Set the audio to be muted.
+
+== Shortcuts ==
+=== Enable YouTube Player Shortcuts ===
+This will enable the YouTube player shortcuts, where it will be possible to press the SPACE button to play/pause the video.
+
+=== Enable Shortcuts on Page ===
+This will extend the YouTube Player Shortcuts to listen for key presses on the page instead of only on the player.
+
+== Fullscreen Top Player ==
+The "Fullscreen Top Player" is a mode, which can be entered by scrolling to the top of the page. It will make the player fill the whole window. To exit the mode can be done by scrolling down.
+
+=== Activated by Default ===
+If this option is enabled it will activate the mode every time you visit a video.
+
+=== Only when Video is Playing ===
+Only when the video is playing will it be possible to enter the "Fullscreen Top Player" mode.
+
+=== Exit On Video End ===
+If this option is enabled it will exit the Fullscreen Top Player mode when the video has ended.
+
+=== Scroll Up To Exit Mode ===
+This option will force you to scroll up instead to exit the "Fullscreen Top Player" mode.
+
+=== Enable Animations ===
+This option will enable the animations for when entering and exiting the "Fullscreen Top Player" mode.
+
+=== Increase Counter by Scrolling To The Top of The Page ===
+This will count as scrolling up when you've already scrolled to the top. It increases it when you scroll to the border of the top of the page (it will not increase the counter if it's scrolled more than the top border).
+
+=== Amount To Enter ===
+This is the amount of times you have to scroll upwards when you're at the top of the page before you enter the "Fullscreen Top Player" mode.
+
+=== Amount To Exit ===
+This is the amount of times you have to scroll down (might be up instead depending on the [[#scroll-up-to-exit-mode|Scroll Up To Exit Mode]] option) when you're in the "Fullscreen Top Player" mode to exit the mode.
+
+=== Counter Reset After ===
+This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
+
+= External Players =
+== Embed ==
+=== Enable Embeds ===
+If this option is disabled YouTube Center will not do anything on embedded videos except for the initialization.
+
+=== DASH Playback ===
+[[#DASH Playback|See Player->General->DASH Playback.]]
+
+=== Player Type ===
+[[#Player Type|See Player->General->Player Type.]]
+
+=== Auto Hide Bar ===
+[[#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
+
+=== Player Theme ===
+[[#Player Theme|See Player->General->Player Theme.]]
+
+=== Player Color ===
+[[#Player Color|See Player->General->Player Color.]]
+
+=== Flash WMode ===
+[[#Flash WMode|See Player->General->Flash WMode.]]
+
+=== Enable Annotations ===
+[[#Enable Annotations|See Player->General->Enable Annotations.]]
+
+=== Enable Auto Resolution ===
+[[#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
+
+=== Auto Resolution ===
+[[#Auto Resolution|See Player->Resolution->Auto Resolution.]]
+
+=== Use Default AutoPlay ===
+This option will make YouTube Center use the default Auto-Play and Auto-Buffering options by YouTube.
+
+=== Prevent Auto-Play ===
+[[#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
+
+=== Prevent Auto-Buffering ===
+[[#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
+
+=== Enable Volume Control ===
+[[#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
+
+=== Volume ===
+[[#Volume|See Player->Volume->Volume.]]
+
+=== Mute ===
+[[#Mute|See Player->Volume->Mute.]]
+
+== Embed ==
+=== DASH Playback ===
+[[#DASH Playback|See Player->General->DASH Playback.]]
+
+=== Player Type ===
+[[#Player Type|See Player->General->Player Type.]]
+
+=== Auto Hide Bar ===
+[[#Auto Hide Bar|See Player->General->Auto Hide Bar.]]
+
+=== Player Theme ===
+[[#Player Theme|See Player->General->Player Theme.]]
+
+=== Player Color ===
+[[#Player Color|See Player->General->Player Color.]]
+
+=== Flash WMode ===
+[[#Flash WMode|See Player->General->Flash WMode.]]
+
+=== Enable Annotations ===
+[[#Enable Annotations|See Player->General->Enable Annotations.]]
+
+=== Enable Auto Resolution ===
+[[#Enable Auto Resolution|See Player->Resolution->Enable Auto Resolution.]]
+
+=== Auto Resolution ===
+[[#Auto Resolution|See Player->Resolution->Auto Resolution.]]
+
+=== Prevent Auto-Play ===
+[[#Prevent Auto-Play|See Player->Auto Play->Prevent Auto-Play.]]
+
+=== Prevent Auto-Buffering ===
+[[#Prevent Auto-Buffering|See Player->Auto Play->Prevent Auto-Buffering.]]
+
+=== Enable Volume Control ===
+[[#Enable Volume Control|See Player->Volume->Enable Volume Control.]]
+
+=== Volume ===
+[[#Volume|See Player->Volume->Volume.]]
+
+=== Mute ===
+[[#Mute|See Player->Volume->Mute.]]
+
+= Download =
 YouTube Center offers the ability to download YouTube videos. A download button is added below the player and the download button is split up into two parts: downloading of preferred format and a menu of the available formats.
 
 The first part of the download button will select your preferred video format and download it without you needing to find it in the download menu.
@@ -344,6 +386,7 @@ The download menu contains all the available formats for the YouTube video you'r
 
 ''The qualities 480p and 1080p is not available anymore for download due to a recent YouTube change.
 
+== General ==
 === Quality ===
 This option will help YouTube Center decide which quality you prefer for downloading. The quality is the resolution of the video (1080p+, 1080p, 720p, 480p, 360p and 240p).
 
@@ -364,21 +407,189 @@ This option allows you to change the filename of the video you're downloading.
 === Remove Non-Alphanumeric Characters ===
 If the filename of the video contains characters that makes it unable to download it, this option will remove all characters except for alphabetic and numeric characters.
 
-=== MP3 Services ===
+== MP3 Services ==
 MP3 Services are shortcuts to external services that will be added to your download menu for quick access. Currently YouTube Center can't natively download the audio of a video and therefore support these services.
 
-== Repeat ==
+= Repeat =
 The repeat feature in YouTube Center allows you to repeat a video you're watching. It will add a resize button below the player, which you can toggle to enable the repeat function.
 
+== General ==
 === Auto Activate Repeat ===
 This option makes the repeat function be activated every time you visit a video. So if you want every video to be repeated and you're too lazy to just click on the repeat button this option will do it for you.
 
 === Show Icon ===
 This option allows you to hide the icon in the resize button.
 
-== Update ==
+=== Show Text ===
+This option allows you to hide the text in the resize button.
+
+= UI =
+== General ==
+
+=== Guide Mode ===
+The guide mode feature gives you the option to have the guide to be opened or closed every time you go to a video (or any other page where the guide is available).
+
+=== Always Hide The Guide ===
+This option will hide the guide on the player page.
+
+=== Hide Guide When Resizing ===
+This option will hide the guide when the player size is not aligned with the content (title, description, comments and etc).
+
+=== Hide Guide Count ===
+This option will hide the number beside "My Subscriptions", "Social" and etc in the guide.
+
+=== YouTube Logo Link ===
+This will change which URL the YouTube logo will redirect you to.
+
+=== Hide Feed Item Action Menu Button ===
+This will hide the button or the three dots on the thumbnails on the subscription page.
+
+=== Hide Recommended Channels ===
+This will hide the "Recommended Channels" column.
+
+=== Dark Player Background ===
+This option will add a background to the player like the old YouTube.
+
+=== Dark Player Background Color ===
+This option makes it possible to change the color of the background.
+
+=== Enable Country Flag for Uploader ===
+This will enable the country flags for the uploader of the video, which will be placed beside the channel name below the player.
+
+=== Show Country Flag ===
+If this option is enabled it will show a flag instead of text.
+
+=== Use Country Names ===
+If this option is enabled it will use the country's name instead of the country code.
+
+=== Flag Country Position ===
+This option decides where the flag/text will be placed relative to the channel name.
+
+== Rating Bar ==
+=== Rating Bar Likes Color ===
+This option makes it possible to change the color of the "likes" part of the rating bar below the player to another color.
+
+=== Rating Bar Dislikes Color ===
+This option makes it possible to change the color of the "dislikes" part of the rating bar below the player to another color.
+
+=== Height ===
+This option makes it possible to change the height of the rating bar below the player.
+
+== Placement ==
+Placement contains the options to enable and disable the buttons added below the YouTube player. If you're on a YouTube video an option to move these buttons is also available.
+
+To move the buttons added by YouTube Center and the one that are natively added by YouTube you first have to be on a video. Thereafter you have to toggle the "Move Elements" button by just clicking on it. This will then allow you to rearrange (drag and drop) the buttons below the player.
+
+== Lights Off ==
+Will add an overlay to the page which fills the whole page. All content on the page will be behind the overlay except the player. This will make it easier to focus on the player.
+
+=== Click Through ===
+Makes it possible to comment, share, click on stuff while the lights are off.
+
+''[http://caniuse.com/#feat=pointer-events Supported Browsers]''
+
+''Note: You will have to click on the light bulb again to turn the lights on again.''
+
+=== Light Off Color ===
+This option will change the color of the overlay.
+
+=== Light Off Opacity ===
+This option will change the opacity of the overlay.
+
+== Video Thumbnail ==
+=== Animation ===
+When the mouse is hovering over a video link it will go through every thumbnail available for that specific video.
+
+==== Enable Animation ====
+This option will enable the thumbnail animation.
+
+==== Shuffle ====
+The shuffle feature will shuffle the thumbnails so that they will be in a randomized order. So when you're hovering over a thumbnail it will instead of following a chronological it will just jump around all the available thumbnails for that video.
+
+==== Delay ====
+The Delay tells how long you have to hover over the image before the thumbnail animation begins. The Delay is in milliseconds (1/1000 seconds).
+
+==== Interval ====
+The Interval is the time that goes before the next thumbnail will change to the next one. The Interval is in milliseconds (1/1000 seconds).
+
+==== Fallback Interval ====
+The Fallback Interval is for when YouTube Center can't find the many thumbnails. So it will revert to use another method, which only has three different thumbnails for each video. So the Fallback Interval is used so that another interval time can be set. The Fallback Interval is in milliseconds (1/1000 seconds).
+
+=== Overlays ===
+This feature will add extra stuff to the video thumbnails on the page as a ratings and the highest quality for the video.
+
+Each element which can be added to the thumbnail can be customized to be positioned differently. The "Quality" and "Rating Count" has the placement options:
+* Top Left
+* Top Right
+* Bottom Left
+* Bottom Right
+The "Rating Bar" has these placement options:
+* Top
+* Bottom
+* Left
+* Right
+
+You can also choose when the rating and quality data should be downloaded. Currently there are only two options:
+* At Start of Page
+* When Mouse is Over Thumbnail
+
+It is also possible to choose when the elements should be visible. You can choose to always have the elements to be visible, but it's also possible to choose if you want them to be visible only when you're hovering your mouse over the thumbnail or when it's not hovering over it.
+
+==== Quality ====
+The "Quality" will tell you what the max quality of the video is.
+
+===== Separate DASH and non-DASH formats =====
+This option is used to only give you the quality of what is available for your specific settings if preferred.
+
+==== Rating Bar ====
+The "Rating Bar" is an almost replica of the rating bar under the player. Though the dislikes are red instead of grey.
+
+===== Likes Color =====
+This option makes it possible to change the color of the "likes" part of the rating bar.
+
+===== Disikes Color =====
+This option makes it possible to change the color of the "dislikes" part of the rating bar.
+
+===== Height =====
+This option makes it possible to change the height of the rating bar.
+
+==== Rating Count ====
+The "Rating Count" will tell you the exact thumbs up and thumbs down a video has.
+
+==== Watch Later Button ====
+This part only contains the option "Position" and "Visible", because it's a simple extension of the current "Watch Later Button".
+
+==== Time Code ====
+This part only contains the option "Position" and "Visible", because it's a simple extension of the current "Time Code".
+
+== Comments ==
+This feature will add the country the author of the comment is from with text or a flag.
+
+YouTube Center displays [http://www.iso.org/iso/country_codes/iso-3166-1_decoding_table.htm ISO-3166 Country Codes] if the flags have been disabled.
+
+The flags YouTube Center are using are from [http://www.famfamfam.com/lab/icons/flags/].
+
+''Note: Not every user's location is available!''
+
+=== Enable Country For Comments ===
+This option will enable the Comment Country feature.
+
+=== Show Country Flag ===
+This option will show the flags instead of the text.
+
+=== Use Country Names ===
+This option will make YouTube Center use the country names for the countries instead of the country code.
+
+=== Lazy Load ===
+This option will make YouTube Center only load the user location when needed.
+
+=== Comment Country Position ===
+This specifies where the flag/text should be placed relative to the username/channel name.
+
+= Update =
 YouTube Center has an update system, which will check if any new updates for YouTube Center are available.
 
+== General ==
 === Enable Update Checker ===
 This option will enable or disable YouTube Center's update checker. It is recommended to have this option enabled if there are no other update checker.
 
@@ -388,10 +599,22 @@ This option allows you to customize how often YouTube Center should check for up
 === Check For New Updates ===
 This feature is mostly used if you don't have the update checker activated. It will check when you click on the "Check For New Updates" button for new updates.
 
-== Debug ==
+= Debug =
+== Log ==
 This page contains the debug log. The debug log contains information about your current settings, which page you're on, logs and etc.
 
 The debug log is mostly always needed when you're reporting bugs as it contains a lot of useful data in it. A good tip on obtaining the debug log successfully with the right information is to get it as soon as the bug has happened. If you found a bug and you go to another page and then fetch the debug log. The debug log will most likely contain no information about the bug that just happened. So always get the debug log right after the bug has appeared.
 
-== About ==
-This page contains information about YouTube Center, the translators and useful sites.
+== YouTube Experiments ==
+This page will retrieve information from a database about the currently known YouTube experiments. From that tab it will be possible to change the experimental code or choose one of the known experiments by clicking on the "Select" button.
+
+= Donate =
+If you feel generous and want to donate, because you like YouTube Center or for some other reason. This page will contain the information needed to make a donation.
+
+= About =
+This page contains some basic information about who made YouTube Center including some relevant links.
+
+== Translators ==
+This tab contains a list of the people who translated YouTube Center to all the different languages.
+
+[[Translator|List of all the translators.]]
