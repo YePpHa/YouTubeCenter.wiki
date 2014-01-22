@@ -266,6 +266,12 @@ If this option is enabled it will activate the mode every time you visit a video
 === Only when Video is Playing ===
 Only when the video is playing will it be possible to enter the "Fullscreen Top Player" mode.
 
+=== Enter On Video Play ===
+This option will enter the Fullscreen Top Player mode when a video is played.
+
+=== Exit On Video Pause ===
+This option will exit the Fullscreen Top Player mode when a video is paused.
+
 === Exit On Video End ===
 If this option is enabled it will exit the Fullscreen Top Player mode when the video has ended.
 
