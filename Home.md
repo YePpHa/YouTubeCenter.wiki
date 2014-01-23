@@ -88,6 +88,7 @@ Mirror: [Box](https://app.box.com/s/zzraovhneoumpqb5ht9q)
 * Fixed an issue with the new experimental layout.
 * Fixed the error message appearing on the video thumbnails.
 * Fixed YouTube embedded videos compability.
+* [Chrome Extension] Added an option button, which will go directly to the YouTube Center settings.
 * [Firefox Extension] Fixed an issue where YouTube Center didn't work when the cookies has been disabled.
 * [Firefox Extension] The Firefox extension is now restartless.
 * [Firefox Extension] Added translators to the install.rdf file.
