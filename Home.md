@@ -16,14 +16,12 @@ It's also possible to download from [Bitbucket](https://bitbucket.org/YePpHa/you
 ### Userscript
 Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)<br />
-Mirror: [Mega](https://mega.co.nz/#!I0sAyK4D!SUj4QDyTXRh8q0q61fCDLQX9L_kgvbF3I8xm-J2DyNc)<br />
-Mirror: [Box](https://app.box.com/s/ximen74imrxzvqqiaaze)
+Mirror: [Mega](https://mega.co.nz/#!IwcHUCSY!NvDnBUhLDObL2klmAUoU5C52B51lwSKt1q81f13Q_3E)
 
 ### Firefox Extension
 AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)<br />
-Mirror: [Mega](https://mega.co.nz/#!5pMQBY7Q!UVxkj3UnYCAK5odoP3IHFkMBkX4n9Pf0S_GRAj2NFW8)<br />
-Mirror: [Box](https://app.box.com/s/x739qbqwb0flkjtrzqnf)<br />
+Mirror: [Mega](https://mega.co.nz/#!Fwd3EQJY!RTPb2GNdB0vCdT-ywcF3F1G1109oAvabw2PTJ4Uyt2E)<br />
 Mirror: [![cb-firefox](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
 
 ### Chrome & Opera 15+ Extension
@@ -31,25 +29,21 @@ This is for both Chrome and Opera.
 
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)<br />
-Mirror: [Mega](https://mega.co.nz/#!h1VxjLKQ!TBw0QWaoeAlJBhzYFkjKzi-JxtN16VEZF8rLEXWGA1E)<br />
-Mirror: [Box](https://app.box.com/s/fmh1qvg1adlplcy8kdig)<br />
+Mirror: [Mega](https://mega.co.nz/#!sxkkTTrR!C5qUAxEicVUhv5kbCJkP-BBhVu4BEII5bgu44UKrX6I)<br />
 Mirror: [![cb-chrome](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
 
 ### Opera 14 or older Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)<br />
-Mirror: [Mega](https://mega.co.nz/#!9xdEVKxT!Pz7XI2ufyIp_m4uzgTN750i-pplfRWe_Ey7DCOXHreo)<br />
-Mirror: [Box](https://app.box.com/s/u8y37rwq0ncvk2hjnqm6)
+Mirror: [Mega](https://mega.co.nz/#!hg9jkLTL!QH9v_i1h2LAvftxR8_gYpRsSOmk3WkVhBlUp5Pi_BnU)
 
 ### Safari Extension
 Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)<br />
-Mirror: [Mega](https://mega.co.nz/#!5otRRajD!QUU3mm4dE0Czh1Q3RgHsiy9CTxEnxALi3yKRGyl8pbA)<br />
-Mirror: [Box](https://app.box.com/s/xh11j8bb8ndoqwrw05iz)
+Mirror: [Mega](https://mega.co.nz/#!9hFTxSyZ!NlG8KhqlRw7ineGCI31YXRL0PbR8RZwIqrxZrGdHS_o)
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201<br />
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)<br />
-Mirror: [Mega](https://mega.co.nz/#!FtlUwZzC!PvkC1HVUpmybjh7bGC0GpENkGahooKZQrd3n3hgQtB0)<br />
-Mirror: [Box](https://app.box.com/s/zzraovhneoumpqb5ht9q)
+Mirror: [Dropbox](https://mega.co.nz/#!VptGxaKb!eIek2ldyOfHhBb_69obVpwCOd6AxT2VfniLxeO29YQo)<br />
+Mirror: [Mega](https://mega.co.nz/#!FtlUwZzC!PvkC1HVUpmybjh7bGC0GpENkGahooKZQrd3n3hgQtB0)
 
 ### Internet Explorer
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
