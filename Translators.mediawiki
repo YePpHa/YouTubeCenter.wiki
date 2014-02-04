@@ -21,6 +21,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |Czech
 |[http://petr.vostrel.cz/ Petr Vostřel]
 |-
+|Dansk
+|Danish
+|Lasse Olsen & [https://github.com/YePpHa/ Jeppe Rune Mortensen]
+|-
 |Deutsch
 |German
 |Simon Artmann & Sven "Hidden" W
