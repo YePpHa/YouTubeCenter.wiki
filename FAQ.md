@@ -1,3 +1,6 @@
+### I am having an issue?
+If you have an issue (bug, question, feature or anything) then please create an issue at the [Issue Tracker](https://github.com/YePpHa/YouTubeCenter/issues).
+
 ### Why are the embedded videos black?
 You should try to clear your cookies first as that will fix the issue 99% of the time. If the bug is still there you should create an issue on the [issue tracker](https://github.com/YePpHa/YouTubeCenter/issues).
 
