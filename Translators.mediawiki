@@ -75,7 +75,7 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |-
 |Português
 |Portuguese
-|[http://userscripts.org/users/264457 Rafael Damasceno]
+|[http://userscripts.org/users/264457 Rafael Damasceno] & João P. Moutinho Barbosa
 |-
 |Română
 |Romanian
