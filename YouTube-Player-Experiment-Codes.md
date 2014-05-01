@@ -1,11 +1,5 @@
 This wiki page is dedicated to document every experiment code for the YouTube player. Adding or removing these codes from the player configuration may change the functionality of the player.
 
-| Tables   |      Are      |  Cool |
-|----------|:-------------:|------:|
-| col 1 is |  left-aligned | $1600 |
-| col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
-
 | Code | Player Type | Description |
 |------|-------------|-------------|
 |925900|HTML5|Use the <track> element to display subtitles.|
