@@ -2,7 +2,7 @@ This wiki page is dedicated to document every experiment code for the YouTube pl
 
 | Code | Player Type | Description |
 |------|-------------|-------------|
-|925900|HTML5|Use the <track> element to display subtitles.|
+|925900|HTML5|Use the track element to display subtitles.|
 |930401|HTML5|Unknown|
 |913424|HTML5|Unknown|
 |913429|HTML5|Unknown|
