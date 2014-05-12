@@ -41,5 +41,5 @@ This wiki page is dedicated to document every experiment code for the YouTube pl
 |927877|HTML5|Unknown|
 |943602|HTML5|Unknown|
 |934026|HTML5|Unknown|
-|934026|HTML5|Adding the class `ytp-autohide-fade` to the player (#movie_player)|
+|934026|HTML5|Adding the class `ytp-autohide-fade` to the player (`#movie_player`)|
 |939937|HTML5|Unknown|
