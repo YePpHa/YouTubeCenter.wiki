@@ -33,8 +33,8 @@ This wiki page is dedicated to document every experiment code for the YouTube pl
 |926301|HTML5|Unknown|
 |926304|HTML5|Unknown|
 |930652|HTML5|Unknown|
-|931960, 931961, 931962, 931963, 931973, 931974|HTML5|Calculate elements' dimension and position in the HTML5 player by the current HTML5 player dimensions.|
-|931972|HTML5|Calculate elements' dimension and position in the HTML5 player by preset dimensions.|
+|931960, 931961, 931962, 931963, 931973, 931974|HTML5|Calculate annotations' dimension and position in the HTML5 player by the current HTML5 player dimensions. If the experiment is not enabled it will calculate it based on predefined dimensions.|
+|931972|HTML5|Unknown|
 |939933|HTML5|Unknown|
 |939940|HTML5|Unknown|
 |907252|HTML5|Unknown|
