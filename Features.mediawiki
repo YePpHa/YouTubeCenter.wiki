@@ -78,13 +78,13 @@ This option makes it possible to choose which tab you want to go to when you've 
 This option makes it possible to choose which tab you want to go to when the video has ended.
 
 === DASH Playback ===
-Dash Playback is a method on how a video should be buffered. If Dash Playback is enabled it will buffer the video in blocks. That means that every time you seek in the video it will have to rebuffer that block and it will not buffer the next block if you're not at the very end of the current block. If Dash Playback is turned off YouTube will load normally where you can pause the video and it will buffer to the end of the video and you can jump around in the video as much as you like.
+DASH Playback is a method on how a video should be buffered. If DASH Playback is enabled it will buffer the video in blocks. That means that every time you seek in the video it will have to rebuffer that block and it will not buffer the next block if you're not at the very end of the current block. If DASH Playback is turned off YouTube will load normally where you can pause the video and it will buffer to the end of the video and you can jump around in the video as much as you like.
 
-YouTube's default option has Dash enabled, because it's buffering faster for people with a good internet connection. YouTube Center also have Dash Playback enabled by default.
+YouTube's default option has DASH enabled, because it's buffering faster for people with a good internet connection. YouTube Center also have DASH Playback enabled by default.
 
-[http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about Dash on Wikipedia]
+[http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about DASH on Wikipedia]
 
-''Please note that by disabling Dash Playback will result in 480p and 1080p not being available. This is because of a recent YouTube change.
+''Please note that by disabling DASH Playback will result in 480p and 1080p not being available. This is because of a recent YouTube change.
 
 === Player Type ===
 This option makes it possible to change the player type to either Flash or HTML5.
