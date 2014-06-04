@@ -626,4 +626,4 @@ This page contains some basic information about who made YouTube Center includin
 == Translators ==
 This tab contains a list of the people who translated YouTube Center to all the different languages.
 
-[[Translator|List of all the translators.]]
+[[Translators|List of all the translators.]]
