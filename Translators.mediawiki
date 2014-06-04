@@ -37,6 +37,10 @@ A lot of different people have helped translate YouTube Center to multiple langu
 |French
 |[http://www.twitter.com/ThePoivron ThePoivron]
 |-
+|Ελληνικά
+|Greek
+|[https://twitter.com/bigdipperart Giorgio Sotiro]
+|-
 |עברית
 |Hebrew
 |baryoni
