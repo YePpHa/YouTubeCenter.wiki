@@ -3,7 +3,7 @@
 === Multiple Languages ===
 YouTube Center supports multiple languages. Your default language is automatically selected at default if it's available otherwise it will default to English. You can also choose to set YouTube Center to another language.
 
-[[Translator|List of the YouTube Center translators]]
+[[Translators|List of the YouTube Center translators]]
 
 === Use Secure Protocol ===
 This feature will make you use the secure protocol (https) instead of the unsecure protocol (http). So when you go to http://www.youtube.com/ it will automatically redirect you to https://www.youtube.com/ instead.
