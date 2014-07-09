@@ -51,8 +51,8 @@ It's possible to use YouTube Center by injecting the script using the paid adblo
 
 However, there's a few downsides to using this method;
 
-* Adguard requires a paid subscription after the 30 day trial. You can always go to their forums and sign up to become a beta tester to get a 1 year key for free.
-* There may be some userscripts that won't work - these should be reported to the Adguard developers.
+* Adguard requires a paid subscription after the 30 day trial. You can always go to their forums and sign up to become a beta tester to get a 1 year key for free
+* There may be some userscripts that won't work - these should be reported to the Adguard developers
 
 Still want to use YouTube Center through Adguard? It's simple...
 
