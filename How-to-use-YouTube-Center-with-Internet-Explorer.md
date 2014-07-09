@@ -56,14 +56,14 @@ However, there's a few downsides to using this method;
 
 Still want to use YouTube Center through Adguard? It's simple...
 
-1. Close any open browsers (Internet Explorer, Firefox, Chrome, etc.)
-2. Open Adguard
-3. On the bottom left click Extended interface
-4. Click Settings, then click Extensions
-5. Click the Add extension... button
-6. Paste in the YouTube Center Developer Version URL: https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js
-7. Press Install
-8. Open your browser(s) and test YouTube + YTC
+* **Step 1. Close any open browsers (Internet Explorer, Firefox, Chrome, etc.)
+* **Step 2. Open Adguard
+* **Step 3. On the bottom left click Extended interface
+* **Step 4. Click Settings, then click Extensions
+* **Step 5. Click the Add extension... button
+* **Step 6. Paste in the YouTube Center Developer Version URL: https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js
+* **Step 7. Press Install
+* **Step 8. Open your browser(s) and test YouTube + YTC
 
 That's it! YouTube Center should be working more-or-less perfectly!
 
