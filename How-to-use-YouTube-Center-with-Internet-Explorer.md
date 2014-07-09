@@ -40,7 +40,7 @@ Still want to use YouTube Center with IEPro? It's simple...
 That's it, IE should have access to the YouTube Center userscript now through IEPro.
 
 ### Adguard (Paid Solution)
-It's possible to use YouTube Center by injecting the script using the paid adblocking solution, Adguard. The major benefits of using this method are the following;
+It's possible to use YouTube Center by injecting the script using the paid adblocking solution, Adguard. Keep in mind you need to use Adguard 5.9 and above as it has a userscripts manager built-in. The major benefits of using this method are the following;
 
 * A great single solution for all browsers including Internet Explorer (all versions), Google Chrome, Firefox, Opera, etc. without the need of Greasemonkey, Tampermonkey, Violentmonkey, IEPro, etc.
 * Will work with Internet Explorer with Enhanced Protected Mode enabled if using Adguard with the WFP network driver
@@ -51,25 +51,21 @@ It's possible to use YouTube Center by injecting the script using the paid adblo
 
 However, there's a few downsides to using this method;
 
-* Adguard requires a paid subscription after the 30 day trial.
-* You can't get all userscripts in general to work through Adguard and getting userscripts working does require technical knowledge on how filteration rules in Adguard works
-* Some features of YouTube Center may not work, e.g. possibly the update feature. However that's not really needed since if the the script is cached locally and there's an update, the next time you visit YouTube the script will automatically be downloaded/updated
+* Adguard requires a paid subscription after the 30 day trial. You can always go to their forums and sign up to become a beta tester to get a 1 year key for free.
+* There may be some userscripts that won't work - these should be reported to the Adguard developers.
 
 Still want to use YouTube Center through Adguard? It's simple...
 
-* If you're using Internet Explorer 10 and below, copy and paste the following rule into Adguard's user filter;
+1. Close any open browsers (Internet Explorer, Firefox, Chrome, etc.)
+2. Open Adguard
+3. On the bottom left click Extended interface.
+4. Click Settings, then click Extensions
+5. Click the Add extension... button.
+6. Paste in the YouTube Center Developer Version URL: https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js
+7. Press Install.
+8. Open your browser(s) and test YouTube + YTC.
 
-```
-youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/version/114002/622431.user.js"></script> <style type="text/css"> #adg_end_script_inject
-```
-
-* If you're using Internet Explorer 11 and above, copy and paste the following rule into Adguard's user filter;
-
-```
-youtube.com###adg_start_script_inject </style> <script type="text/javascript" src="http://userscripts.org/scripts/source/114002.user.js"></script> <style type="text/css"> #adg_end_script_inject
-```
-
-This rule when added to Adguard injects YouTube Center into YouTube and pages with embedded YouTube videos. That's it! YouTube Center should be working more-or-less perfectly!
+That's it! YouTube Center should be working more-or-less perfectly!
 
 
 
