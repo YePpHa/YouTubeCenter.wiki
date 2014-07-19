@@ -21,7 +21,7 @@ Mirror: [Mega](https://mega.co.nz/#!4kEQlQqT!58hMbI7tvg5obBTcc_BuQb5MUKnATSKn8z8
 AMO: https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.xpi)<br />
 Mirror: [Mega](https://mega.co.nz/#!MtMAUJ6T!k26KTY7w3RWcioYoIZTjZdrXSADdvpOc1Dd2-waW4NE)<br />
-Mirror: [![cb-firefox](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
+Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
