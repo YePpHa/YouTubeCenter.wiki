@@ -29,6 +29,7 @@ This is for both Chrome and Opera.
 
 Chrome Webstore Page: [page](https://chrome.google.com/webstore/detail/youtube-center/iggnaiafdfnjpjanhfndcafhdiampgpb) (download feature has been disabled in this version)<br />
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.crx)<br />
 Mirror: [Mega](https://mega.co.nz/#!R99XQKgS!zozocCtCeuzZ8uh8BRMMnp-DIX2VEWCwmHzFZd_Ylis)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
 
