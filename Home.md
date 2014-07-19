@@ -26,7 +26,7 @@ Mirror: [![cb-firefox](http://www.computerbild.de/downloads/1422105/cb_logo_100.
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
-Chrome Webstore Page: Coming soon...
+Chrome Webstore Page: Coming soon...<br />
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
 Mirror: [Mega](https://mega.co.nz/#!R99XQKgS!zozocCtCeuzZ8uh8BRMMnp-DIX2VEWCwmHzFZd_Ylis)<br />
 Mirror: [![cb-chrome](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
