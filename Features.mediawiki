@@ -87,7 +87,9 @@ YouTube's default option has DASH enabled, because it's buffering faster for peo
 ''Please note that by disabling DASH Playback will result in 480p and 1080p not being available. This is because of a recent YouTube change.
 
 === Player Type ===
-This option makes it possible to change the player type to either Flash or HTML5.
+This option makes it possible to change the player type to either Flash, HTML5 or Aggressive flash.
+
+Aggressive flash is an aggressive method to replace the HTML5 player with the flash player and might prevent the HTML5 player from being loaded at all.
 
 === Auto Hide Bar ===
 Auto Hide Bar feature gives you the ability to choose if you want to hide or not hide the controlbar or progressbar.
@@ -148,6 +150,12 @@ Read more on [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.
 === Enable Annotations ===
 Annotations are those interactive boxes that popup in a video, which have been added by the uploader afterwards the video have been uploaded. The option will make it possible for the user to make the annotations be turned off by default.
 
+=== Enable custom buffer ===
+The custom buffer is where you can change how much of the video you're watching that is allowed to be stored in your memory. If you're experiencing large amount of your memory being used disable this feature.
+
+=== Custom buffer size ===
+You can customize the amount of data that is allowed to be stored in bytes. The maximum amount is 500 GB.
+
 === Scroll To Player ===
 Scroll to Player will scroll the page to the player so that the player will be at the top of the screen (there's a very little white space at the very top to make it feel more natural).
 
@@ -199,6 +207,12 @@ Prevents the video from buffering if it's in a non-focused tab (background tabs)
 
 [[Features#Prevent Tab Auto-Buffering|See also Prevent Tab Auto-Buffering.]]
 
+=== Playlist auto play ===
+This option will reflect on if the auto-play playlist button is toggled.
+
+=== Playlist auto play freeze ===
+This option will freeze the Playlist auto play so that even if you click on the toggle auto-play button it will still be enabled/disabled.
+
 == Resolution ==
 Auto Resolution will automatically choose your preferred video quality for the video you're watching. If the quality you have chosen doesn't exist for that video it will choose the quality closest to your preferred quality.
 
@@ -224,6 +238,9 @@ The "Large Resize Button" option is by default on the player size "Large" (YouTu
 
 === Player Aspect ===
 This option makes it possible to set the player size apsect ratio to be equal the video aspect ratio. It's also possible to set it to a predefined aspect ratio.
+
+=== Only stage mode ===
+This is an option to disable YouTube's dynamic player size, where the size of the player will be changed according to your screen size.
 
 === Player Size Editor ===
 The Player Size Editor is the editor where you can create, delete and edit player sizes. In the header of the editor to the left is there a button: "Add Player Size". This will create a new empty player size, which you can then save or choose to discard which will remove it.
@@ -292,6 +309,52 @@ This is the amount of times you have to scroll down (might be up instead dependi
 
 === Counter Reset After ===
 This is the amount of time in milliseconds the counter has not been increased. When that time has been reached it will reset the counter to 0.
+
+== Player Glow ==
+This is a very CPU intensive feature. It will make a glow appear around the player, where the color of the glow is depending on what is displayed in the video.
+
+Please note that DASH playback is needed to be enabled and it only works on Chrome with the HTML5 player as of now.
+
+=== Enabled ===
+This option will enable or disable this feature.
+
+=== Quality ===
+This determines the quality of the video in the buffer (not the actual video) when the average color is being calculated.
+
+=== Pixel interval ===
+This value indicate what nth pixel it will use to calculate the average color.
+
+=== Use request animation frame ===
+By using the request animation frame will use more CPU, but will make the glow be updated more frequently.
+
+=== Update interval ===
+If Use request animation frame is disabled this option is available. The value is in milliseconds and will decide how often the glow will be updated.
+
+=== Transition ===
+This option will make the average color transition slowly to another color.
+
+=== Blur ===
+How much the glow should blur.
+
+=== Spread ===
+The spread of the glow.
+
+=== Opacity ===
+The opacity of the glow.
+
+=== Multi glow enabled ===
+This will split the edge of the video into multiple boxes where for each box the average color will be calculated. This will then make the player glow in multiple colors.
+
+Please note that this is a little bit more CPU intensive.
+
+=== Depth ===
+This value decides how big the width/height of the boxes are depending if they're either at the top/bottom or left/right.
+
+=== Block interval ===
+You should set this value to be the same as the Spread option. This option is how big the boxes are in the edges. If the Spread is smaller than this value the glow around the player will not be connected and may look weird.
+
+=== Glow on ===
+This option decides when to show the player glow.
 
 = External Players =
 == Embed ==
@@ -459,6 +522,9 @@ This will hide the "Recommended Channels" column.
 === Dark Player Background ===
 This option will add a background to the player like the old YouTube.
 
+=== Dark player background retro ===
+This option will enable the retro theater color, which were on YouTube a few years ago.
+
 === Dark Player Background Color ===
 This option makes it possible to change the color of the background.
 
@@ -473,6 +539,57 @@ If this option is enabled it will use the country's name instead of the country 
 
 === Flag Country Position ===
 This option decides where the flag/text will be placed relative to the channel name.
+
+== Like/Dislike Button ==
+This feature will change the color of the like/dislike button.
+
+=== Like button color ===
+The color of the like button.
+
+=== Like button hover color ===
+The color of the like button when the mouse is over the button.
+
+=== Like button opacity ===
+The opacity of the color.
+
+=== Like button hover opacity ===
+The opacity of the color when the mouse is over the button.
+
+=== Dislike button color ===
+The color of the dislike button.
+
+=== Dislike button hover color ===
+The color of the dislike button when the mouse is over the button.
+
+=== Dislike button opacity ===
+The opacity of the color.
+
+=== Dislike button hover opacity ===
+The opacity of the color when the mouse is over the button.
+
+=== Liked button color ===
+The color of the liked button.
+
+=== Liked button hover color ===
+The color of the liked button when the mouse is over the button.
+
+=== Liked button opacity ===
+The opacity of the color.
+
+=== Liked button hover opacity ===
+The opacity of the color when the mouse is over the button.
+
+=== Disliked button color ===
+The color of the disliked button.
+
+=== Disliked button hover color ===
+The color of the disliked button when the mouse is over the button.
+
+=== Disliked button opacity ===
+The opacity of the color.
+
+=== Disliked button hover opacity ===
+The opacity of the color when the mouse is over the button.
 
 == Rating Bar ==
 === Rating Bar Likes Color ===
@@ -591,6 +708,9 @@ This option will make YouTube Center use the country names for the countries ins
 
 === Lazy Load ===
 This option will make YouTube Center only load the user location when needed.
+
+=== Load by button ===
+This option will add a button instead of a flag. Whenever this button is clicked it will load the country flag and be replaced by the loaded country flag.
 
 === Comment Country Position ===
 This specifies where the flag/text should be placed relative to the username/channel name.
