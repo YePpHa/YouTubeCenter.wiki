@@ -154,7 +154,7 @@ Annotations are those interactive boxes that popup in a video, which have been a
 The custom buffer is where you can change how much of the video you're watching that is allowed to be stored in your memory. If you're experiencing large amount of your memory being used disable this feature.
 
 === Custom buffer size ===
-You can customize the amount of data that is allowed to be stored in bytes. The maximum amount is 500 GB.
+You can customize the amount of data that is allowed to be stored in bytes. The maximum amount is 1 TB.
 
 === Scroll To Player ===
 Scroll to Player will scroll the page to the player so that the player will be at the top of the screen (there's a very little white space at the very top to make it feel more natural).
