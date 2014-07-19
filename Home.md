@@ -26,7 +26,7 @@ Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fue
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
-Chrome Webstore Page: Coming soon...<br />
+Chrome Webstore Page: https://chrome.google.com/webstore/detail/youtube-center/iggnaiafdfnjpjanhfndcafhdiampgpb<br />
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
 Mirror: [Mega](https://mega.co.nz/#!R99XQKgS!zozocCtCeuzZ8uh8BRMMnp-DIX2VEWCwmHzFZd_Ylis)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
