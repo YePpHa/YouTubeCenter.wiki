@@ -9,41 +9,38 @@ Information about the developer version of YouTube Center can be found [here](ht
 You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
 
 ## Download
-YouTube Center is hosted on http://userscripts.org, but mirrors are also available. YouTube Center has also been compiled to extensions for Firefox, Chrome, Opera, Safari and Maxthon.
-
-It's also possible to download from [Bitbucket](https://bitbucket.org/YePpHa/youtube-center/downloads).
+YouTube Center is available as the following extensions: Userscript, Firefox, Chrome, Opera, Safari and Maxthon.
 
 ### Userscript
-Standard: [userscripts.org](http://userscripts.org/scripts/show/114002)<br />
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.user.js)<br />
-Mirror: [Mega](https://mega.co.nz/#!ko1DAZqa!bgsY1nPZ8erKpxCSFXSM8VOKQmJa2jSEjm31PzzYptE)
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.user.js)<br />
+Mirror: [Mega](https://mega.co.nz/#!4kEQlQqT!58hMbI7tvg5obBTcc_BuQb5MUKnATSKn8z8mmlQlaCQ)
 
 ### Firefox Extension
-AMO (Awaiting approval): https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.xpi)<br />
-Mirror: [Mega](https://mega.co.nz/#!JgdhUJQC!AQqTUmpP9zl-o10Jumn8OmEFdCMk3UshTZgVYuyLMAQ)<br />
+AMO: https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.xpi)<br />
+Mirror: [Mega](https://mega.co.nz/#!MtMAUJ6T!k26KTY7w3RWcioYoIZTjZdrXSADdvpOc1Dd2-waW4NE)<br />
 Mirror: [![cb-firefox](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
+Chrome Webstore Page: Coming soon...
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.crx)<br />
-Mirror: [Mega](https://mega.co.nz/#!s40UHRIa!Kcl5yTMR0qc4WZi984Gvw2BRqfdWbe66Q5jNasRuy0s)<br />
+Mirror: [Mega](https://mega.co.nz/#!R99XQKgS!zozocCtCeuzZ8uh8BRMMnp-DIX2VEWCwmHzFZd_Ylis)<br />
 Mirror: [![cb-chrome](http://www.computerbild.de/downloads/1422105/cb_logo_100.jpg)](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
 
 ### Opera 14 or older Extension
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.oex)<br />
-Mirror: [Mega](https://mega.co.nz/#!MpcSCYKD!IK467DrpAwKUU9pxADOUyAVRbWxyVww3gMbJOhd-wno)
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.oex)<br />
+Mirror: [Mega](https://mega.co.nz/#!x0U1HQSA!FF2ZVuCSo3FNb4XdXm5q0DwndKCeC3JmetCjzGmHQ3A)
 
 ### Safari Extension
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.safariextz)<br />
-Mirror: [Mega](https://mega.co.nz/#!59tmCbTT!fojzfyzzThQOuKuaVC2q8loltUkS4KfwRCUrByAU6DA)
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.safariextz)<br />
+Mirror: [Mega](https://mega.co.nz/#!ZttBUQIK!-iRS7qHXXIZLtdmlD0P3R5XlEp-MZw1eR-zJ-VMx93o)
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201<br />
-Mirror: [Dropbox](https://dl.dropboxusercontent.com/u/13162258/YouTube%20Center/YouTubeCenter.mxaddon)<br />
-Mirror: [Mega](https://mega.co.nz/#!VhtiGSwB!GqYTOCMf2EwWuTx3Hn0o0zc9TnoPVYapPgk47VaE__w)
+Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.mxaddon)<br />
+Mirror: [Mega](https://mega.co.nz/#!A8EVHIYa!sb1G1SaJ1Z-JoQCkdzWc2GMpq34Ok1HcivS6dE3RxdE)
 
 ### Internet Explorer
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
