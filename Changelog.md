@@ -1,9 +1,9 @@
 This page lists every changelog starting from 1.30.3.
 
-==v2.1.2==
-* Added new logo (https://raw.githubusercontent.com/YePpHa/YouTubeCenter/master/assets/webstore-logo.png).
+### v2.1.2 Hotfix
+* Added new [https://raw.githubusercontent.com/YePpHa/YouTubeCenter/master/assets/webstore-logo.png](logo).
 * Fixed signature decipher.
-==v2.1.1==
+### v2.1.1
 * Added option to change the color of the like/dislike button.
 * Added retro theater background.
 * Added option to load the comment author's country flag by clicking on a button where the country flag will be placed.
@@ -32,7 +32,7 @@ This page lists every changelog starting from 1.30.3.
 * Fixed UI issue.
 * Fixed the 'fill' (100% width, 100% height) player size not being correctly set.
 * Fixed issue with the player moving to the left.
-* [Firefox extension] Minimized the memory leak (I recorded about 20-40 MB memoryleak for every tab).
+* [Firefox extension] Minimized the memory leak (I recorded about 20-40 MB memory leak for every tab).
 * Fixed fullscreen top feature not working correctly.
 * Fixed issue with saving YouTube Center settings in a cookie.
 * Fixed issue with grid view.
@@ -46,7 +46,7 @@ This page lists every changelog starting from 1.30.3.
 * Fixed auto resolution.
 * [Android] Fixed issue with the colorpicker not working on Android.
 
-==v2.1.0==
+### v2.1.0
 * Added option to have a gridview for the collections too (related to the `Grid subscriptions` option).
 * Added option to change the URL of the YouTube logo.
 * Added option to hide the text of the repeat button.
@@ -86,7 +86,7 @@ This page lists every changelog starting from 1.30.3.
 * [Firefox Extension] Added translators to the install.rdf file.
 * [Firefox Extension] Added an option button in the add-ons page, which will go directly to the YouTube Center settings.
 
-==v2.0.1 Hotfix==
+### v2.0.1 Hotfix
 * Fixed embedded videos being black.
 * Fixed Chrome extension for older versions of Chrome.
 * Fixed live streams not working.
@@ -97,7 +97,7 @@ This page lists every changelog starting from 1.30.3.
 * Fixed infinite loop when watching a live stream with the player set to HTML5 (HTML5 is not supported for live streams).
 * Updated translations.
 
-==v2.0.0==
+### v2.0.0
 * All settings are reset. So that means that you have to reconfigure them.
 * New settings.
 * Settings are now synced between tabs.
@@ -127,7 +127,7 @@ This page lists every changelog starting from 1.30.3.
 * Fixed incompatibility issue with some scripts which removed the welcome screen and therefore watching videos became impossible.
 * More bugs fixed...
 
-==v1.34.0==
+### v1.34.0
 * Added welcome dialog when you first install YouTube Center.
 * Added option to use an experimental settings dialog (enabled by default).
 * Fixed SPF.
@@ -136,7 +136,7 @@ This page lists every changelog starting from 1.30.3.
 * Fixed more bugs...
 * Began working on a new Firefox addon, which should work on the beta version of Firefox (24+).
 
-==v1.33.3==
+### v1.33.3
 * Watched videos feature will now only work in feeds (and nowhere else).
 * Added option to add/remove videos from/to watched videos (only possible in subscriptions page using YouTube Center's grid atm).
 * Fixed comment flags not showing in older versions of Opera (why do you not support MutationObservers?!).
@@ -144,17 +144,17 @@ This page lists every changelog starting from 1.30.3.
 * Fixed storage bug. It will now save the settings correctly again.
 * Fixed bugs...
 
-==v1.33.2==
+### v1.33.2
 * Changes!!!!
 Note: ! means the that a feature has been added, like watched videos and grid subscription page.
 
-==v1.33.1==
+### v1.33.1
 * Fixed bug with YouTube's new changes.
 * Added option to move and set visibility of watch later button and the timecode.
 * Added option to move the comment flag before and after the username, or add it after the date.
 * Fixed bugs.
 
-==v1.33.0==
+### v1.33.0
 * Added Import/Export Settings.
 * Added Video Thumbnail.
 * Added flags to comments.
@@ -182,19 +182,19 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * [Firefox Extension] Will only execute YouTube Center on the youtube.com domain.
 * [YouTube Experimental Layout] Fixed playlist still being clickable when it's not visible.
 
-==v1.32.4==
+### v1.32.4
 * Added option to use the old buffering (enabled on default). The buffering YouTube are using as default is named "Dash Playback" in YouTube Center.
 * Fixed playlist visual bug.
 * Fixed bug with switching to new YouTube experimental design where it doesn't refresh to apply different styles.
 
-==v1.32.3==
+### v1.32.3
 * Fixed bug with the sidebar.
 * Fixed a bug where the player doesn't get centered.
-* YouTube Center now works with the new experimental YouTube layout ([http://userscripts.org/topics/128333])
+* YouTube Center now works with the new experimental YouTube layout (http://userscripts.org/topics/128333)
 * Fixed download for some videos.
 * Some other fixes.
 
-==v1.32.2==
+### v1.32.2
 * Fixed the SPF (YouTube's new feature which adds a red loading bar at the top when going to a new video).
 * Fixed bug where some videos couldn't be downloaded (YouTube Center now detects the decrypting key to decrypt the signature).
 * Guide on channels now completely fixed.
@@ -202,11 +202,11 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Fixed dropdown menu graphical issue.
 * Hopefully fixes the video staying frozen at the first frame while the sound continues playing for a few users.
 
-==v1.32.1 Hotfix==
+### v1.32.1 Hotfix
 * Fixes the guide on some channel pages.
 
-==v1.32.0==
-* Added fixes from community patch ([http://userscripts.org/topics/127489]).
+### v1.32.0
+* Added fixes from community patch (http://userscripts.org/topics/127489).
 * Added compatibility to the new YouTube loading (SPF) feature (probably only temporary).
 * Tweaked embed injection, which will probably make it work better.
 * Added option to disable embed.
@@ -218,11 +218,11 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Fixed YouTube Center not taking control of player when flash is disabled and YouTube switches to HTML5.
 * Fixed saving settings not working for some.
 
-==v1.31.6==
+### v1.31.6
 * Added Catalan translation by Joan Alemany & Raül Cambeiro.
 * Fixed playlist bug for Chrome.
 
-==v1.31.5==
+### v1.31.5
 * Added the default player size option, again.
 * Added the scroll to player button, again.
 * Fixed old channel background width.
@@ -233,7 +233,7 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Detecting of crypted signature and then decrypting it for downloading of YouTube videos.
 * A few other bugs fixed, but there are still a few bugs which are not fixed yet.
 
-==v1.31.4==
+### v1.31.4
 * Revamped the player resize system.
 ** Set the small resize button to a custom size.
 ** Set the large resize button to a custom size.
@@ -250,7 +250,7 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Added Rafael Damasceno to the credits for the Portuguese translation.
 * Improved Page Centering Speed
 
-==v1.31.3==
+### v1.31.3
 * Update language database.
 * Added Japanese
 * Fixed bug caused by YouTube update.
@@ -260,14 +260,14 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Fixed Center Page
 * Fixed encoding for displaying title in player.
 
-==v1.31.2==
+### v1.31.2
 * Update language database.
 * Added Slovak translation thanks to ja1som.
 * Added Traditional Chinese translation thanks to 泰熊.
 * When "Hide Guide When Resizing" is disabled, it will move the guide below the player (not: small, large and content).
 * Fixed layout issue (buttons, guide, center).
 
-==v1.31.1==
+### v1.31.1
 * Update language database.
 * Added option to automatically turn lights off.
 * Added option to always hide the guide.
@@ -280,7 +280,7 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Fixed the auto updater (The new YouTube layout broke it).
 * More fixes...
 
-==v1.31.0==
+### v1.31.0
 * Update language database.
 * Added Polish thanks to Piotr.
 * Fixed bug in download menu.
@@ -289,7 +289,7 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * [DEV] Added classnames to the different formats in the download menu (ytcenter-downloadmenu-{FORMAT}).
 * Few other bugs I can't remember.
 
-==v1.30.24==
+### v1.30.24
 * Update language database.
 * [New YouTube Interface] Fixed graphical bug for the repeat button.
 * [New YouTube Interface] Fixed resize bug when you resize to large or small.
@@ -298,13 +298,13 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * [New YouTube Interface] Fixed playlist list automatically disabling and enabling when going to and from the player size: small.
 * Fixed other bugs.
 
-==v1.30.23==
+### v1.30.23
 * Update language database.
 * Added option to be able to choose between having the player centered or not (not available for Small, Large and Fill) for those with the new interface. Default is to have the player centered.
 * More fixes to the new interface (resize should now work correctly).
 * Optimized the listener implementation.
 
-==v1.30.22==
+### v1.30.22
 * Update language database.
 * Added option to hide the repeat icon (Settings->Repeat->Show Icon).
 * Made the resize function compatible with the new YouTube interface.
@@ -312,7 +312,7 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Fixed the dropdown menu (Aspect, Resize and Download).
 * Fixed the player update function (annotations, player color, player theme and etc. should now work).
 
-==v1.30.21==
+### v1.30.21
 * Added Romanian language thanks to BlueMe.
 * Updated language database.
 * Added option to change the default player size in settings.
@@ -320,13 +320,13 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Should work partial with the new YouTube layout.
 * Fixed bugs (Should now work with old versions of Firefox with Greasemonkey again).
 
-==v1.30.20==
+### v1.30.20
 * Updated language database.
 * Fixed settings button UI for Firefox when logged in.
 * Fixed YouTube player bug.
 * Fixed "Auto Detection" of languages.
 
-==v1.30.19==
+### v1.30.19
 * Added Simplified Chinese thanks to 小酷 and MatrixGT.
 * Updated language database.
 * Settings button UI fix (Was a little uneven with the other elements).
@@ -334,12 +334,12 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 * Enhanced the "Auto Detection" of languages. It should now be more efficient.
 * Small bug fixes.
 
-==v1.30.18==
+### v1.30.18
 * Updated language database.
 * Added more useful console information to the debug log (Settings->Debug).
 * Bug fixes.
 
-==v1.30.17==
+### v1.30.17
 * Updated language database.
 * Added new option in Download: Change downloads to links.
 * Added two new buttons: resize and aspect.
@@ -350,17 +350,17 @@ Note: ! means the that a feature has been added, like watched videos and grid su
 Known bugs:
 * Featured videos on channels with the HTML5 player doesn't work properly.
 
-==v1.30.16==
+### v1.30.16
 * Should now work with Firefox Nightly again.
 * YouTube Center embed videos autoplay bug fix.
 
-==v1.30.15==
+### v1.30.15
 * Fixed a bug which most modern and up to date just ignored. Should now work in Google Chrome with Tampermonkey and other old browsers.
 
-==v1.30.14==
+### v1.30.14
 * Fixed a major bug which caused YouTube Center not to work properly (YouTube updated something).
 
-==v1.30.13==
+### v1.30.13
 * Added Hungarian translation by Eugenox
 * Added Portuguese (Brazil) translation by Thiago R. M. Pereira
 * Added more MP3 Services (YouTubeInAudio.com, HDDownloader.com and YoutubeMP3pro.com)
@@ -377,11 +377,11 @@ Known bugs:
 ** Volume Control
 ** Auto mute
 
-==v1.30.12==
+### v1.30.12
 * Updated language database (Added Turkish).
 * Fixed enable annotations.
 
-==v1.30.11==
+### v1.30.11
 * Updated language database.
 * Added filename tags: format, quality, type.
 * Added experimental flash mode: NRAB and Refresh HTML.
@@ -390,24 +390,24 @@ Known bugs:
 * Fixed save settings for some users.
 * Fixed a few other bugs.
 
-==v1.30.10==
+### v1.30.10
 * Fixed an issue with Maxthon 3 not saving your settings.
 * YouTube Center should now semi-work with the new YouTube video interface (some of YouTube Center's features doesn't work, like the download button, repeat button and turn off light button).
 
-==v1.30.9==
+### v1.30.9
 * Fixed issue with saving settings in Firefox.
 
-==v1.30.8==
+### v1.30.8
 * Fixed issue with Tampermonkey.
 * Fixed some other bugs.
 
-==v1.30.7==
+### v1.30.7
 * Updated language database.
 * Switched to strict javascript and hopefully this will help preventing bugs for some people.
 * Fixed some bugs.
 
-==v1.30.6==
-* Excluded YouTube Center from [http://apiblog.youtube.com/].
+### v1.30.6
+* Excluded YouTube Center from http://apiblog.youtube.com/.
 * Added translators in the about tab in settings.
 * Added placement system (still in beta. Still some style issues).
 * Added Player Color, which enables you to choose between the white or red progressbar.
@@ -416,25 +416,25 @@ Known bugs:
 * Fixed some bugs and should now be functional on the following browsers: Google chrome, Firefox, Maxthon 3, Safari and Opera. On some the update function doesn't work.
 * Updated language database.
 
-==v1.30.5==
+### v1.30.5
 * Added Settings Reset Button
 * Update language database
 * Fixed some minor bugs
 
-==v1.30.4==
+### v1.30.4
 * Added German
 * Added update tab in settings (as in the old version)
 ** Enable Update Checker
 ** Update Interval
 ** Check For New Updates button
-* Added 3GP to filetype database (found in [http://www.youtube.com/watch?v=Fr75PxkFOq4])
+* Added 3GP to filetype database (found in http://www.youtube.com/watch?v=Fr75PxkFOq4)
 * Made Volume Control at Settings->Volume to be optional, can toggles here: Settings->Enable Volume Control.
 * Added detection of non downloadable formats in download menu (example: http://www.youtube.com/watch?v=8wxOVn99FTE).
 * Fixed some minor bugs (should not be noticeable)
 
-==v1.30.3==
+### v1.30.3
 * Added Spanish translation
-* Added option to select WMode (more info at [http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html])
+* Added option to select WMode (more info at http://helpx.adobe.com/flash/kb/flash-object-embed-tag-attributes.html)
 * Added option to hide Turn Light On/Off button
 * Added option to change the player theme from dark to light
 * Added more player sizes (content, 1x, 1.5x, 2x, 2.5x, 3x, 360p, 480p, 720p and 1080p.)
