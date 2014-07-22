@@ -3,6 +3,7 @@ This page lists every changelog starting from 1.30.3.
 ### v2.1.2 Hotfix
 * Added new [https://raw.githubusercontent.com/YePpHa/YouTubeCenter/master/assets/webstore-logo.png](logo).
 * Fixed signature decipher.
+
 ### v2.1.1
 * Added option to change the color of the like/dislike button.
 * Added retro theater background.
