@@ -1,5 +1,8 @@
 This page lists every changelog starting from 1.30.3.
 
+### v2.1.3 Hotfix
+* Removed userscripts.org and used another website to check for versions.
+
 ### v2.1.2 Hotfix
 * Added new [logo](https://raw.githubusercontent.com/YePpHa/YouTubeCenter/master/assets/webstore-logo.png).
 * Fixed signature decipher.
