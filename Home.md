@@ -11,7 +11,7 @@ You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
 ## Download
 YouTube Center is available as the following extensions: Userscript, Firefox, Chrome, Opera, Safari and Maxthon.
 
-Current version: 2.1.3.
+Current version: 2.1.4.
 
 ### Userscript
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.user.js)<br />
@@ -50,6 +50,6 @@ Mirror: [Mega](https://mega.co.nz/#!V9t0TLTJ!IPVDOe_fRGhMLd81pjWDsQQcE5wR-hzcopW
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
 
 ## Latest Changelog
-* Removed userscripts.org and used another website to check for versions.
+* [Chrome] Enhanced the load and save methods.
 
 [[Previous Changelogs|Changelog]]
