@@ -1,5 +1,8 @@
 This page lists every changelog starting from 1.30.3.
 
+### v2.1.4 Chrome enhancement
+* [Chrome] Enhanced the load and save methods.
+
 ### v2.1.3 Hotfix
 * Removed userscripts.org and used another website to check for versions.
 
