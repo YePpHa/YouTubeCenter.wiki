@@ -50,6 +50,10 @@ Mirror: [Mega](https://mega.co.nz/#!xxEFjICL!3j53zSm6oJes7l2lOuUmWYLoZ9nd2m8bgcZ
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
 
 ## Latest Changelog
-* [Chrome] Enhanced the load and save methods.
+* Added compatibility support for [SPF](https://github.com/youtube/spfjs/).
+* Added option to remove the playlist video links in the channels.
+* Switched to using Crowdin for translations.
+* [Chrome Webstore] Fixed issue where the load and save methods where not updated for this version.
+* Fixed bug where YouTube Center wouldn't work if the selected language didn't exist.
 
 [[Previous Changelogs|Changelog]]
