@@ -1,4 +1,9 @@
-This page lists every changelog starting from 1.30.3.
+### v2.1.5
+* Added compatibility support for [SPF](https://github.com/youtube/spfjs/).
+* Added option to remove the playlist video links in the channels.
+* Switched to using Crowdin for translations.
+* [Chrome Webstore] Fixed issue where the load and save methods where not updated for this version.
+* Fixed bug where YouTube Center wouldn't work if the selected language didn't exist.
 
 ### v2.1.4 Chrome enhancement
 * [Chrome] Enhanced the load and save methods.
