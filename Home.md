@@ -54,6 +54,7 @@ Mirror: [Mega](https://mega.co.nz/#!gttQmb7Q!HLYnCgPCTobLNV3qF7PhB2DvftAz6b4PBUs
 * Added option to remove the playlist video links in the channels.
 * Switched to using Crowdin for translations.
 * Fixed bug where YouTube Center wouldn't work if the selected language didn't exist.
+* Fixed compatibility bug with recent changes by YouTube.
 * [Chrome Webstore] Fixed issue where the load and save methods where not updated for this version.
 * [Chrome Webstore] Fixed encoding for the translations.
 
