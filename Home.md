@@ -50,12 +50,33 @@ Mirror: [Mega](https://mega.co.nz/#!gttQmb7Q!HLYnCgPCTobLNV3qF7PhB2DvftAz6b4PBUs
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
 
 ## Latest Changelog
-* Added compatibility support for [SPF](https://github.com/youtube/spfjs/).
-* Added option to remove the playlist video links in the channels.
-* Switched to using Crowdin for translations.
-* Fixed bug where YouTube Center wouldn't work if the selected language didn't exist.
-* Fixed compatibility bug with recent changes by YouTube.
-* [Chrome Webstore] Fixed issue where the load and save methods where not updated for this version.
-* [Chrome Webstore] Fixed encoding for the translations.
+* Added 3:2 aspect ratio.
+* Added option to show FPS in the video thumbnail.
+* Added keywords to the bottom of the description.
+* Added possible FPS values to the bottom of the description.
+* Added a `load comments` button if the comments have been disabled.
+* Added a `autoplay` button to the automatically created playlist.
+* Added new player listener API to YouTube Center's framework.
+* [HTML5 Player] Added fullscreen playlist button to the player when going into `Fullscreen top player` mode.
+* Changed debug log upload site from pastebin to gist.
+* Fixed issue where the quality on video thumbnails would show `error`.
+* Fixed player size.
+* Fixed issue where `/user` wasn't being handled as a channel.
+* Fixed grid view layout.
+* Fixed issue where `{author}` isn't representing the correct author.
+* Fixed the `Mark as watched` not appearing.
+* Fixed `switch to tab` feature, but the options are more limited than before.
+* Fixed issue where the playing videos would be paused when the video you started would be auto paused.
+* Fixed layout issue with Chromecast.
+* Fixed layout issue.
+* Fixed issue where the rating bar would be below the YouTube Center buttons.
+* [Firefox Aurora] Fixed issue where the settings weren't retained.
+* [Chrome] Fixed incorrect appid due to new certificate.
+* [Firefox] Fixed issue where lights off feature wouldn't darken the header.
+* Fixed compatibility for [SPF](https://github.com/youtube/spfjs/) due to updates.
+* Redesigned the placement system completely to fix it.
+* Fixed minor issue with the settings category links.
+* [Maxthon] Fixed issue where it wouldn't check for updates.
+* [Chrome Webstore] Will try to get YouTube Center up on the webstore again.
 
 [[Previous Changelogs|Changelog]]
