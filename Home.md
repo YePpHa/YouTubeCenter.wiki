@@ -11,40 +11,40 @@ You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
 ## Download
 YouTube Center is available as the following extensions: Userscript, Firefox, Chrome, Opera, Safari and Maxthon.
 
-Current version: 2.1.5.
+Current version: 2.1.6.
 
 ### Userscript
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.user.js)<br />
-OpenUserJS: https://openuserjs.org/scripts/YePpHa/YouTube_Center<br />
-Mirror: [Mega](https://mega.co.nz/#!VoVzBSZD!fE53J9ZcZWpvU67xhQiUUTeCaonbZP4QelNkyD-47as)
+OpenUserJS (v2.1.5): https://openuserjs.org/scripts/YePpHa/YouTube_Center<br />
+Mirror: [Mega](https://mega.co.nz/#!JoMxDCQJ!_N-_OA4XLPNlOTRDnLSjCpATDi2GO0g7kOQOv7U10rQ)
 
 ### Firefox Extension
 AMO: https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.xpi)<br />
-Mirror: [Mega](https://mega.co.nz/#!QpEmjKaT!zrQtF41hvbAS7pWGcASB9N3uUvMu2X0yFwH-e9Lliic)<br />
+Mirror: [Mega](https://mega.co.nz/#!Mo9lURjS!8Wvd5i4RolqLt5EkGmYV26Eunp-kyO4iL001iw3ZFPY)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
 
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
-Chrome Webstore Page: [page](https://chrome.google.com/webstore/detail/yeppha-center-for-youtube/iggnaiafdfnjpjanhfndcafhdiampgpb) (download feature has been disabled in this version)<br />
+Chrome Webstore Page: [page](https://chrome.google.com/webstore/detail/yeppha-center-for-youtube/iggnaiafdfnjpjanhfndcafhdiampgpb) (taken down by Google, currently being reviewed)<br />
 Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.crx)<br />
-Mirror: [Mega](https://mega.co.nz/#!19dHibgJ!IG_w0ZtPQ3QgqfN-r95786H9u15njSHdSTkj_Yj6H5o)<br />
+Mirror: [Mega](https://mega.co.nz/#!9s1hRZgA!gL7_97IC1l6-Rqn_yZneTOr52wiSbmBAfLObHkd40Jo)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
 
 ### Opera 14 or older Extension
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.oex)<br />
-Mirror: [Mega](https://mega.co.nz/#!lls2QBrQ!Ih98eftZj_ixIHq_RC6ZxY9giZ5QgvrlXj19oliyo-g)
+Mirror: [Mega](https://mega.co.nz/#!p0U2UCxa!9x971lcxTHsgIeR1rWzWFzJb646e4ov99TCf1ebB-V4)
 
 ### Safari Extension
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.safariextz)<br />
-Mirror: [Mega](https://mega.co.nz/#!lgljEJgQ!nq6tba7Y_AoRPRltGRUfwGMHdwtGjXCDFQIwehuQnIE)
+Mirror: [Mega](https://mega.co.nz/#!ohdQ1LwB!K_eH-6gxwnsErW2XkT2oxXehldlGKMGjFvgffU3KS4g)
 
 ### Maxthon Extension
 Extension Page (Maintained by KDASOFT): http://extension.maxthon.com/detail/index.php?view_id=1201<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.mxaddon)<br />
-Mirror: [Mega](https://mega.co.nz/#!gttQmb7Q!HLYnCgPCTobLNV3qF7PhB2DvftAz6b4PBUsGRkTAXZU)
+Mirror: [Mega](https://mega.co.nz/#!ttEgwTiT!BtgpHZifEa0yommVyp5qtlely8TYCkbCuJ3dxtyTsDE)
 
 ### Internet Explorer
 [How to install YouTube Center on Internet Explorer](https://github.com/YePpHa/YouTubeCenter/wiki/How-to-use-YouTube-Center-with-Internet-Explorer)
