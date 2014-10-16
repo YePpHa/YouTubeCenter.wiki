@@ -1,3 +1,6 @@
+### v2.1.7
+* [Hotfix] Fixed issue where YouTube Center didn't work on Safari.
+
 ### v2.1.6
 * Added 3:2 aspect ratio.
 * Added option to show FPS in the video thumbnail.
