@@ -1,7 +1,5 @@
 The developer version of YouTube Center is an unstable version, which will contain the latest of the latest features, bug fixes and etc. But it's not guaranteed to work.
 
-If you decide to use the developer version every bug you find should be reported on [YouTube Center's issue tracker](https://github.com/YePpHa/YouTubeCenter/issues) (make sure the issue hasn't already been posted).
-
 ###Download
 
 Userscript: [YouTubeCenter.user.js](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js)<br />
