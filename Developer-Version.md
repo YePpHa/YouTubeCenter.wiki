@@ -16,7 +16,7 @@ Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/m
 If you find an issue, please report it on [the issue tracker](https://github.com/YePpHa/YouTubeCenter/issues). However, please use the search function to make sure you don't make a duplicate.
 
 __Creating a new issue__
- - Make a coherent description that explains the issue. Use of picture are welcomed to help explain the issue (you still need to have a somewhat coherent description).
+ - Make a coherent description that explains your issue in details. Use of picture are welcomed to help explain your issue (pictures are not an replacement for the description).
  - Please make sure that you include your version of YouTube Center including dev version, addon type (Firefox Addon, Chrome Extension, userscript, etc).
  - Specify your browser and browser version.
  - Include any additional information that might help in fixing the issue including the debug log.
