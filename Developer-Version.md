@@ -5,7 +5,6 @@ The developer version of YouTube Center is an unstable version of YouTube Center
 Userscript: [YouTubeCenter.user.js](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.user.js)<br />
 Chrome/Opera v15+: [YouTubeCenter.crx](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.crx)<br />
 Firefox: [YouTubeCenter.xpi](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.xpi)<br />
-Firefox e10s beta: [YouTubeCenter-e10s.xpi](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter-e10s.xpi)<br />
 Opera &lt;15: [YouTubeCenter.oex](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.oex)<br />
 Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.mxaddon)<br />
 Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
