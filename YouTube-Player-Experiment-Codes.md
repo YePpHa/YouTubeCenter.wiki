@@ -1,3 +1,5 @@
+__OUTDATED__
+
 This wiki page is dedicated to document every experiment code for the YouTube player. Adding or removing these codes from the player configuration may change the functionality of the player.
 
 | Code | Player Type | Description |
