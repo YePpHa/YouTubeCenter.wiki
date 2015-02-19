@@ -9,6 +9,9 @@ Opera &lt;15: [YouTubeCenter.oex](https://github.com/YePpHa/YouTubeCenter/raw/ma
 Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.mxaddon)<br />
 Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
 
+###Changelog
+You can find a changelog from v2.1.7 to the developer version [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/).
+
 ###Issues
 If you find an issue, please report it on [the issue tracker](https://github.com/YePpHa/YouTubeCenter/issues). However, please use the search function to make sure you don't make a duplicate.
 
