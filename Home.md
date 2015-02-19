@@ -3,7 +3,7 @@ YouTube Center is a userscript designed to expand the functionality of YouTube. 
 
 [[List of all the features|Features]]
 
-Information about the developer version of YouTube Center can be found [here](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version).
+Information about the developer version of YouTube Center can be found [here](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version). A changelog for the developer version can be found [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/).
 
 ## FAQ
 You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
