@@ -1,4 +1,4 @@
-The developer version of YouTube Center is an unstable version of YouTube Center, which will contain the latest features, bug fixes and etc. However, it's not guaranteed to work and could break your computer.
+The developer version of YouTube Center is an unstable version of YouTube Center, which will contain the latest features, bug fixes and etc. However, it's not guaranteed to work and could quite possibly mess up your browser, so we highly recommend taking caution when using the development build.
 
 ###Download
 
