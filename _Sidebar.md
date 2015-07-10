@@ -1,1 +1,1 @@
-**We are recommending using DEV build and HTML5 player, as many issues do not apply with these.**
+## **We are recommending using DEV build and HTML5 player, as many issues do not apply with these.**
