@@ -3,7 +3,9 @@ YouTube Center is a userscript designed to expand the functionality of YouTube. 
 
 [[List of all the features|Features]]
 
-Information about the developer version of YouTube Center can be found [here](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version). A changelog for the developer version can be found [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/).
+## DEV builds
+
+We highly reccomend using DEV builds, as the stable build is nearly a year old, and much of its functionality is now broken. Information about the developer version of YouTube Center can be found [here](https://github.com/YePpHa/YouTubeCenter/wiki/Developer-Version).
 
 ## FAQ
 You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
@@ -11,15 +13,16 @@ You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
 ## Download
 YouTube Center is available as the following extensions: Userscript, Firefox, Chrome, Opera, Safari and Maxthon.
 
-Current version: 2.1.7.
+Current version: **v2.1.7**.
 
 ### Userscript
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.user.js)<br />
-OpenUserJS: https://openuserjs.org/scripts/YePpHa/YouTube_Center<br />
+OpenUserJS: [OpenUserJS.org](https://openuserjs.org/scripts/YePpHa/YouTube_Center)<br />
+Greasy Fork: [1](https://greasyfork.org/pl/scripts/943-youtube-center), [2](https://greasyfork.org/pl/scripts/6682-youtube-center)<br/>
 Mirror: [Mega](https://mega.co.nz/#!gp03GKhL!NoGetT859sD_IMQwsQX8lxiGXt80CHHfOTPRPx8Q93w)
 
 ### Firefox Extension
-AMO: https://addons.mozilla.org/en-us/firefox/addon/youtube-center/<br />
+AMO: [addons.mozilla.org](https://addons.mozilla.org/en-us/firefox/addon/youtube-center/)<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.xpi)<br />
 Mirror: [Mega](https://mega.co.nz/#!gttgQa5a!-GOQBZ2vlkNwY1_lRJ1cF54Ol3U8GSqWx_wAozi-ra4)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Firefox-8759763.html)
@@ -27,8 +30,8 @@ Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fue
 ### Chrome & Opera 15+ Extension
 This is for both Chrome and Opera.
 
-Chrome Webstore Page: [page](https://chrome.google.com/webstore/detail/yeppha-center-for-youtube/iggnaiafdfnjpjanhfndcafhdiampgpb) (taken down by Google, currently being reviewed)<br />
-Opera Extension Page: https://addons.opera.com/en/extensions/details/youtube-center/<br />
+~~Chrome Webstore Page: [chrome.google.org](https://chrome.google.com/webstore/detail/yeppha-center-for-youtube/iggnaiafdfnjpjanhfndcafhdiampgpb)~~ (taken down by Google, currently being reviewed)<br />
+Opera Extension Page: [addons.opera.com](https://addons.opera.com/en/extensions/details/youtube-center/)<br />
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.crx)<br />
 Mirror: [Mega](https://mega.co.nz/#!p59HlSoJ!74jDNlFow7BVjLQk04bjmqfpqcC7h_Y3Uth63ilGSHQ)<br />
 Mirror: [computerbild.de](http://www.computerbild.de/download/YouTube-Center-fuer-Chrome-8759771.html)
