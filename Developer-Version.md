@@ -10,7 +10,9 @@ Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/mas
 Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
 
 ###Changelog
-You can find a changelog from v2.1.7 to the developer version [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/).
+_You can find a four month old changelog from v2.1.7 to the developer version [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/) (Look at `Added features not in v2.1.7`)._
+
+Or you can look at the [commits page](https://github.com/YePpHa/YouTubeCenter/commits/master) of Github to find an always up to date changelog of DEV builds.
 
 ###Issues
 If you find an issue, please report it on [the issue tracker](https://github.com/YePpHa/YouTubeCenter/issues). However, please use the search function to make sure you don't make a duplicate.
