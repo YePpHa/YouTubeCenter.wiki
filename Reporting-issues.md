@@ -13,3 +13,4 @@ Issues are a very important for this script, as YouTube is often changing many t
 1. Please, include the steps on **how to reproduce** this issue if possible.
 1. Include the **debug log**.
 1. **Create** an issue! ([Here](https://github.com/YePpHa/YouTubeCenter/issues/new))
+1. **Close it** once it become fixed.
