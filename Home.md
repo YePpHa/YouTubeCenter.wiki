@@ -1,3 +1,8 @@
+## Status of YouTube Center
+As of many of you know. I have not been actively developing on YouTube Center and there's a good reason for that. I have acquired a full time job, which leaves not much time for development. However, if a major bug occurs, because of some change in YouTube. I will try to fix it in a relatively small time frame.
+
+Moreover, I will will not stop developing on YouTube Center indefinitely and there might be some future surprises.
+
 ## What is YouTube Center?
 YouTube Center is a userscript designed to expand the functionality of YouTube. It includes the ability to download the video you're watching, auto selecting your preferred video quality and much more.
 
@@ -10,10 +15,10 @@ We highly reccomend using DEV builds, as the stable build is nearly a year old, 
 ## FAQ
 You can find the FAQ [here](https://github.com/YePpHa/YouTubeCenter/wiki/FAQ).
 
-## Download
+## Download (obsolete)
 YouTube Center is available as the following extensions: Userscript, Firefox, Chrome, Opera, Safari and Maxthon.
 
-Current version: **v2.1.7**.
+Current version: **v2.1.7** (OBSOLETE use the development version instead).
 
 ### Userscript
 Standard: [yeppha.github.io](https://yeppha.github.io/downloads/YouTubeCenter.user.js)<br />
