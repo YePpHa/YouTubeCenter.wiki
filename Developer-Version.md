@@ -7,7 +7,9 @@ Chrome/Opera v15+: [YouTubeCenter.crx](https://github.com/YePpHa/YouTubeCenter/r
 Firefox: [YouTubeCenter.xpi](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.xpi)<br />
 Opera &lt;15: [YouTubeCenter.oex](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.oex)<br />
 Maxthon: [YouTubeCenter.mxaddon](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.mxaddon)<br />
-Safari: [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
+Safari(*): [YouTubeCenter.safariextz](https://github.com/YePpHa/YouTubeCenter/raw/master/dist/YouTubeCenter.safariextz)<br />
+
+\* Safari requires a new certificate provided by Apple. Therefore, the Safari version is out of date.
 
 ###Changelog
 _You can find a four month old changelog from v2.1.7 to the developer version [here](http://www.reddit.com/r/YouTubeCenter/comments/2wcyfg/youtube_center_developer_version/) (Look at `Added features not in v2.1.7`)._
