@@ -519,6 +519,9 @@ This will hide the button or the three dots on the thumbnails on the subscriptio
 === Hide Recommended Channels ===
 This will hide the "Recommended Channels" column.
 
+=== Hide Resume Playback Bar ===
+Hides the video progress bar on the bottom of the thumbnails. This is not to be confused with the [[Features#LikeDislike_Button|Like/Dislike bar]].
+
 === Dark Player Background ===
 This option will add a background to the player like the old YouTube.
 
