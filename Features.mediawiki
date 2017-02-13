@@ -84,7 +84,7 @@ YouTube's default option has DASH enabled, because it's buffering faster for peo
 
 [http://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP Read more about DASH on Wikipedia]
 
-''Please note that by disabling DASH Playback will result in 480p and 1080p not being available. This is because of a recent YouTube change.
+''Please note that by disabling DASH Playback will result in 480p, 1080p, 1440p and 4k not being available.
 
 === Player Type ===
 This option makes it possible to change the player type to either Flash, HTML5 or Aggressive flash.
